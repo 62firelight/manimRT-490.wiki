@@ -16,16 +16,14 @@ _Figure 2: A simple camera broken down into its 3 components, along with a corre
 
 ![CustomCameraTest](https://github.com/62firelight/manimRT-dev-blog/assets/54054879/7985c46a-dff3-4104-9b6d-16de21b714ec)
 
-_Figure 3: An animation produced using the default parameters of the drawCamera function that shows three rays shooting out from the projection point into the center of the camera's first three grid cells (i.e., pixels)._
+_Figure 3: [An animation](https://github.com/62firelight/manimRT-490/blob/main/CustomCameraTest.py) produced using the default parameters of the drawCamera function that shows three rays shooting out from the projection point into the center of the camera's first three grid cells (i.e., pixels)._
 
 The drawCamera function returns a [Group](https://docs.manim.community/en/stable/reference/manim.mobject.mobject.Group.html) object, a Manim object made up of different Manim objects, which consists of the three components discussed in Figure 2. This Group object can be easily translated and rotated using the relevant Manim functions as if it were its own Manim object. 
 
 Figure 3 showcases an animation created with the drawCamera function. The rays were created using coordinates that were found from trial-and-error, and so it would be ideal if those coordinates could be generalized. For example, this generalization could come in the form of a **drawRay** function for the camera that would automatically know the coordinates of the grid cell (or pixel) for the ray to shoot through.
 
-![CameraTranslation](https://github.com/62firelight/manimRT-490/assets/54054879/7a7d7796-5ba2-4d4a-9de0-fa3c23202c88)
+![CameraTransforms](https://github.com/62firelight/manimRT-490/assets/54054879/beef921e-747e-43ad-a285-7e154e51d692)
 
-![CameraRotation](https://github.com/62firelight/manimRT-490/assets/54054879/85b23a23-fd81-48da-9b69-0e41f7a7e09c)
-
-_Figure 4: Two animations produced using the drawCamera function that shows the camera as it is translated along the Y axis and rotated along the X, Y, and Z axes._
+_Figure 4: [An animation](https://github.com/62firelight/manimRT-490/blob/main/CameraTransforms.py) produced that shows the camera as it is first translated along the Y axis and then rotated along the X, Y, and Z axes._
 
 An interesting result was witnessed during the creation of Figure 4. The rotation of the camera (i.e., a Group object) seemed to vary slightly based on the frame-rate that the animation was rendered at. For example, the camera would not rotate a full 360 degrees or could potentially over-rotate. However, this indeterminate behaviour does not seem to occur if the **run_time** parameter of the animation is set high enough. It would be preferable if the camera rotated consistently every time, as inconsistent rotations could lead to potential frustration when rendering animations in the future. Camera transformations are not necessarily required when illustrating ray-tracing concepts, so this inconsistency could be overlooked in the future.
