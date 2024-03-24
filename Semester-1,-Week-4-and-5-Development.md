@@ -18,4 +18,11 @@ _Figure 2: A simple camera broken down into its 3 components, along with a corre
 
 _Figure 3: An animation produced using the default parameters of the drawCamera function that shows three rays shooting out from the projection point into the center of the camera's first three grid cells (i.e., pixels)._
 
-The drawCamera function returns a [Group](https://docs.manim.community/en/stable/reference/manim.mobject.mobject.Group.html) of Manim objects that consists of the three components discussed in Figure 2. This group of Manim objects can be easily translated and rotated using the relevant Manim functions.
+The drawCamera function returns a [Group](https://docs.manim.community/en/stable/reference/manim.mobject.mobject.Group.html) object, a Manim object made up of different Manim objects, which consists of the three components discussed in Figure 2. This Group object can be easily translated and rotated using the relevant Manim functions as if it were its own Manim object. 
+
+Figure 3 showcases an animation created with the drawCamera function. The rays were created using coordinates that were found from trial-and-error, and so it would be ideal if those coordinates could be generalized. For example, this generalization could come in the form of a **drawRay** function for the camera that would automatically know the coordinates of the grid cell (or pixel) for the ray to shoot through.
+
+![CameraRotation](https://github.com/62firelight/manimRT-490/assets/54054879/85b23a23-fd81-48da-9b69-0e41f7a7e09c)
+
+_Figure 4: An animation produced using the drawCamera function that is rotated along the X, Y, and Z axes._
+
