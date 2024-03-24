@@ -22,8 +22,10 @@ The drawCamera function returns a [Group](https://docs.manim.community/en/stable
 
 Figure 3 showcases an animation created with the drawCamera function. The rays were created using coordinates that were found from trial-and-error, and so it would be ideal if those coordinates could be generalized. For example, this generalization could come in the form of a **drawRay** function for the camera that would automatically know the coordinates of the grid cell (or pixel) for the ray to shoot through.
 
+![CameraTranslation](https://github.com/62firelight/manimRT-490/assets/54054879/7a7d7796-5ba2-4d4a-9de0-fa3c23202c88)
+
 ![CameraRotation](https://github.com/62firelight/manimRT-490/assets/54054879/85b23a23-fd81-48da-9b69-0e41f7a7e09c)
 
-_Figure 4: An animation produced using the drawCamera function that shows the camera as it is rotated along the X, Y, and Z axes._
+_Figure 4: Two animations produced using the drawCamera function that shows the camera as it is translated along the Y axis and rotated along the X, Y, and Z axes._
 
 An interesting result was witnessed during the creation of Figure 4. The rotation of the camera (i.e., a Group object) seemed to vary slightly based on the frame-rate that the animation was rendered at. For example, the camera would not rotate a full 360 degrees or could potentially over-rotate. However, this indeterminate behaviour does not seem to occur if the **run_time** parameter of the animation is set high enough. It would be preferable if the camera rotated consistently every time, as inconsistent rotations could lead to potential frustration when rendering animations in the future.
