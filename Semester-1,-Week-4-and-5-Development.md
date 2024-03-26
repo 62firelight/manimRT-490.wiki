@@ -20,13 +20,15 @@ _Figure 2: A simple camera broken down into its 3 components, along with a corre
 
 The drawCamera function returns a [Group](https://docs.manim.community/en/stable/reference/manim.mobject.mobject.Group.html) object, a Manim object made up of different Manim objects, which consists of the three components discussed in Figure 2. This Group object can be easily translated and rotated using the relevant Manim functions as if it were its own Manim object. 
 
-## Conclusion and Future Work
+## Animations and Future Work
 
 ![CustomCameraTest](https://github.com/62firelight/manimRT-dev-blog/assets/54054879/7985c46a-dff3-4104-9b6d-16de21b714ec)
 
 _Figure 3: [An animation](https://github.com/62firelight/manimRT-490/blob/main/CustomCameraTest.py) produced using the default parameters of the drawCamera function that shows three rays shooting out from the projection point into the center of the camera's first three grid cells (i.e., pixels)._
 
-Figure 3 showcases an animation created with the drawCamera function. The rays were created using coordinates that were found from trial-and-error, and so it would be ideal if those coordinates could be generalized. For example, this generalization could come in the form of a **drawRay** function for the camera that would automatically know the coordinates of the grid cell (or pixel) for the ray to shoot through.
+Figure 3 showcases an animation created with the drawCamera function. The rays point towards specific coordinates in the grid that were derived from trial-and-error, and so it would be ideal if those coordinates could be generalized. For example, this generalization could come in the form of a **drawRay** function for the camera that would automatically know the coordinates of the grid cell (or pixel) for the ray to shoot through.
+
+Another aspect to consider is the size of the grid. The current camera implementation uses a fixed 6x6 grid, which would not be very practical for an actual ray-tracer as rendering an image would produce an image that is too low-quality. It may be better to have a bigger grid that is more representative of a typical screen resolution. It does not necessarily have to be as big as 1920x1080 for example, but it should at least be big enough to look like it belongs to a ray-tracer that can produce a sufficiently detailed image. At the very least, it would be easier to have a fixed grid as the aforementioned drawRay function would be considerably easier to implement.
 
 ![CameraTransforms](https://github.com/62firelight/manimRT-490/assets/54054879/beef921e-747e-43ad-a285-7e154e51d692)
 
