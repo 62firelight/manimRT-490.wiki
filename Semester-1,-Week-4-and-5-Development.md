@@ -1,4 +1,4 @@
-## Camera Depictions
+## Depicting a Camera
 
 A key component of illustrating ray-tracing concepts is the ability to depict a camera. 
 
