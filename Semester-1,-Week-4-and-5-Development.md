@@ -18,13 +18,13 @@ _Figure 2: A simple camera broken down into its 3 components, along with a corre
 
 [Camera.py](https://github.com/62firelight/manimRT-490/blob/main/manim_rt/Camera.py) has a function, **drawCamera** that takes in two optional parameters -- a list representing the coordinates of the projection point and a boolean value dictating whether a number plane will be used for the image plane. These parameters default to [0, 0, 5] and True, respectively. The location of the resulting camera ultimately depends on the coordinates of the projection point, as the two other components will be created based on those coordinates. If the number plane is not used, then a rectangle will be used rather than an image plane grid (similar to the Blender example in Figure 1).
 
-![CustomCameraTest](https://github.com/62firelight/manimRT-dev-blog/assets/54054879/7985c46a-dff3-4104-9b6d-16de21b714ec)
-
-_Figure 3: [An animation](https://github.com/62firelight/manimRT-490/blob/main/CustomCameraTest.py) produced using the default parameters of the drawCamera function that shows three rays shooting out from the projection point into the center of the camera's first three grid cells (i.e., pixels)._
-
 The drawCamera function returns a [Group](https://docs.manim.community/en/stable/reference/manim.mobject.mobject.Group.html) object, a Manim object made up of different Manim objects, which consists of the three components discussed in Figure 2. This Group object can be easily translated and rotated using the relevant Manim functions as if it were its own Manim object. 
 
 ## Conclusion and Future Work
+
+![CustomCameraTest](https://github.com/62firelight/manimRT-dev-blog/assets/54054879/7985c46a-dff3-4104-9b6d-16de21b714ec)
+
+_Figure 3: [An animation](https://github.com/62firelight/manimRT-490/blob/main/CustomCameraTest.py) produced using the default parameters of the drawCamera function that shows three rays shooting out from the projection point into the center of the camera's first three grid cells (i.e., pixels)._
 
 Figure 3 showcases an animation created with the drawCamera function. The rays were created using coordinates that were found from trial-and-error, and so it would be ideal if those coordinates could be generalized. For example, this generalization could come in the form of a **drawRay** function for the camera that would automatically know the coordinates of the grid cell (or pixel) for the ray to shoot through.
 
