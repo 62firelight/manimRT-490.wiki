@@ -20,7 +20,7 @@ _Figure 2: A simple camera broken down into its 3 components, along with a corre
 
 The drawCamera function returns a [Group](https://docs.manim.community/en/stable/reference/manim.mobject.mobject.Group.html) object, a Manim object made up of different Manim objects, which consists of the three components discussed in Figure 2. This Group object can be easily translated and rotated using the relevant Manim functions as if it were its own Manim object. 
 
-## Animations and Future Work
+## Animations and Discussion
 
 ![CustomCameraTest](https://github.com/62firelight/manimRT-dev-blog/assets/54054879/7985c46a-dff3-4104-9b6d-16de21b714ec)
 
