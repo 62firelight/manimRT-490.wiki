@@ -1,5 +1,3 @@
-# Semester 1, Week 4 and 5 Development
-
 ## Camera Depictions
 
 A key component of illustrating ray-tracing concepts is the ability to depict a camera. 
