@@ -11,3 +11,20 @@ _The green ray is created by initializing a `FreeRay` object with a starting poi
 _The blue ray uses the same method call as the red ray and shoots through (15, 2)._
 
 
+## To-Do List
+
+From highest priority to lowest priority:
+
+* Perform automatic intersections between rays and spheres at the origin
+    * Automatically figure out the normal (easy for spheres)
+* Perform automatic intersections between rays and transformed spheres
+    * Automatically figure out the inverse of the linear transformation (use a matrix library like NumPy??)
+    * Apply the inverse linear transformation to the ray (start point of the ray + direction of the ray)
+    * Then apply the transformation to the hit point to find the actual intersection
+    * Also apply the transposed inverse transformation to the normal to find the actual normal
+* Determine if ray objects should be immutable
+* Determine if the Camera's draw_ray should be normalizing the vector's magnitude
+* Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)
+* Add option to initialize camera grid with x value and aspect ratio
+* Check if indeterminate rotations happen with other objects
+
