@@ -24,7 +24,7 @@ The drawCamera function returns a [Group](https://docs.manim.community/en/stable
 
 ![CustomCameraTest](https://github.com/62firelight/manimRT-dev-blog/assets/54054879/7985c46a-dff3-4104-9b6d-16de21b714ec)
 
-_Figure 3: [An animation](https://github.com/62firelight/manimRT-490/blob/main/CustomCameraTest.py) produced using the default parameters of the drawCamera function that shows three rays shooting out from the projection point into the center of the camera's first three grid cells (i.e., pixels)._
+_Figure 3: [An animation](https://github.com/62firelight/manimRT-490/blob/main/CameraThreeRays.py) produced using the default parameters of the drawCamera function that shows three rays shooting out from the projection point into the center of the camera's first three grid cells (i.e., pixels)._
 
 Figure 3 showcases an animation created with the drawCamera function. The rays point towards specific coordinates in the grid that were derived from trial-and-error, and so it would be ideal if those coordinates could be generalized. For example, this generalization could come in the form of a **drawRay** function for the camera that would automatically know the coordinates of the grid cell (or pixel) for the ray to shoot through.
 
