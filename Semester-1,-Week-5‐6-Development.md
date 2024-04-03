@@ -55,6 +55,7 @@ From highest priority to lowest priority:
 * Determine if ray objects should be immutable (currently, they are partially mutable as the direction can be changed)
 * Determine if the Camera's draw_ray should be normalizing the vector's magnitude (currently, 1 unit of the ray drawn with the draw_ray method is equivalent to the camera's focal length)
 * Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)
+* Add a method that prints LaTeX equations for rays
 * Add docstrings for better documentation
 * Add option to initialize camera grid with x value and aspect ratio
 * Investigate if indeterminate rotations happen with other objects
