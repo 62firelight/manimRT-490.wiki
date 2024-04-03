@@ -6,7 +6,7 @@
 * Added draw_ray function for drawing rays anywhere (potentially based on a ray equation)
 * Can now keep track of ray properties (ray equation, hit point, etc)
 
-The image below was rendered using the draw_ray method
+The image below was rendered using the draw_ray method. See the figure description below for more details.
 
 ## Showcase
 
