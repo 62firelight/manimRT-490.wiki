@@ -43,7 +43,7 @@ From highest priority to lowest priority:
     * Apply the inverse linear transformation to the ray (start point of the ray + direction of the ray)
     * Then apply the transformation to the hit point to find the actual intersection
     * Also apply the transposed inverse transformation to the normal to find the actual normal
-* Determine if ray objects should be immutable
+* Determine if ray objects should be immutable (currently, they are partially mutable as the direction can be changed)
 * Determine if the Camera's draw_ray should be normalizing the vector's magnitude (currently, 1 unit of the ray drawn with the draw_ray method is equivalent to the camera's focal length)
 * Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)
 * Add docstrings for better documentation
