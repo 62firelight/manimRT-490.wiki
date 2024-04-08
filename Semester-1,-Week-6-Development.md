@@ -1,8 +1,22 @@
-## Sketch Animation
+## Done
 
-The following animation was developed with the same "wrapper" code used to develop the proof of concept in the previous post.
+* Created a sketch animation using the wrapper program
+
+## Further Prototyping
+
+### Animation
+
+The following animation was developed with the same "wrapper" code used to develop the proof of concept in the previous post. 
 
 https://github.com/62firelight/manimRT-490/assets/54054879/73adfa57-9067-4623-8dfe-e9ea04ac9fc6
 
-## Discussion
+### Discussion
+
+A couple of obvious issues can be seen here. Namely, they are:
+
+1. As discussed in the previous post, the blue lines in the camera's NumberPlane component still overlap with the camera's Line components (along with the red and blue rays), causing the illusion of depth in the 3D scene to be lost. This lost depth is a fairly big problem, as it also makes it more difficult to see exactly where the rays shoot out of the camera's image plane. 
+2. When the red ray shoots out of the camera at 0:08, it overlaps the green sphere (similar to the blue lines in the camera's NumberPlane component) for a moment before it settles and shows itself as actually intersecting the sphere.
+
+Based on these results, it's reasonable to conclude that ManimRT should not continue to function as a wrapper over Manim. The limitations of this approach have been shown to be fairly apparent, and are likely to make ManimRT less effective at teaching ray-tracing. It would be preferable to actually have ManimRT integrate into Manim's source code, so that these issues can be addressed more easily.
+
 
