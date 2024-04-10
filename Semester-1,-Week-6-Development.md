@@ -42,7 +42,9 @@ Below is a screenshot of the currently ongoing user stories. The key parts here 
 
 Also see this note next to the "Story name" heading that clarifies the definition of user and developer in this context.
 
-![image](https://github.com/62firelight/manimRT-490/assets/54054879/fd07dcec-a2b2-4800-9b35-0cdc544217d8)
+![image](https://github.com/62firelight/manimRT-490/assets/54054879/94affc23-27cb-4554-9d23-f7ecca68694e)
+
+You can see these notes by hovering over the headings in the spreadsheet.
 
 
 
