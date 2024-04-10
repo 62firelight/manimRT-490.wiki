@@ -36,9 +36,14 @@ The "sprints" (periods where development of the software happens) can then rough
 
 ### To-Do List
 
-Below is a screenshot of the currently ongoing user stories. The key parts here are the user stories highlighted in yellow (what will be worked on from this post onwards) and the definition next to the Priority heading (what does High, Medium and Low mean in this context).
+Below is a screenshot of the currently ongoing user stories. The key parts here are the user stories highlighted in yellow (what will be worked on from this post onwards) and the note next to the Priority heading (clarifying what High, Medium and Low means in this context).
 
 ![image](https://github.com/62firelight/manimRT-490/assets/54054879/61f29df8-966d-4ade-be65-bd073be15615)
+
+Also see this note next to the "Story name" heading that clarifies the definition of user and developer in this context.
+
+![image](https://github.com/62firelight/manimRT-490/assets/54054879/fd07dcec-a2b2-4800-9b35-0cdc544217d8)
+
 
 
 
