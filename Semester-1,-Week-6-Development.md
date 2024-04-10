@@ -40,7 +40,7 @@ The "sprints" (periods where development of the software happens) can then rough
 
 ### To-Do List
 
-Below is a screenshot of the currently ongoing user stories. The key parts here are the user stories highlighted in yellow (what will be worked on from this post onwards) and the note next to the Priority heading (clarifying what High, Medium and Low means in this context). These user stories will be implemented differently to the wrapper prototype.
+Below is a screenshot of the currently ongoing user stories. The key parts here are the user stories highlighted in yellow (what will be worked on from this post onwards) and the note next to the Priority heading (clarifying what High, Medium and Low means in this context). These user stories will be implemented differently to the wrapper prototype, and hopefully the new version of ManimRT will have at least these features by the end of this week.
 
 ![image](https://github.com/62firelight/manimRT-490/assets/54054879/61f29df8-966d-4ade-be65-bd073be15615)
 
