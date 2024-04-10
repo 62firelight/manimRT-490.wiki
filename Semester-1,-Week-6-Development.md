@@ -21,7 +21,11 @@ It would be preferable to actually have ManimRT integrate into Manim's source co
 
 ### Future of ManimRT
 
-As discussed in the above section, the ManimRT wrapper prototype has done its job. It is a rough version of ManimRT that technically works, but has some major issues that can't be addressed easily without starting from scratch. I will develop a new version of ManimRT from scratch that will attempt to replicate the same functionality as the prototype while being more natively tied into Manim's internal code, but hopefully without these issues.
+As discussed in the above section, the ManimRT wrapper prototype has done its job. It is a rough version of ManimRT that technically works, but has some major issues that can't be addressed easily without starting from scratch. 
+
+I will develop a new version of ManimRT from scratch that will attempt to replicate the same functionality as the prototype while being more natively tied into Manim's internal code, but hopefully without these issues. 
+
+A bit of an awkward place for this, but I wanted to document this idea that's been floating around in my head. The camera could be remade as its own mobject that is descended from the Axes object, so then it would have its own coordinate frame (which will allow you to use the coords2point method for easy conversion to the camera's coordinate frame).
 
 ### Requirements as User Stories 
 To further align this project with software development principles, I have defined requirements in the form of user stories. These user stories will follow the format of "As a \<user role\> I want \<goal\> so that \<reason\>." The user stories will replace the to-do list that was in my previous post and can be found in the spreadsheet linked [here](https://docs.google.com/spreadsheets/d/1fQ4K6VfOswEKYFRq-yYmgP1OUR6wt2G5JBmt43XXbCE/edit?usp=sharing). 
