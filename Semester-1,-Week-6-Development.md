@@ -46,7 +46,7 @@ Also see this note next to the "Story name" heading that clarifies the definitio
 
 You can see these notes by hovering over the headings in the spreadsheet.
 
-I still hope to add user stories for people watching videos (for example, "as a viewer, I want to watch a video depicting the intersection between a ray and a sphere in a scene.").
+Finally, I still hope to add user stories for people watching videos (for example, "as a viewer, I want to watch a video depicting the intersection between a ray and a sphere in a scene."), but the priority for this is unclear at the moment. Perhaps these videos would be more useful if they came in the form of feature showcases.
 
 
 
