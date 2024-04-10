@@ -19,10 +19,14 @@ It would be preferable to actually have ManimRT integrate into Manim's source co
 
 ## Future Steps
 
+### Future of ManimRT
+
+As discussed in the above section, the ManimRT wrapper prototype has done its job. It is a rough version of ManimRT that technically works, but has some major issues that can't be addressed easily without starting from scratch. I will develop a new version of ManimRT from scratch that will attempt to replicate the same functionality as the prototype, but hopefully this version will come without these issues.
+
 ### Software Development 
 To further align this project with software development principles, I have defined requirements in the form of user stories. These user stories will follow the format of "As a \<user role\> I want \<goal\> so that \<reason\>." The user stories will replace the to-do list that was in my previous post and can be found in the spreadsheet linked [here](https://docs.google.com/spreadsheets/d/1fQ4K6VfOswEKYFRq-yYmgP1OUR6wt2G5JBmt43XXbCE/edit?usp=sharing). 
 
-You can probably think of these wiki posts as something akin to a SCRUM meeting (or just a SCRUM) where key questions get asked (what's been done so far, what should be done in the future, what obstacles could prevent things from moving along, etc). I say SCRUM here as it's an agile software development methodology that I have used before in a couple of my past courses. It's a little awkward as it's team-based, but these analogies will work for now until I find a better alternative.
+You can probably think of these wiki posts as something akin to a SCRUM meeting (or just a SCRUM) where key questions get asked (what's been done so far, what should be done in the future, what obstacles could prevent things from moving along, etc). I say SCRUM here as it's an agile software development methodology that I have used before in a couple of my past courses. It's a little awkward as it's team-based, but these analogies will work for now until I find a better alternative. 
 
 The "sprints" (periods where development of the software happens) can then roughly be defined as such:
 
@@ -30,11 +34,9 @@ The "sprints" (periods where development of the software happens) can then rough
 * **Sprint 2** - Lighting Computations and Shadows
 * **Sprint 3** - Reflections and Refractions 
 
-Dates for the sprints will come later.
-
 ### To-Do List
 
-Below is a screenshot of the currently ongoing user stories. Note that the definition of Priority in the spreadsheet can also be seen below. The user stories highlighted in yellow are on the to-do list.
+Below is a screenshot of the currently ongoing user stories. The key parts here are the user stories highlighted in yellow (what will be worked on from this post onwards) and the definition next to the Priority heading (what does High, Medium and Low mean in this context).
 
 ![image](https://github.com/62firelight/manimRT-490/assets/54054879/61f29df8-966d-4ade-be65-bd073be15615)
 
