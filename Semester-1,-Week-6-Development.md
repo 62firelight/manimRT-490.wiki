@@ -24,11 +24,13 @@ To further align this project with software development principles, I have defin
 
 You can probably think of these wiki posts as something akin to a SCRUM meeting (or just a SCRUM) where key questions get asked (what's been done so far, what should be done in the future, what obstacles could prevent things from moving along, etc). I say SCRUM here as it's an agile software development methodology that I have used before in a couple of my past courses. It's a little awkward as it's team-based, but these analogies will work for now until I find a better alternative.
 
-The "sprints" (periods where development of the software happens) can then roughly defined as such:
+The "sprints" (periods where development of the software happens) can then roughly be defined as such:
 
 * **Sprint 1** - Ray-Object Intersections
 * **Sprint 2** - Lighting Computations and Shadows
 * **Sprint 3** - Reflections and Refractions 
+
+Dates for the sprints will come later.
 
 ### To-Do List
 
