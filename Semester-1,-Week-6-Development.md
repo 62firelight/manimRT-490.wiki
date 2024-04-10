@@ -21,9 +21,9 @@ It would be preferable to actually have ManimRT integrate into Manim's source co
 
 ### Future of ManimRT
 
-As discussed in the above section, the ManimRT wrapper prototype has done its job. It is a rough version of ManimRT that technically works, but has some major issues that can't be addressed easily without starting from scratch. 
+As discussed in the above section, the ManimRT wrapper prototype has done its job. It is a rough version of ManimRT that technically works, but has some major issues that can't be addressed easily without starting from scratch. I will halt development on this prototype (including the planned calculation of intersections) for now.
 
-I will develop a new version of ManimRT from scratch that will attempt to replicate the same functionality as the prototype while being more natively tied into Manim's internal code, but hopefully without these issues. 
+Now, I will develop a new version of ManimRT from scratch that will attempt to replicate the same functionality as the prototype while being more natively tied into Manim's internal code, but hopefully without these issues. 
 
 A bit of an awkward place for this, but I wanted to document this idea that's been floating around in my head. The camera could be remade as its own mobject that is descended from the Axes object, so then it would have its own coordinate frame (which will allow you to use the coords2point method for easy conversion to the camera's coordinate frame).
 
