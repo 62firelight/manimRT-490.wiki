@@ -36,7 +36,7 @@ The "sprints" (periods where development of the software happens) can then rough
 
 ### To-Do List
 
-Below is a screenshot of the currently ongoing user stories. The key parts here are the user stories highlighted in yellow (what will be worked on from this post onwards) and the note next to the Priority heading (clarifying what High, Medium and Low means in this context).
+Below is a screenshot of the currently ongoing user stories. The key parts here are the user stories highlighted in yellow (what will be worked on from this post onwards) and the note next to the Priority heading (clarifying what High, Medium and Low means in this context). These user stories will be implemented differently to the wrapper prototype.
 
 ![image](https://github.com/62firelight/manimRT-490/assets/54054879/61f29df8-966d-4ade-be65-bd073be15615)
 
@@ -46,7 +46,7 @@ Also see this note next to the "Story name" heading that clarifies the definitio
 
 You can see these notes by hovering over the headings in the spreadsheet.
 
-**TODO:** Add user stories for people watching videos (for example, "as a viewer, I want to watch a video depicting the intersection between a ray and a sphere in a scene.")
+I still hope to add user stories for people watching videos (for example, "as a viewer, I want to watch a video depicting the intersection between a ray and a sphere in a scene.").
 
 
 
