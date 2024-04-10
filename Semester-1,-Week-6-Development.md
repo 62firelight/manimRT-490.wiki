@@ -1,7 +1,3 @@
-## Done
-
-* Created a sketch animation using the wrapper program
-
 ## Further Prototyping
 
 ### Animation
@@ -20,5 +16,19 @@ A couple of obvious issues can be seen here. Namely, they are:
 Based on these results, it's reasonable to conclude that ManimRT should not continue to function as a wrapper over Manim. The limitations of this approach have been shown to be fairly obvious, and are likely to make ManimRT less effective at teaching ray-tracing. It seems like it would be difficult to work around those limitations, as they seem to be a result of hard-coded behaviour (e.g., the NumberPlane always behaves as if it was in 2D as it was not designed to be used as a standard Manim 3D mobject).
 
 It would be preferable to actually have ManimRT integrate into Manim's source code, so that these issues can be addressed more easily. Therefore, further development on this version of ManimRT will be halted in favour of a new version that will aim to resolve these issues. 
+
+## Future Steps
+
+### Software Development 
+To further align this project with software development principles, I have defined requirements in the form of user stories. These user stories will follow the format of "As a <user role> I want <goal> so that <reason>." The user stories will replace the to-do list that was in my previous post and can be found in the spreadsheet linked [here](https://docs.google.com/spreadsheets/d/1fQ4K6VfOswEKYFRq-yYmgP1OUR6wt2G5JBmt43XXbCE/edit?usp=sharing). 
+
+You can probably think of these wiki posts as something akin to a SCRUM meeting (or just a SCRUM) where key questions get asked (what's been done so far, what should be done in the future, what obstacles could prevent things from moving along, etc). I say SCRUM here as it's an agile software development methodology that I have used before in a couple of my past courses.
+
+Below is a screenshot of the currently ongoing user stories. Note that the definition of Priority in the spreadsheet can also be seen below. 
+
+![image](https://github.com/62firelight/manimRT-490/assets/54054879/61f29df8-966d-4ade-be65-bd073be15615)
+
+
+
 
 
