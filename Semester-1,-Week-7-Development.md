@@ -77,8 +77,8 @@ class TransformedRayIntersectionTest(ThreeDScene):
             hit_point_obj = Dot3D(hit_point)
             self.add(hit_point_obj)
         
-        hit_point_normal = red_ray.normals[0]
-        green_ray = Ray3D(sphere.get_center(), hit_point_normal - sphere.get_center(), 5, color=GREEN)
+        first_hit_point_normal = red_ray.normals[0]
+        green_ray = Ray3D(sphere.get_center(), first_hit_point_normal - sphere.get_center(), 5, color=GREEN)
         
         red_ray_equation = MathTex(red_ray.get_equation(), color=RED)
         green_ray_equation = MathTex(green_ray.get_equation(), color=GREEN)
