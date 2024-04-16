@@ -23,7 +23,7 @@ For example, the `Ray3D` object is descended from `Arrow3D` rather than being it
 
 [RTCamera.py](https://github.com/62firelight/manimRT-490/blob/main/manim_rt/RTCamera.py) and [Ray3D](https://github.com/62firelight/manimRT-490/blob/main/manim_rt/Ray3D.py) were used to create the following images.
 
-### Camera
+### [Camera](https://github.com/62firelight/manimRT-490/blob/main/CameraTest.py)
 ```python
 class CameraTest(ThreeDScene):
     def construct(self):
@@ -37,7 +37,7 @@ class CameraTest(ThreeDScene):
 
 **TODO:** Create a full white border around the image plane instead of only having the borders on the top and left edges
 
-### Ray Intersection for Spheres at the Origin
+### [Ray Intersection for Spheres at the Origin](https://github.com/62firelight/manimRT-490/blob/main/RayIntersectionTest.py)
 
 ```python
 class RayIntersectionTest(ThreeDScene):
@@ -61,7 +61,7 @@ class RayIntersectionTest(ThreeDScene):
 
 **TODO:** Make the intersection dots larger or more visible somehow?
 
-## Ray Intersection for Translated Spheres
+## [Ray Intersection for Translated Spheres](https://github.com/62firelight/manimRT-490/blob/main/TransformedRayIntersectionTest.py)
 ```python
 class TransformedRayIntersectionTest(ThreeDScene):
     def construct(self):
