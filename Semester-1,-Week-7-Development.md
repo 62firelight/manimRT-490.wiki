@@ -59,7 +59,7 @@ class RayIntersectionTest(ThreeDScene):
 
 ![RayIntersectionTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/1ba98ccd-db05-4a5c-ac17-e60fab3e095c)
 
-**TODO:** Make the intersection dots larger or more visible somehow?
+**TODO:** Maybe make the intersection dots larger or more visible? The `Dot3D` are just created for showing where the intersection points are in this instance, so there's probably no need.
 
 ## [Ray Intersection for Translated Spheres](https://github.com/62firelight/manimRT-490/blob/main/TransformedRayIntersectionTest.py)
 ```python
