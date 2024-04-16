@@ -30,6 +30,8 @@ class CameraTest(ThreeDScene):
 
 ![CameraTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/c92f2dd8-c9ea-49ae-afdf-116ff757f62f)
 
+**TODO:** Create a full white border around the image plane instead of only having the borders on the top and left edges
+
 ### Ray Intersection for Spheres at the Origin
 
 ```python
@@ -51,6 +53,8 @@ class RayIntersectionTest(ThreeDScene):
 ```
 
 ![RayIntersectionTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/1ba98ccd-db05-4a5c-ac17-e60fab3e095c)
+
+**TODO:** Make the intersection dots larger or more visible somehow?
 
 ## Ray Intersection for Translated Spheres
 ```python
@@ -81,6 +85,8 @@ class TransformedRayIntersectionTest(ThreeDScene):
 ```
 
 ![TransformedRayIntersectionTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/3a7bcd5b-984c-47ff-a8ca-7c22d2c3e136)
+
+**TODO:** Round numbers in LaTeX equation for ray and maybe remove the trailing .0 for whole float numbers
 
 
 ## To-Do List
