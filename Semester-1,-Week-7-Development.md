@@ -95,7 +95,7 @@ class TransformedRayIntersectionTest(ThreeDScene):
 ## Questions
 
 1. Should the ray's direction be normalized? Should the choice to normalize the direction be left as a parameter?
-2. What should the ray's default distance be?
+2. What should the ray's default distance be? It is currently set to the camera's focal length, but sometimes the ray is not long enough to reach the center of the pixel it should be going through.
 
 ## To-Do List
 
