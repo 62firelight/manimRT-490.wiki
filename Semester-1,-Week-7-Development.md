@@ -11,8 +11,7 @@ For example, the `Ray3D` object is descended from `Arrow3D` rather than being it
    * I want to detect whether a ray hits a sphere in the scene
    * I want to calculate where the ray hits a sphere and get the intersection coordinates
    * I want to apply a linear transformation to the ray (inverse of an object's transformation) 
-       * **NOTE:** Only translations are supported at the moment. A bit more effort would be needed to support rotations and scaling, as Manim does not 
-       seem to keep track of any rotation or scaling changes by default.
+       * **NOTE:** Only translations are supported at the moment. A bit more effort (i.e., creating a new object descended from Sphere) would be needed to support rotations and scaling, as Manim does not seem to keep track of any rotation or scaling changes by default.
    * I want to calculate where the transformed ray hits the sphere
    * I want to apply the transformation to the calculated hit point between a ray and a transformed sphere
    * I want to find a sphere's normal when calculating a ray's hit point
