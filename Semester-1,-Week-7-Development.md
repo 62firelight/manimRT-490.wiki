@@ -88,5 +88,9 @@ class TransformedRayIntersectionTest(ThreeDScene):
 
 **TODO:** Round numbers in LaTeX equation for ray and maybe remove the trailing .0 for whole float numbers
 
+## Issues
+
+1. Should the ray's direction be normalized? Should the choice to normalize the direction be left as a parameter?
+2. What should the ray's default distance be?
 
 ## To-Do List
