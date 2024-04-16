@@ -2,7 +2,7 @@
 
 These features were implemented with a new version of ManimRT that integrates more deeply into Manim's internal code. 
 
-For example, the `Ray3D` object is descended from `Arrow3D` rather than being its own wrapper object that makes Arrow3D objects.
+For example, the `Ray3D` object is now descended from `Arrow3D` rather than being its own wrapper object that makes Arrow3D objects.
 
 * As a user...
    * I want to create a camera with a projection point connected to an image plane
@@ -98,7 +98,7 @@ class TransformedRayIntersectionTest(ThreeDScene):
 1. Should the ray's direction be normalized? Should the choice to normalize the direction be left as a parameter?
 2. What should the ray's default distance be? It is currently set to the camera's focal length, but sometimes the ray is not long enough to reach the center of the pixel it should be shooting through.
 3. Should the origin on the camera image plane be located at the top-left of the plane?
-4. Any obvious things that were omitted from this current version of ManimRT?
+4. Any obvious things that were omitted from this current version of ManimRT? Maybe a 2D version?
 
 ## To-Do List
 
