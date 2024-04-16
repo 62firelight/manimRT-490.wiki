@@ -21,6 +21,8 @@ For example, the `Ray3D` object is descended from `Arrow3D` rather than being it
 
 ## Feature Showcase
 
+[RTCamera.py](https://github.com/62firelight/manimRT-490/blob/main/manim_rt/RTCamera.py) and [Ray3D](https://github.com/62firelight/manimRT-490/blob/main/manim_rt/Ray3D.py) were used to create the following images.
+
 ### Camera
 ```python
 class CameraTest(ThreeDScene):
