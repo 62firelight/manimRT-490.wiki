@@ -18,6 +18,7 @@
 
 ## Feature Showcase
 
+### Camera
 ```python
 class CameraTest(ThreeDScene):
     def construct(self):
@@ -26,5 +27,60 @@ class CameraTest(ThreeDScene):
         red_ray = camera.draw_ray(8, 5, color=RED)
         self.add(camera, red_ray)
 ```
+
+![CameraTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/c92f2dd8-c9ea-49ae-afdf-116ff757f62f)
+
+### Ray Intersection for Spheres at the Origin
+
+```python
+class RayIntersectionTest(ThreeDScene):
+    def construct(self):
+        self.set_camera_orientation(phi=75 * DEGREES, theta=-95 * DEGREES)
+        
+        axes = ThreeDAxes()
+        red_ray = Ray3D([-3, 0, 0], RIGHT, 5, color=RED)
+        sphere = Sphere()
+        
+        hit_points = red_ray.get_intersection(sphere)
+        
+        for hit_point in hit_points:
+            hit_point_obj = Dot3D(hit_point)
+            self.add(hit_point_obj)
+        
+        self.add(axes, red_ray, sphere)
+```
+
+![RayIntersectionTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/1ba98ccd-db05-4a5c-ac17-e60fab3e095c)
+
+## Ray Intersection for Translated Spheres
+```python
+class TransformedRayIntersectionTest(ThreeDScene):
+    def construct(self):
+        self.set_camera_orientation(phi=75 * DEGREES, theta=-115 * DEGREES)
+        
+        axes = ThreeDAxes()
+        red_ray = Ray3D([-3, 0, 0], RIGHT, 10, color=RED)
+        sphere = Sphere([3, 1, 1], radius=2)
+        
+        hit_points = red_ray.get_intersection(sphere)
+        
+        for hit_point in hit_points:
+            hit_point_obj = Dot3D(hit_point)
+            self.add(hit_point_obj)
+        
+        hit_point_normal = hit_points[0]
+        green_ray = Ray3D(sphere.get_center(), hit_point_normal - sphere.get_center(), 5, color=GREEN)
+        
+        red_ray_equation = MathTex(red_ray.get_equation(), color=RED)
+        green_ray_equation = MathTex(green_ray.get_equation(), color=GREEN)
+        
+        equations = VGroup(red_ray_equation, green_ray_equation).arrange(DOWN, center=False, aligned_edge=LEFT).to_corner(DL)
+        
+        self.add(axes, red_ray, green_ray, sphere)
+        self.add_fixed_in_frame_mobjects(equations)
+```
+
+![TransformedRayIntersectionTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/3a7bcd5b-984c-47ff-a8ca-7c22d2c3e136)
+
 
 ## To-Do List
