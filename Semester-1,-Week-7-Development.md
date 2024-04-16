@@ -1,5 +1,9 @@
 ## Done
 
+These features were implemented with a new version of ManimRT that integrates more deeply into Manim's internal code. 
+
+For example, the `Ray3D` object is descended from `Arrow3D` rather than being its own wrapper object that makes Arrow3D objects.
+
 * As a user...
    * I want to create a camera with a projection point connected to an image plane
    * I want to shoot rays out of each part of a camera's image plane
@@ -94,3 +98,11 @@ class TransformedRayIntersectionTest(ThreeDScene):
 2. What should the ray's default distance be?
 
 ## To-Do List
+
+* Determine what to prioritize out of:
+    * Adding rotation and scaling support for rays and transformed objects (which would likely involve making a new Mobject descended from Sphere to keep track of rotations and scaling)
+    * Polishing the current version of ManimRT (e.g., the white border around the camera's image plane)
+    * Planning and creating an animation to demonstrate ray-object intersections 
+    * Moving on to show lighting calculations
+* Create documentation so that support can be added for different types of objects, rather than just spheres
+* Elicit requirements for lighting calculations (shadows, ambient, diffuse, and specular)
