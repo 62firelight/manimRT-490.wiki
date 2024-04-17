@@ -104,6 +104,7 @@ class TransformedRayIntersectionTest(ThreeDScene):
 
 ## To-Do List
 
+* Test this version of ManimRT more extensively
 * Determine what to prioritize out of:
     * Adding rotation and scaling support for rays and transformed objects (which would likely involve making a new Mobject descended from Sphere to keep track of rotations and scaling)
     * Polishing the current version of ManimRT (e.g., the white border around the camera's image plane)
