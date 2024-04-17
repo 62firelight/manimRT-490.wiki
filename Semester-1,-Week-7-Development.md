@@ -114,6 +114,6 @@ From highest priority to lowest priority (italics indicate goals from earlier po
     * Moving on to show lighting calculations
 * Create documentation so that support can be added for different types of objects, rather than just spheres
 * Elicit requirements for lighting calculations (shadows, ambient, diffuse, and specular)
-* _Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)_
 * _Add docstrings to created classes and their methods_
 * _Add option to initialize camera grid with x value and aspect ratio_
+* _Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)_
