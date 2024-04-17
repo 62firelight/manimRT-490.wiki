@@ -1,4 +1,4 @@
-## Done
+## Finished Features
 
 These features were implemented with a new version of ManimRT that integrates more deeply into Manim's internal code. 
 
@@ -18,6 +18,8 @@ For example, the `Ray3D` object is now descended from `Arrow3D` rather than bein
    * Apply a transformation to the hit point's normal on a sphere to find the actual normal
    * Show the LaTeX equation for a ray as text
    * Create a ray that can start and end anywhere in the scene
+
+[Spreadsheet link](https://docs.google.com/spreadsheets/d/1fQ4K6VfOswEKYFRq-yYmgP1OUR6wt2G5JBmt43XXbCE/edit?usp=sharing)
 
 ## Feature Showcase
 
