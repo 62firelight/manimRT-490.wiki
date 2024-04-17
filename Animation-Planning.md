@@ -1,4 +1,4 @@
-The first demonstration video for ManimRT is centered around ray-object intersections.
+# Ray-Object Intersections
 
 ## Learning Outcomes
 
