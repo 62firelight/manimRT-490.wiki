@@ -112,3 +112,5 @@ class TransformedRayIntersectionTest(ThreeDScene):
     * Moving on to show lighting calculations
 * Create documentation so that support can be added for different types of objects, rather than just spheres
 * Elicit requirements for lighting calculations (shadows, ambient, diffuse, and specular)
+* Add docstrings to created classes and their methods
+* Add option to initialize camera grid with x value and aspect ratio
