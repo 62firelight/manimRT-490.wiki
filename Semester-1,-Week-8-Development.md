@@ -73,6 +73,6 @@ There might be some ways to get around this. One way may be to animate part of t
 
 ## Questions
 
-1. When inserting parameters to make an RTSPhere, should the scale and rotation parameters (x_scale, y_scale, z_scale, etc) remain individual parameters per axis or should they be grouped together ([x_scale, y_scale, z_scale] for example)? It seems annoying to have to type out parameters you might not want to change, but it's probably not an issue because Python allows you to ignore the parameter order and simply type the name of the parameter you want to set out.
+1. When inserting parameters to make an RTSPhere, should the scale and rotation parameters (x_scale, y_scale, z_scale, etc) remain individual parameters per axis or should they be grouped together (having [x_scale, y_scale, z_scale] as a list parameter for example)? It seems annoying to have to type out parameters you might not want to change, but it's probably not an issue because Python allows you to ignore the parameter order and simply type the name of the parameter you want to set out.
 
 ## To-Do List
