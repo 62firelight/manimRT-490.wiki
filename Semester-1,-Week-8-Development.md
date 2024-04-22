@@ -1,4 +1,10 @@
-## Done
+## Finished Features
+
+* As a user, I want to...
+    * Apply a linear transformation to the ray (inverse of an object's transformation)
+        * **NOTE:** Translations were supported before, but rotations and scaling transformations are now supported. This required me to create a new RTSphere class which is similar to the Sphere mobject in Manim, but will now keep track of the transformations that were applied to it. Note that the RTSphere is currently considered immutable in the sense that you can't (or shouldn't) apply any more transformations after it has been created without breaking its functionality. 
+
+## Literature Review Additions
 
 ## Feature Showcase
 
@@ -53,10 +59,10 @@ class RTSphereTest(ThreeDScene):
 
 ```
 
+![RTSphereTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/66399458-e9f6-495a-a4d7-444c05e69d6d)
+
 ## Issues
 
 ## Questions
 
 ## To-Do List
-
-![RTSphereTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/66399458-e9f6-495a-a4d7-444c05e69d6d)
