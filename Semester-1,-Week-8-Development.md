@@ -86,7 +86,7 @@ There might be some ways to get around this. One way may be to animate part of t
 
 ## To-Do List
 
-More user stories have been added for **Sprint 2** -- Lighting Computations and Shadows. The user stories spreadsheet can be found [here](https://docs.google.com/spreadsheets/d/1fQ4K6VfOswEKYFRq-yYmgP1OUR6wt2G5JBmt43XXbCE/edit?usp=sharing).
+More user stories have been added for **Sprint 2** - Lighting Computations and Shadows. The user stories spreadsheet can be found [here](https://docs.google.com/spreadsheets/d/1fQ4K6VfOswEKYFRq-yYmgP1OUR6wt2G5JBmt43XXbCE/edit?usp=sharing).
 
 I am no longer using italics to indicate objectives carried over from past posts as it's rather painful to add multiple of these using GitHub's markdown editor.
 
