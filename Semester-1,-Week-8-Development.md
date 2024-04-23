@@ -82,3 +82,18 @@ There might be some ways to get around this. One way may be to animate part of t
 3. Is it more intuitive to call a `get_intersection()` method on the ray or the object? Currently, it is called on the ray e.g. `hit_points = ray.get_intersection(sphere)`.
 
 ## To-Do List
+
+The following user stories were added for illustrating lighting in a ray tracer.
+
+* As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
+* As a user I want to...
+    * Print a LaTeX equation for the Phong Illumination Model so I can illustrate the main equation required for lighting in a ray tracer
+    * get a normal vector with a unit length (n hat) to any surface that a ray hits so I can calculate diffuse lighting
+    * create a Manim mobject representing a point light source so I can easily illustrate lighting concepts in a scene
+    * get a normalized vector that points towards a light source (l hat) in a scene so I can calculate diffuse lighting and shadows
+    * get a normalized vector that is the reflection of the vector that points towards a light source in a scene (r hat) so I can calculate specular lighting
+    * get a normalized vector that points towards the viewer of a scene (v hat) so I can calculate specular lighting
+    * print a LaTeX equation for the Phong Illumination Model with multiple light sources so I can illustrate what happens when multiple light sources are used in a ray tracer
+    * print a LaTeX equation for the Phong Illumination Model with multiple light sources and different light intensities so I can illustrate what happens with different colour intensities in a ray tracer
+    * shoot a ray from a known hit point towards a light source to check for intersections so I can illustrate shadows
+    * create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light
