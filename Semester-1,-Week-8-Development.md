@@ -82,6 +82,7 @@ There might be some ways to get around this. One way may be to animate part of t
 1. When inserting parameters to make an RTSPhere, should the scale and rotation parameters (x_scale, y_scale, z_scale, etc) remain individual parameters per axis or should they be grouped together (having [x_scale, y_scale, z_scale] as a list parameter for example)? It seems annoying to have to type out parameters you might not want to change, but it's probably not an issue because Python allows you to ignore the parameter order and simply type the name of the parameter you want to set out.
 2. What's the best way to represent vectors? 3blue1brown uses an arrow shooting right above a letter to represent a vector (at least in his linear algebra series), but this might not work if we also want "hats" to represent normalized vectors.
 3. Is it more intuitive to call a `get_intersection()` method on the ray or the object? Currently, it is called on the ray e.g. `hit_points = ray.get_intersection(sphere)`. I don't think it would be a hard task to re-implement this so that it is called on the object instead.
+4. Should RT objects like `RTSphere` remain immutable in the sense you can't apply any further transformations to?
 
 ## To-Do List
 
