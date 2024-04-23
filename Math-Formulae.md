@@ -11,6 +11,6 @@ $$
 (\overrightarrow{p_0} \cdot \overrightarrow{p_0}) + 2\lambda(\overrightarrow{p_0} \cdot \overrightarrow{d}) + \lambda^2(\overrightarrow{d} \cdot \overrightarrow{d}) = 1 \\
 a = \overrightarrow{d} \cdot \overrightarrow{d} \\
 b = 2(\overrightarrow{p_0} \cdot \overrightarrow{d}) \\
-c = \overrightarrow{p_0} \cdot \overrightarrow{p_0}
+c = \overrightarrow{p_0} \cdot \overrightarrow{p_0} - 1
 \end{align}
 $$
