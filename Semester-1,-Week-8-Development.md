@@ -93,7 +93,7 @@ From highest to lowest priority:
 
 * As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
 * As a user I want to...
-    * Print a LaTeX equation for the Phong Illumination Model so I can illustrate the main equation required for lighting in a ray tracer
+    * print a LaTeX equation for the Phong Illumination Model so I can illustrate the main equation required for lighting in a ray tracer
     * get a normal vector with a unit length (n hat) to any surface that a ray hits so I can calculate diffuse lighting
     * create a Manim mobject representing a point light source so I can easily illustrate lighting concepts in a scene
     * get a normalized vector that points towards a light source (l hat) in a scene so I can calculate diffuse lighting and shadows
