@@ -8,7 +8,7 @@
 
 ### Literature Review Update
 
-I have updated the summaries for the papers in the literature review.
+I have updated the summaries for the papers in the literature review. They can be found just after the reference for each paper. Ideally, they would be bullet points but I'm not sure how to format them that way yet.
 
 The link to the literature review on Overleaf can be found [here](https://www.overleaf.com/read/yxxbvgcphtcp#9b5070).
 
