@@ -92,7 +92,6 @@ I am no longer using italics to indicate objectives carried over from past posts
 
 From highest to lowest priority:
 
-* As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
 * As a user I want to...
     * print a LaTeX equation for the Phong Illumination Model so I can illustrate the main equation required for lighting in a ray tracer
     * get a normal vector with a unit length (n hat) to any surface that a ray hits so I can calculate diffuse lighting
@@ -104,6 +103,7 @@ From highest to lowest priority:
     * print a LaTeX equation for the Phong Illumination Model with multiple light sources and different light intensities so I can illustrate what happens with different colour intensities in a ray tracer
     * shoot a ray from a known hit point towards a light source to check for intersections so I can illustrate shadows
     * create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light
+* As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
 * Add docstrings to created classes and their methods
 * Add option to initialize camera grid with x value and aspect ratio
 * Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)
