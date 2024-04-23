@@ -83,7 +83,11 @@ There might be some ways to get around this. One way may be to animate part of t
 
 ## To-Do List
 
-The following user stories have been added for illustrating lighting in a ray tracer.
+More user stories have been added for illustrating lighting in a ray tracer.
+
+I am no longer using italics to indicate objectives carried over from past posts.
+
+From highest to lowest priority:
 
 * As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
 * As a user I want to...
@@ -97,6 +101,6 @@ The following user stories have been added for illustrating lighting in a ray tr
     * print a LaTeX equation for the Phong Illumination Model with multiple light sources and different light intensities so I can illustrate what happens with different colour intensities in a ray tracer
     * shoot a ray from a known hit point towards a light source to check for intersections so I can illustrate shadows
     * create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light
-* _Add docstrings to created classes and their methods_
-* _Add option to initialize camera grid with x value and aspect ratio_
-* _Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)_
+* Add docstrings to created classes and their methods
+* Add option to initialize camera grid with x value and aspect ratio
+* Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)
