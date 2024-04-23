@@ -9,8 +9,8 @@ $$
 \overrightarrow{p} \cdot \overrightarrow{p} = r^2 \\
 (\overrightarrow{p} + \lambda \overrightarrow{d}) (\overrightarrow{p} + \lambda \overrightarrow{d}) = 1 \\
 (\overrightarrow{p_0} \cdot \overrightarrow{p_0}) + 2\lambda(\overrightarrow{p_0} \cdot \overrightarrow{d}) + \lambda^2(\overrightarrow{d} \cdot \overrightarrow{d}) = 1 \\
-a = \overrightarrow{p_0} \cdot \overrightarrow{p_0} \\
+a = \overrightarrow{d} \cdot \overrightarrow{d} \\
 b = 2(\overrightarrow{p_0} \cdot \overrightarrow{d}) \\
-c = \overrightarrow{d} \cdot \overrightarrow{d} 
+c = \overrightarrow{p_0} \cdot \overrightarrow{p_0}
 \end{align}
 $$
