@@ -4,7 +4,11 @@
     * Apply a linear transformation to the ray (inverse of an object's transformation)
         * **NOTE:** Translations were supported before, but rotations and scaling transformations are now supported. This required me to create a new RTSphere class which is similar to the Sphere mobject in Manim, but will now keep track of the transformations that were applied to it. Note that the RTSphere is currently considered immutable in the sense that you can't (or shouldn't) apply any more transformations after it has been created without breaking its functionality. 
 
-## Literature Review Addition(s)
+## Literature Review Update
+
+I have updated the summaries for the papers in the literature review.
+
+The link to the literature review on Overleaf can be found [here](https://www.overleaf.com/read/yxxbvgcphtcp#9b5070).
 
 ## Feature Showcase
 
@@ -69,10 +73,12 @@ As in the prototype, there is still an annoying bug where Manim mobjects appear 
 
 https://github.com/62firelight/manimRT-490/assets/54054879/7d700193-5fee-41d4-a124-bfb57ce53310
 
-There might be some ways to get around this. One way may be to animate part of the ray as a line as it shoots out to its first intersection point with the sphere, and then to animate the rest of the ray as it shoots out of the second intersection point. Unfortunately, this way still doesn't stop the Dot3D mobjects from forcing themselves in front of the sphere.
+There might be some ways to get around this. One way may be to animate part of the ray as a line as it shoots out to its first intersection point with the sphere, and then to animate the rest of the ray as it shoots out of the second intersection point. Unfortunately, this still doesn't stop the Dot3D mobjects from forcing themselves in front of the sphere.
 
 ## Questions
 
 1. When inserting parameters to make an RTSPhere, should the scale and rotation parameters (x_scale, y_scale, z_scale, etc) remain individual parameters per axis or should they be grouped together (having [x_scale, y_scale, z_scale] as a list parameter for example)? It seems annoying to have to type out parameters you might not want to change, but it's probably not an issue because Python allows you to ignore the parameter order and simply type the name of the parameter you want to set out.
+2. 
+3. Is it more intuitive to call a `get_intersection()` method on the ray or the object? Currently, it is called on the ray e.g. `hit_points = ray.get_intersection(sphere)`.
 
 ## To-Do List
