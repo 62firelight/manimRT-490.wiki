@@ -1,10 +1,12 @@
-## Finished Features
+## What's New
+
+### Finished Features
 
 * As a user, I want to...
     * Apply a linear transformation to the ray (inverse of an object's transformation)
         * **NOTE:** Translations were supported before, but rotations and scaling transformations are now supported. This required me to create a new RTSphere class which is similar to the Sphere mobject in Manim, but will now keep track of the transformations that were applied to it. Note that the RTSphere is currently considered immutable in the sense that you can't (or shouldn't) apply any more transformations after it has been created without breaking its functionality. 
 
-## Literature Review Update
+### Literature Review Update
 
 I have updated the summaries for the papers in the literature review.
 
@@ -83,9 +85,9 @@ There might be some ways to get around this. One way may be to animate part of t
 
 ## To-Do List
 
-More user stories have been added for illustrating lighting in a ray tracer.
+More user stories have been added for **Sprint 2** -- Lighting Computations and Shadows. The user stories spreadsheet can be found [here](https://docs.google.com/spreadsheets/d/1fQ4K6VfOswEKYFRq-yYmgP1OUR6wt2G5JBmt43XXbCE/edit?usp=sharing).
 
-I am no longer using italics to indicate objectives carried over from past posts.
+I am no longer using italics to indicate objectives carried over from past posts as it's rather painful to add multiple of these using GitHub's markdown editor.
 
 From highest to lowest priority:
 
