@@ -4,7 +4,7 @@
 
 * As a user, I want to...
     * Apply a linear transformation to the ray (inverse of an object's transformation)
-        * **NOTE:** Translations were supported before, but rotations and scaling transformations are now supported. This required me to create a new RTSphere class which is similar to the Sphere mobject in Manim, but will now keep track of the transformations that were applied to it. Note that the RTSphere is currently considered immutable in the sense that you can't (or shouldn't) apply any more transformations after it has been created without breaking its functionality. 
+        * **NOTE:** Translations were supported before, but rotation and scaling transformations are now supported. This required me to create a new RTSphere class which is similar to the Sphere mobject in Manim, but will now keep track of the transformations that were applied to it. Note that the RTSphere is currently considered immutable in the sense that you can't (or shouldn't) apply any more transformations after it has been created without breaking its functionality. 
 
 ### Literature Review Update
 
@@ -79,10 +79,10 @@ There might be some ways to get around this. One way may be to animate part of t
 
 ## Questions
 
-1. When inserting parameters to make an RTSphere, should the scale and rotation parameters (x_scale, y_scale, z_scale, etc) remain individual parameters per axis or should they be grouped together (having [x_scale, y_scale, z_scale] as a list parameter for example)? It seems annoying to have to type out parameters you might not want to change, but it's probably not an issue because Python allows you to ignore the parameter order and simply type the name of the parameter you want to set out.
+1. When inserting parameters to make an RTSphere, should the scale and rotation parameters (x_scale, y_scale, z_scale, etc) remain individual parameters per axis or should they be grouped together (having [x_scale, y_scale, z_scale] as a list parameter for example)? It seems annoying to have to type out parameters you might not want to change, but it's probably not an issue because Python allows you to ignore the parameter order and simply type the name of the parameter you want to set out. Not to mention, the parameters can be set to default values (x_scale to 1 or x_rotation to 0 for example).
 2. What's the best way to represent vectors? 3blue1brown uses an arrow shooting right above a letter to represent a vector (at least in his linear algebra series), but this might not work if we also want "hats" to represent normalized vectors.
-3. Is it more intuitive to call a get_intersection() method on the ray or the object? Currently, it is called on the ray e.g. `hit_points = ray.get_intersection(sphere)`. I don't think it would be a hard task to re-implement this so that it is called on the object instead.
-4. Should RT objects like RTSphere remain immutable in the sense you can't apply any further transformations to?
+3. Is it more intuitive to call a get_intersection() method on the ray or the object it may or may not intersect? Currently, it is called on the ray e.g. `hit_points = ray.get_intersection(sphere)`. I don't think it would be a hard task to re-implement this so that it is called on the object instead.
+4. Should RT objects like RTSphere remain immutable in the sense you can't apply any further transformations to them?
 
 ## To-Do List
 
@@ -103,6 +103,7 @@ From highest to lowest priority:
     * print a LaTeX equation for the Phong Illumination Model with multiple light sources and different light intensities so I can illustrate what happens with different colour intensities in a ray tracer
     * shoot a ray from a known hit point towards a light source to check for intersections so I can illustrate shadows
     * create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light
+    * calculate the intensity of light from a light source for any point in the scene so I can calculate diffuse lighting
 * Develop full animation video for illustrating ray-object intersections
 * As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
 * Add docstrings to created classes and their methods
