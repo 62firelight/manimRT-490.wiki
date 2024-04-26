@@ -2,7 +2,7 @@ Storing stuff here for future reference
 
 ## Feature Showcase
 
-Some features demonstrated using the Phong Illumination Model (PIM).
+The Phong Illumination Model (PIM) can be used to approximate lighting in a ray tracer.
 
 ### PIM Equations
 
@@ -84,3 +84,4 @@ class RTPointLightSourceTest(ThreeDScene):
 ```
 </details>
 
+![RTPointLightSourceTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/a366dd30-ad62-49d8-a85a-b2809241838f)
