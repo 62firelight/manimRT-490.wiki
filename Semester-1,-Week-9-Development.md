@@ -9,7 +9,7 @@ The Phong Illumination Model (PIM) can be used to approximate lighting in a ray 
 ### PIM Vectors
 
 <details>
-  <summary>Code</summary>
+  <summary>Code (click to reveal)</summary>
   
   ```python
 from manim import *
