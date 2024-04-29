@@ -152,7 +152,7 @@ https://github.com/62firelight/manimRT-490/wiki/Semester-1,-Week-8-Development#s
 ## Questions
 
 1. Looking at the code for the feature showcases (from a glance, so not too deeply), is it easy to understand? (as in do the method calls make sense, should it be simplified further so less typing is required, should there be a method for automatically making mobjects out of vectors instead of needing to construct Ray3D objects, etc)
-2. What's the main academic source for these fundamental ray tracing concepts? (Glassner's book is solid, but there must be more...)
+2. What academic sources should I be looking at for these fundamental ray tracing concepts? (Glassner's book is solid, but there must be more...)
 3. How deeply should ManimRT go with refractions?
 
 ## What's Next
@@ -163,6 +163,7 @@ From highest to lowest priority:
 
 * Decide what to do between implementing more features or doing other things
     * Check TODO comments in code and potentially make changes based on those
+    * Start on interim report/presentation
     * Develop full animation video for illustrating ray-object intersections
     * Elicit requirements for either lighting (this sprint) or reflections and refractions (next sprint)
     * As a user, I want to create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light
