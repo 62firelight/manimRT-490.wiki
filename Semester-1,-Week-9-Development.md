@@ -1,10 +1,27 @@
-Storing stuff here for future reference
+## What's New
+
+### Finished Features
+
+* As a user I want to...
+    * print a LaTeX equation for the Phong Illumination Model so I can illustrate the main equation required for lighting in a ray tracer
+    * get a normal vector with a unit length (n hat) to any surface that a ray hits so I can calculate diffuse lighting
+    * create a Manim mobject representing a point light source so I can easily illustrate lighting concepts in a scene
+    * get a normalized vector that points towards a light source (l hat) in a scene so I can calculate diffuse lighting and shadows
+    * get a normalized vector that is the reflection of the vector that points towards a light source in a scene (r hat) so I can calculate specular lighting
+    * get a normalized vector that points towards the viewer of a scene (v hat) so I can calculate specular lighting
+    * print a LaTeX equation for the Phong Illumination Model with multiple light sources so I can illustrate what happens when multiple light sources are used in a ray tracer
+    * print a LaTeX equation for the Phong Illumination Model with multiple light sources and different light intensities so I can illustrate what happens with different colour intensities in a ray tracer
+    * shoot a ray from a known hit point towards a light source to check for intersections so I can illustrate shadows
+    * calculate the intensity of light from a light source for any point in the scene so I can calculate diffuse lighting
 
 ## Feature Showcase
 
-The Phong Illumination Model (PIM) can be used to approximate lighting in a ray tracer.
+These features are focused on the Phong Illumination Model (PIM), which can be used to approximate lighting in a ray tracer.
 
 ### PIM Equations
+
+![PhongIlluminationModel_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/8751117a-85ff-4dab-bf73-aea715a10481)
+
 <details>
   <summary>Code (click to reveal)</summary>
 
@@ -46,10 +63,9 @@ class PhongIlluminationModel(Scene):
   ```
 </details>
 
-
-![PhongIlluminationModel_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/8751117a-85ff-4dab-bf73-aea715a10481)
-
 ### PIM Vectors
+
+![RTPointLightSourceTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/a366dd30-ad62-49d8-a85a-b2809241838f)
 
 <details>
   <summary>Code (click to reveal)</summary>
@@ -127,4 +143,28 @@ class RTPointLightSourceTest(ThreeDScene):
 ```
 </details>
 
-![RTPointLightSourceTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/a366dd30-ad62-49d8-a85a-b2809241838f)
+## Issues 
+
+### Strange Layering Issue with Animation
+
+https://github.com/62firelight/manimRT-490/wiki/Semester-1,-Week-8-Development#strange-layering-issue-with-animations
+
+## Questions
+
+1. Looking at the code for the feature showcases (from a glance, so not too deeply), is it easy to understand? (as in do the method calls make sense, should it be simplified further so less typing is required, should there be a method for automatically making mobjects out of vectors instead of needing to construct Ray3D objects, etc)
+2. How deeply should ManimRT go with refractions?
+
+## What's Next
+
+### To-Do List
+
+From highest to lowest priority:
+
+* As a user, I want to create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light
+* As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
+* Check TODO comments in code and potentially make changes based on those
+* Develop full animation video for illustrating ray-object intersections
+* Elicit requirements for either lighting (this sprint) or reflections and refractions (next sprint)
+* Add docstrings to created classes and their methods
+* Add option to initialize camera grid with x value and aspect ratio
+* Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)
