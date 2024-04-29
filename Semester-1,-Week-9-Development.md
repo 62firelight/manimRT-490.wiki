@@ -152,7 +152,8 @@ https://github.com/62firelight/manimRT-490/wiki/Semester-1,-Week-8-Development#s
 ## Questions
 
 1. Looking at the code for the feature showcases (from a glance, so not too deeply), is it easy to understand? (as in do the method calls make sense, should it be simplified further so less typing is required, should there be a method for automatically making mobjects out of vectors instead of needing to construct Ray3D objects, etc)
-2. How deeply should ManimRT go with refractions?
+2. What's the main academic source for these fundamental ray tracing concepts? (Glassner's book is solid, but there must be more...)
+3. How deeply should ManimRT go with refractions?
 
 ## What's Next
 
@@ -160,11 +161,12 @@ https://github.com/62firelight/manimRT-490/wiki/Semester-1,-Week-8-Development#s
 
 From highest to lowest priority:
 
-* As a user, I want to create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light
-* As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
-* Check TODO comments in code and potentially make changes based on those
-* Develop full animation video for illustrating ray-object intersections
-* Elicit requirements for either lighting (this sprint) or reflections and refractions (next sprint)
+* Decide whether to...
+    * Check TODO comments in code and potentially make changes based on those
+    * Develop full animation video for illustrating ray-object intersections
+    * Elicit requirements for either lighting (this sprint) or reflections and refractions (next sprint)
+    * As a user, I want to create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light
+    * As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
 * Add docstrings to created classes and their methods
 * Add option to initialize camera grid with x value and aspect ratio
 * Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)
