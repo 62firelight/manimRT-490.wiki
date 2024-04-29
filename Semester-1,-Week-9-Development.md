@@ -161,7 +161,7 @@ https://github.com/62firelight/manimRT-490/wiki/Semester-1,-Week-8-Development#s
 
 From highest to lowest priority:
 
-* Decide whether to...
+* Decide what to do between implementing more features or doing other things
     * Check TODO comments in code and potentially make changes based on those
     * Develop full animation video for illustrating ray-object intersections
     * Elicit requirements for either lighting (this sprint) or reflections and refractions (next sprint)
