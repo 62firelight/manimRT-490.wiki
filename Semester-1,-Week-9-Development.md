@@ -137,7 +137,7 @@ class RTPointLightSourceTest(ThreeDScene):
         blocking_sphere = RTSphere([2, 0, 2])
         blocking_sphere.set_color(LIGHT_GRAY)
         
-        # Add all relevants objects and text to the image
+        # Add all relevant objects and text to the image
         self.add(axes, sphere, light, camera, ray, first_hit_point_dot, second_hit_point_dot, unit_normal, light_vector, reflected_light_vector, viewer_vector, shadow_ray)
         self.add_fixed_orientation_mobjects(x_label, z_label, ray_text, unit_normal_text, light_vector_text, reflected_light_vector_text, viewer_vector_text, shadow_ray_text)
 ```
