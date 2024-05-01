@@ -4,9 +4,7 @@ Storing stuff here for future reference
 
 ### Finished Features
 
-### Resolved Issues
-
-#### Strange Layering Issue with Animations
+### Resolved Issue - Strange Layering Issue with Animations
 
 Original: https://github.com/62firelight/manimRT-490/wiki/Semester-1,-Week-8-Development#strange-layering-issue-with-animations
 
