@@ -14,3 +14,5 @@ I found this [Reddit thread](https://www.reddit.com/r/manim/comments/tsx6ks/obje
 
 https://github.com/62firelight/manimRT-490/assets/54054879/1ab9b81f-6ef4-4681-9bc4-dfed71e38e58
 
+In the thread I linked, one of the commenters says that they still have no idea why this fix works after trudging through the source code for hours, which is a bit concerning... but at least it works.
+
