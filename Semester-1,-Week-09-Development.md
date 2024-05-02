@@ -147,7 +147,7 @@ class RTPointLightSourceTest(ThreeDScene):
 
 ### Strange Layering Issue with Animation
 
-https://github.com/62firelight/manimRT-490/wiki/Semester-1,-Week-8-Development#strange-layering-issue-with-animations
+https://github.com/62firelight/manimRT-490/wiki/Semester-1,-Week-08-Development#strange-layering-issue-with-animations
 
 ## Questions
 
