@@ -6,7 +6,7 @@ Storing stuff here for future reference
 
 ### Resolved Issue - Strange Layering Issue with Animations
 
-Original: https://github.com/62firelight/manimRT-490/wiki/Semester-1,-Week-8-Development#strange-layering-issue-with-animations
+Original: https://github.com/62firelight/manimRT-490/wiki/Semester-1,-Week-08-Development#strange-layering-issue-with-animations
 
 I found this [Reddit thread](https://www.reddit.com/r/manim/comments/tsx6ks/objects_jumping_in_front_of_each_other_in_3d_scene/) that ran into a similar issue. Apparently inserting an animation to make the camera move over time will cause intersecting objects to display correctly. The rate at which the camera moves can be set to 0 so the camera doesn't move, but any intersecting objects will have their intersections shown properly. Here is a revised animation with that fix in place:
 
