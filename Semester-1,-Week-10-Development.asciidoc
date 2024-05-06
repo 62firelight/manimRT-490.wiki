@@ -4,7 +4,7 @@
 
 * As a user, I want to...
     * add an arc representing an angle between two vectors so I can demonstrate that lighting is dependent on angles between certain vectors
-    * *create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light* (need permission to verify)
+    * *create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light* (need permission to complete)
 
 Some progress has also been done on computing a refracted ray, but it is not in a state that I'm satisfied with yet.
 
@@ -36,4 +36,18 @@ https://github.com/62firelight/manimRT-490/assets/54054879/5e5b2e4f-a5c6-46d6-9d
 
 1. Do I have permission to use the eyeball image in ManimRT?
 
+## What's Next
+
+### To-Do List
+
+From highest to lowest priority:
+
+* Develop full animation video for illustrating ray-object intersections
+* Check TODO comments in code and potentially make changes based on those
+* Start on interim report/presentation
+* Elicit requirements for either lighting (this sprint) or reflections and refractions (next sprint)
+* Feature - As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
+* Add docstrings to created classes and their methods
+* Add option to initialize camera grid with x value and aspect ratio
+* Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)
 
