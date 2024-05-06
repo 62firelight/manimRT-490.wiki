@@ -1,8 +1,12 @@
-Storing stuff here for future reference
-
 ## What's New
 
 ### Finished Features
+
+* As a user, I want to...
+    * add an arc representing an angle between two vectors so I can demonstrate that lighting is dependent on angles between certain vectors
+    * *create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light* (need permission to verify)
+
+Some progress has also been done on computing a refracted ray, but it is not in a state that I'm satisfied with yet.
 
 ### Resolved Issue - Strange Layering Issue with Animations
 
@@ -13,4 +17,17 @@ I found this [Reddit thread](https://www.reddit.com/r/manim/comments/tsx6ks/obje
 https://github.com/62firelight/manimRT-490/assets/54054879/1ab9b81f-6ef4-4681-9bc4-dfed71e38e58
 
 In the thread I linked, one of the commenters said that they still have no idea why this fix works after trudging through the source code for hours, which is a bit concerning... but at least it works.
+
+## Feature Showcase
+
+## Angle Between Vectors
+
+Below is a zoomed in version of the image from last week, but with angles between some of the vectors (n and l, r and v).
+
+![RTPointLightSourceTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/5a5954f0-76b9-453f-a7e9-9af3738dc053)
+
+### Eye Image Test
+
+https://github.com/62firelight/manimRT-490/assets/54054879/5e5b2e4f-a5c6-46d6-9d51-f09bcb7cf271
+
 
