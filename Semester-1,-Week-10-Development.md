@@ -28,6 +28,12 @@ Below is a zoomed in version of the image from last week, but with angles betwee
 
 ### Eye Image Test
 
+I used an image mobject of an eyeball for this implementation, but I still have not gotten permission to use this.
+
 https://github.com/62firelight/manimRT-490/assets/54054879/5e5b2e4f-a5c6-46d6-9d51-f09bcb7cf271
+
+## Questions
+
+1. Do I have permission to use the eyeball image in ManimRT?
 
 
