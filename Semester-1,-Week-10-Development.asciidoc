@@ -4,7 +4,7 @@
 
 * As a user, I want to...
     * add an arc representing an angle between two vectors so I can demonstrate that lighting is dependent on angles between certain vectors
-    * *create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light* (need permission to complete)
+    * create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light (need permission to complete)
 
 Some progress has also been done on computing a refracted ray, but it is not in a state that I'm satisfied with yet.
 
