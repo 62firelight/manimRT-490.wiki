@@ -145,7 +145,7 @@ class Eye3DTest(ThreeDScene):
 ## Questions
 
 1. Do I have permission to use the eyeball image in ManimRT?
-2. Is there any feedback that can be given on the Ray-Object Intersection script that I've made at this [link](https://docs.google.com/document/d/1j2JA1Lx1HTZdF_F1Iu-l4CO_TiWdxt9ipMog1pYYnRw/edit) (this can also be found in the Animation Planning section)?
+2. Is there any feedback that can be given on the Ray-Object Intersection script that I've made at this [link](https://docs.google.com/document/d/1j2JA1Lx1HTZdF_F1Iu-l4CO_TiWdxt9ipMog1pYYnRw/edit)? (this can also be found in the Animation Planning section)
 3. Should the videos be commentated using voice or text? The answer is probably obvious here -- I've looked at a dozen SoME3 videos and all of them are voiced.
 
 ## What's Next
