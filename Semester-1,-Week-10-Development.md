@@ -178,6 +178,7 @@ class RefractedRayTest(ThreeDScene):
         unit_normal = Ray3D(hit_points[0], ray.get_unit_normal(0), color=GREEN)
         
         self.add(axes, labels, sphere, ray, refracted_ray, unit_normal)
+```
 </details>
 
 ## Questions
