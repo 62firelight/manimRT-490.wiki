@@ -22,7 +22,7 @@ In the thread I linked, one of the commenters said that they still have no idea 
 
 ## Angle Between Vectors
 
-Below is a zoomed in version of the image from last week, but with angles between some of the vectors (n and l, r and v).
+Below is a zoomed in version of the image from last week, but with angles between some of the vectors (n and l, r and v). I considered adding a theta symbol but it's already pretty cluttered as it is.
 
 ![RTPointLightSourceTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/5a5954f0-76b9-453f-a7e9-9af3738dc053)
 
