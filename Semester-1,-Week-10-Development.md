@@ -6,7 +6,7 @@
     * add an arc representing an angle between two vectors so I can demonstrate that lighting is dependent on angles between certain vectors
     * _create a Manim mobject representing a human eye so I can introduce ray-tracing by comparing it with how humans perceive light_ (need permission to complete)
 
-Some progress has also been done on computing a refracted ray, but it is not in a state that I'm satisfied with yet.
+Some progress has also been done on computing a refracted ray, but it's not in a state that I'm satisfied with yet.
 
 ### Resolved Issue - Strange Layering Issue with Animations
 
@@ -140,6 +140,44 @@ class Eye3DTest(ThreeDScene):
         self.play(GrowFromCenter(eye))
         self.play(Create(ray))
   ```
+</details>
+
+## Refracted Rays (WIP)
+
+Refraction is still a big WIP, but here is where I am at so far. The main problem that I'm having is coming up with a good example for refraction that can easily demonstrate that it is working correctly. 
+
+![RefractedRayTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/351b9b5a-9fd0-4856-8bae-33e49c6c2017)
+
+<details>
+  <summary>Code (click to reveal)</summary>
+
+  ```python
+from manim import *
+
+from manim_rt.RTSphere import RTSphere
+from manim_rt.Ray3D import Ray3D
+
+class RefractedRayTest(ThreeDScene):
+    def construct(self):
+        self.set_camera_orientation(phi=45 * DEGREES, theta=-135 * DEGREES, zoom=1.5)
+        
+        axes = ThreeDAxes()
+        labels = axes.get_axis_labels()
+        
+        sphere = RTSphere(refractive_index=1.7)
+        sphere.set_color(WHITE)
+        sphere.set_opacity(0.25)
+        
+        ray = Ray3D([-3, 3, 1], [1, -1, -0.25], 2.45, color=RED)
+        
+        hit_points = sphere.get_intersection(ray)
+        
+        refracted_ray = ray.get_refracted_ray(sphere, color=BLUE)
+        print(refracted_ray.get_equation())
+        
+        unit_normal = Ray3D(hit_points[0], ray.get_unit_normal(0), color=GREEN)
+        
+        self.add(axes, labels, sphere, ray, refracted_ray, unit_normal)
 </details>
 
 ## Questions
