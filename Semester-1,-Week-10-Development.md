@@ -197,7 +197,7 @@ From highest to lowest priority:
 * Develop full animation video for illustrating ray-object intersections
 * Check TODO comments in code and potentially make changes based on those
 * Start on interim report/presentation
-* Elicit requirements for either lighting (this sprint) or reflections and refractions (next sprint)
+* Elicit more requirements for either lighting and/or reflections and refractions
 * Feature - As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
 * Add docstrings to created classes and their methods
 * Add option to initialize camera grid with x value and aspect ratio
