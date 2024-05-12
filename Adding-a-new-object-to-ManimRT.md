@@ -157,15 +157,21 @@ Note the comments that start with "TODO:". You should replace the parts that are
 
 For a plane, the replacements would be:
 
+Class name:
+
 ```py
 class RTPlane(Square):
 ```
+
+Unit version of the object:
 
 ```py
         # keep track of the unit version of this
         # for display purposes
         self.unit_form = Square(fill_color=BLUE, fill_opacity=1, stroke_opacity=0)
 ```
+
+Calling parent constructor:
 
 ```py
         super().__init__(
@@ -182,5 +188,101 @@ Test your object implementation in a Manim scene (like the one that was created 
 
 ## Implementing ray intersections
 
-The object has been implemented in ManimRT, but rays that intersect the object still don't know how to calculate the intersection points with the object.
+The object has been implemented in ManimRT, but rays that intersect the object still won't know how to calculate the intersection points with the object.
 
+Add the `get_intersection` method below to the class for your ManimRT object.
+
+```py
+    def get_intersection(
+        self,
+        ray: Ray3D
+    ):      
+        # apply inverse transformation to the ray
+        start_inverse = np.matmul(self.inverse, ray.homogeneous_start)
+        direction_inverse = np.matmul(self.inverse, ray.homogeneous_direction)
+        
+        inhomogeneous_start_inverse = start_inverse[:3]
+        inhomogeneous_direction_inverse = direction_inverse[:3]
+        
+        # TODO: Calculate intersection points and add them to hit_locations
+        
+        hit_points = []
+        normals = []
+        for hit_location in hit_locations:
+            # find hit point for the transformed ray
+            hit_point = start_inverse + hit_location * direction_inverse
+            
+            # apply original transformation to find actual hit point
+            hit_point = np.matmul(self.transform, hit_point)
+            
+            hit_point = hit_point[:3]
+            
+            hit_points.append(hit_point)
+            
+            # TODO: calculate normals
+            normal
+            normals.append(normal)
+    
+        ray.hit_points = hit_points
+        ray.normals = normals
+    
+        return hit_points
+```
+
+You will need to fill out the comments marked with TODO. 
+
+For example, the plane will be implemented the following way:
+
+Calculating intersection points:
+
+```py
+        z0 = start_inverse[2]
+        dz = direction_inverse[2]
+        
+        hit_location = -z0 / dz
+        hit_locations = [hit_location]
+```
+
+Calculating normals:
+
+```py
+            normal = [0, 0, 1]
+            if np.dot(normal, ray.direction) > 0:
+                normal = [0, 0, -1]
+```
+
+Test the intersection point(s) in a Manim scene. Start with a unit object centered at the origin, and then if that works, try applying more and more transformations to make sure that the intersection point(s) work as expected.
+
+For the plane, I created the following scene:
+
+![RTPlaneTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/acb98a07-953d-4800-9f11-6ed5e5add633)
+
+```py
+from manim import *
+
+from manim_rt.RTPlane import RTPlane
+from manim_rt.Ray3D import Ray3D
+
+class RTPlaneTest(ThreeDScene):
+    def construct(self):
+        self.set_camera_orientation(phi=45*DEGREES, theta=45*DEGREES)
+        
+        axes = ThreeDAxes()
+        labels = axes.get_axis_labels()
+        
+        # plane = Square(side_length=2, fill_opacity=1, fill_color=BLUE, stroke_opacity=0, shade_in_3d=True)
+        plane_centre = [0.5, 0.5, -0.5]
+        plane = RTPlane(plane_centre, 2, 4, 6, 45 * DEGREES, 45 * DEGREES, 45 * DEGREES)
+        
+        ray_start = [1, -1, 1]
+        ray = Ray3D(ray_start, np.subtract(plane_centre, ray_start), 5, color=RED)
+        
+        hit_points = plane.get_intersection(ray)
+        
+        first_hit_point = hit_points[0]
+        self.add(Dot3D(first_hit_point))
+        
+        unit_normal = Ray3D(first_hit_point, ray.get_unit_normal(0), color=GREEN)
+        
+        self.add(axes, labels, plane, ray, unit_normal)
+```
