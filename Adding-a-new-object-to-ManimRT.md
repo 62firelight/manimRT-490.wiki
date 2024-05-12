@@ -2,12 +2,6 @@ Objects supported by ManimRT are based off existing mobjects in Manim. This tuto
 
 An RTPlane will be implemented as part of this tutorial.
 
-## Creating a ManimRT object
-
-Create a new Python file and name it `RTObject.py`, replacing `Object` with the name of the object to be implemented.
-
-As we are implementing a Plane, this new file will be named `RTPlane.py`.
-
 ## Testing the Manim mobject
 
 It's a good idea to get an idea of how the object you're adding works before adding it into ManimRT.
@@ -68,3 +62,9 @@ plane.rotate(90 * DEGREES, RIGHT)
 # Translate plane to (1, 2, 3)
 plane.shift([1, 2, 3])
 ```
+
+## Creating a ManimRT object
+
+Create a new Python file and name it `RTObject.py`, replacing `Object` with the name of the object to be implemented.
+
+As we are implementing a Plane, this new file will be named `RTPlane.py`.
