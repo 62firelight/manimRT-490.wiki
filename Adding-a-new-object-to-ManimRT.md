@@ -8,7 +8,9 @@ It's a good idea to get an idea of how the object you're adding works before add
 
 The goal for this section is to create a unit version of the Manim mobject, identifying important parameters from the mobjects in the process. 
 
-This test scene can be used to test the Manim mobject.
+This test scene can be used to test the Manim mobject. 
+
+Replace `Object` in `RTObjectTest` with the name of your object (e.g. `RTPlaneTest`).
 
 ![RTPlaneTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/6601540c-777d-43be-9139-8201f5833d5f)
 
@@ -151,7 +153,7 @@ class RTObject(Mobject):
 
 The above code will initialize the transformation matrix for the object, and then apply the transformation to the object. 
 
-Note the comments that start with "TODO:". You should replace the parts that the TODO comments mention. 
+Note the comments that start with "TODO:". You should replace the parts that are mentioned by the TODO comments. 
 
 For a plane, the replacements would be:
 
@@ -177,4 +179,8 @@ class RTPlane(Square):
 ```
 
 Test your object implementation in a Manim scene (like the one that was created in the previous section) to check if it works.
+
+## Implementing ray intersections
+
+The object has been implemented in ManimRT, but rays that intersect the object still don't know how to calculate the intersection points with the object.
 
