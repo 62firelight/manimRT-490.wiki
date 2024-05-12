@@ -6,6 +6,8 @@ An RTPlane will be implemented as part of this tutorial.
 
 It's a good idea to get an idea of how the object you're adding works before adding it into ManimRT.
 
+The goal for this section is to create a unit version of the Manim mobject, identifying important parameters from the mobjects in the process. 
+
 This test scene can be used to test the Manim mobject.
 
 ![RTPlaneTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/6601540c-777d-43be-9139-8201f5833d5f)
