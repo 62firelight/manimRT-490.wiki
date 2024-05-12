@@ -39,6 +39,32 @@ The Square has one unique parameter in its constructor -- `side_length` which is
 
 Looking at the [Manim Reference manual](https://docs.manim.community/en/stable/reference.html), Square is descended from the VMobject class and therefore inherits the parameters in VMobject's constructor. We can change the parameters, but we'll need to know which ones are actually useful.
 
-In this case, there are three parameters: `fill_color` (setting the plane's colour), `fill_opacity` (making sure the plane's colour is visible) and `stroke_opacity` (removing the white outline from the plane). 
+In this case, there are three parameters: `fill_color` (setting the plane's colour), `fill_opacity` (making sure the plane's colour is visible) and `stroke_opacity` (removing the white outline from the plane).
+
+The Cube class was also important, as it is essentially just six planes. It creates six Squares and passes in the parameter `shade_in_3d=True` for each Square it creates. I found this parameter useful for making sure that the plane was actually in 3D (i.e. it doesn't jump in front of other 3D objects because it is actually rendered as a 3D object).
+
+Using the information I've gathered, I added the plane to the scene using this line of code:
+
+```py
+plane = Square(side_length=2, fill_opacity=1, fill_color=BLUE, stroke_opacity=0, shade_in_3d=True)
+``` 
+
+![RTPlaneTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/a8df4a3d-81d1-455d-9d83-c1c760b61ff0)
 
 Make sure to test the `stretch` (scaling), `rotate` (rotation) and `shift` (translation) methods on the object to test that it transforms as expected.
+
+For example, if we want to transform the above plane:
+
+```py
+# Stretch plane on X, Y and Z axis respectively
+plane.stretch(2, 0) 
+plane.stretch(2, 1) 
+plane.stretch(2, 2) 
+
+# Rotate plane by 90 degrees on the X axis
+# Use UP for Y axis and OUT for Z axis
+plane.rotate(90 * DEGREES, RIGHT)
+
+# Translate plane to (1, 2, 3)
+plane.shift([1, 2, 3])
+```
