@@ -77,6 +77,7 @@ Start off with the following code:
 from manim import *
 from typing import Sequence
 
+# TODO: Replace Object and Mobject with the relevant objects
 class RTObject(Mobject):
     def __init__(
         self,
@@ -125,21 +126,25 @@ class RTObject(Mobject):
         # calculate inverse
         self.inverse = np.linalg.inv(self.transform)
         
-        # keep track of the unit version of this for display purposes
+        # TODO: keep track of the unit version of this for display purposes
         self.unit_form
         
+        # TODO: Add relevant parameters for parent class
         super().__init__(
             **kwargs
         )
 
+        # Scale by X, Y and Z axis (in that order)
         self.stretch(x_scale, 0)
         self.stretch(y_scale, 1)
         self.stretch(z_scale, 2)
         
+        # Rotate by X, Y and Z axis (in that order)
         self.rotate(x_rotation, RIGHT)
         self.rotate(y_rotation, UP)
         self.rotate(z_rotation, OUT)
         
+        # Perform a translation
         self.shift(translation)
 
 ```
