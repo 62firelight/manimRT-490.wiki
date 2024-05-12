@@ -255,7 +255,7 @@ Test the intersection point(s) in a Manim scene. Start with a unit object center
 
 For the plane, I created the following scene:
 
-![RTPlaneTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/acb98a07-953d-4800-9f11-6ed5e5add633)
+![RTPlaneTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/c1e7fcb6-40d1-4d29-bfc0-7cede209edce)
 
 ```py
 from manim import *
@@ -270,7 +270,6 @@ class RTPlaneTest(ThreeDScene):
         axes = ThreeDAxes()
         labels = axes.get_axis_labels()
         
-        # plane = Square(side_length=2, fill_opacity=1, fill_color=BLUE, stroke_opacity=0, shade_in_3d=True)
         plane_centre = [0.5, 0.5, -0.5]
         plane = RTPlane(plane_centre, 2, 4, 6, 45 * DEGREES, 45 * DEGREES, 45 * DEGREES)
         
@@ -281,8 +280,11 @@ class RTPlaneTest(ThreeDScene):
         
         first_hit_point = hit_points[0]
         self.add(Dot3D(first_hit_point))
+        print(first_hit_point)
         
         unit_normal = Ray3D(first_hit_point, ray.get_unit_normal(0), color=GREEN)
         
         self.add(axes, labels, plane, ray, unit_normal)
 ```
+
+From here, you should test the methods for the lighting vectors (`get_reflected_light_vector`, `get_light_vector`, `get_viewer_vector`, `get_shadow_ray`, etc).
