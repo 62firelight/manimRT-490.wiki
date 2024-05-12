@@ -148,3 +148,33 @@ class RTObject(Mobject):
         self.shift(translation)
 
 ```
+
+The above code will initialize the transformation matrix for the object, and then apply the transformation to the object. 
+
+Note the comments that start with "TODO:". You should replace the parts that the TODO comments mention. 
+
+For a plane, the replacements would be:
+
+```py
+class RTPlane(Square):
+```
+
+```py
+        # keep track of the unit version of this
+        # for display purposes
+        self.unit_form = Square(fill_color=BLUE, fill_opacity=1, stroke_opacity=0)
+```
+
+```py
+        super().__init__(
+            side_length=2,
+            fill_color=BLUE,
+            fill_opacity=1,
+            stroke_opacity=0,
+            shade_in_3d=True,
+            **kwargs
+        )
+```
+
+Test your object implementation in a Manim scene (like the one that was created in the previous section) to check if it works.
+
