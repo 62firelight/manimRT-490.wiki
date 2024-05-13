@@ -31,7 +31,7 @@ For the plane mobject, Square is the closest mobject equivalent. However, it sta
 
 ![RTPlaneTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/a3b62814-5016-475c-b61d-9879a9497d56)
 
-To make this Square resemble a typical X-Y unit plane, I looked into the Square class in the Manim source code.
+To make this Square resemble an X-Y unit plane, I looked into the Square class in the Manim source code.
 
 The Square has one unique parameter in its constructor -- `side_length` which is set to 2 by default. While this is odd for a default value, having a default value of 2 actually makes the plane 1 unit long in both the X and Y direction when rendered.
 
@@ -153,9 +153,9 @@ class RTObject(Mobject):
 
 The above code will initialize the transformation matrix for the object, and then apply the transformation to the object. 
 
-Note the comments that start with "TODO:". You should replace the parts that are mentioned by the TODO comments. 
+Note the comments that start with "TODO:". You should replace the TODO comments with the required code. 
 
-For a plane, the replacements would be:
+For a plane, the replacement code would be:
 
 Class name:
 
@@ -220,8 +220,6 @@ Add the `get_intersection` method below to the class for your ManimRT object.
             hit_points.append(hit_point)
             
             # TODO: calculate normals
-            normal
-            normals.append(normal)
     
         ray.hit_points = hit_points
         ray.normals = normals
@@ -231,7 +229,7 @@ Add the `get_intersection` method below to the class for your ManimRT object.
 
 You will need to fill out the comments marked with TODO. 
 
-For example, the plane will be implemented the following way:
+For example, the plane will be implemented in the following way:
 
 Calculating intersection points:
 
@@ -246,9 +244,15 @@ Calculating intersection points:
 Calculating normals:
 
 ```py
-            normal = [0, 0, 1]
-            if np.dot(normal, ray.direction) > 0:
-                normal = [0, 0, -1]
+        normal = [0, 0, 1, 0]
+        if np.dot(normal[:3], ray.direction) > 0:
+             normal = [0, 0, -1, 0]
+         
+        inverse_transform_transpose = np.linalg.inv(np.transpose(self.transform))
+        
+        normal_transformed = np.matmul(inverse_transform_transpose, normal)
+            
+        normals.append(normal_transformed[:3])
 ```
 
 Test the intersection point(s) in a Manim scene. Start with a unit object centered at the origin, and then if that works, try applying more and more transformations to make sure that the intersection point(s) work as expected.
