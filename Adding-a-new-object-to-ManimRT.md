@@ -204,7 +204,7 @@ Add the `get_intersection` method below to the class for your ManimRT object.
         inhomogeneous_start_inverse = start_inverse[:3]
         inhomogeneous_direction_inverse = direction_inverse[:3]
         
-        # TODO: Calculate intersection points and add them to hit_locations
+        # TODO: Calculate intersection point(s) and add them to hit_locations
         
         hit_points = []
         normals = []
@@ -227,11 +227,13 @@ Add the `get_intersection` method below to the class for your ManimRT object.
         return hit_points
 ```
 
-You will need to fill out the comments marked with TODO. 
+You will need to replace the TODO components with the required code.
+
+It may be helpful to refer to the `get_intersection` method in `RTSphere.py` to help with calculating the intersection point(s).
 
 For example, the plane will be implemented in the following way:
 
-Calculating intersection points:
+Calculating intersection point(s):
 
 ```py
         z0 = start_inverse[2]
