@@ -1,22 +1,22 @@
-## What's New
+# What's New
 
-### Finished Features
+## Finished Features
 
 * As a user I want to find the intersection point between a ray and a plane so I can demonstrate ray-plane intersections
 * As a developer I want to add a new object (other than spheres) that rays can intersect so that I can teach ray-tracing for different objects in my scene
 
-### Tutorial - Adding a new object to ManimRT
+## Tutorial - Adding a new object to ManimRT
 https://github.com/62firelight/manimRT-490/wiki/Adding-a-new-object-to-ManimRT
 
-### Script Update for Ray-Object Intersections
+## Script Update for Ray-Object Intersections
 
 * Added a simple example that aims to calculates the intersection(s) between a ray and a transformed sphere
 
 https://docs.google.com/document/d/1j2JA1Lx1HTZdF_F1Iu-l4CO_TiWdxt9ipMog1pYYnRw/edit#heading=h.vjxy6y5dgdf
 
-## Feature Showcase
+# Feature Showcase
 
-### Plane Implementation
+## Plane Implementation
 
 ![RTPlaneTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/c2ddec7a-eec6-4e0c-85c6-584d93493629)
 
