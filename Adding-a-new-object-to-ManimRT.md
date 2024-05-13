@@ -27,7 +27,7 @@ class RTObjectTest(ThreeDScene):
         self.add(axes, labels)
 ```
 
-For the plane mobject, Square is the closest mobject equivalent. However, it starts off like this:
+For the plane mobject, Square is the closest mobject equivalent. However, a default Square starts off like this:
 
 ![RTPlaneTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/a3b62814-5016-475c-b61d-9879a9497d56)
 
