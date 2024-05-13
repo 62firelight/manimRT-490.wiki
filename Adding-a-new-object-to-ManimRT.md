@@ -35,7 +35,7 @@ To make this Square resemble an X-Y unit plane, I looked into the Square class i
 
 The Square has one unique parameter in its constructor -- `side_length` which is set to 2 by default. While this is odd for a default value, having a default value of 2 actually makes the plane 1 unit long in both the X and Y direction when rendered.
 
-Looking at the [Manim Reference manual](https://docs.manim.community/en/stable/reference.html), Square is descended from the VMobject class and therefore inherits the parameters in VMobject's constructor. We can change the parameters, but we'll need to know which ones are actually useful.
+Looking at the [Manim Reference manual](https://docs.manim.community/en/stable/reference.html), Square is descended from the VMobject class and therefore inherits the parameters in VMobject's constructor. We are able to change those parameters when creating a Square object, but we'll need to know which ones are actually useful first.
 
 In this case, there are three parameters: `fill_color` (setting the plane's colour), `fill_opacity` (making sure the plane's colour is visible) and `stroke_opacity` (removing the white outline from the plane).
 
