@@ -18,6 +18,8 @@ https://docs.google.com/document/d/1j2JA1Lx1HTZdF_F1Iu-l4CO_TiWdxt9ipMog1pYYnRw/
 
 ## Plane Implementation
 
+Intersections between a ray and a plane (transformed in every possible way) can now be calculated.
+
 ![RTPlaneTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/c2ddec7a-eec6-4e0c-85c6-584d93493629)
 
 <details>
