@@ -116,7 +116,7 @@ I'm currently making the scene, but haven't been able to get the ray to start at
 
 ![BasicRayTracingAlgorithm_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/8ed38861-dbfc-440d-bdb2-3b362770871e)
 
-The main issue is that the RTCamera is not rotating about its projection point, causing any rays drawn with that camera to start from the wrong point.
+The main issue is that the RTCamera is not rotating about its projection point, causing any rays drawn with that camera to start from the wrong point whenever the camera is rotated.
 
 You can see the issue visualized here:
 
