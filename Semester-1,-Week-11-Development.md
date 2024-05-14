@@ -108,6 +108,20 @@ class RefractedRayTest(ThreeDScene):
 ```
 </details>
 
+# Test Footage Progress
+
+I'm planning to create some test footage that will go over just the basic ray-tracing algorithm from the script on Ray-Object Intersections.
+
+I'm currently making the scene, but haven't been able to get the ray to start at the right point. Here is my progress so far:
+
+![BasicRayTracingAlgorithm_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/8ed38861-dbfc-440d-bdb2-3b362770871e)
+
+The main issue is that the RTCamera is not rotating about its projection point, causing any rays drawn with that camera to start from the wrong point.
+
+You can see the issue visualized here:
+
+![BasicRayTracingAlgorithm_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/fdc13825-5ad7-444d-9353-8eaf651d1310)
+
 # Questions
 
 1. A broad question -- how to recognize what questions I should be asking myself and what questions I should be asking someone more knowledgable?
@@ -119,6 +133,7 @@ class RefractedRayTest(ThreeDScene):
 
 From highest to lowest priority:
 
+* Create some narrated test footage for demonstrating the basic ray-tracing algorithm
 * Develop full animation video for illustrating ray-object intersections
 * Check TODO comments in code and potentially make changes based on those
 * Start on interim report/presentation
