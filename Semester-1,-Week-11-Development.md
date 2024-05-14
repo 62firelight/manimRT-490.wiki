@@ -110,17 +110,21 @@ class RefractedRayTest(ThreeDScene):
 
 # Test Footage Progress
 
-I'm planning to create some test footage that will go over just the basic ray-tracing algorithm from the script on Ray-Object Intersections.
+I'm planning to create some brief test footage (possibly 30 seconds long) that will go over just the basic ray-tracing algorithm from the script on Ray-Object Intersections.
 
-I'm currently making the scene, but haven't been able to get the ray to start at the right point. Here is my progress so far:
+I'm currently making the scene, but I ran into an issue where I wasn't able to get the ray to start at the right point.
 
-![BasicRayTracingAlgorithm_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/8ed38861-dbfc-440d-bdb2-3b362770871e)
-
-The main issue is that the RTCamera is not rotating about its projection point, causing any rays drawn with that camera to start from the wrong point whenever the camera is rotated.
+The main issue I encountered was that the RTCamera is not rotating about its projection point, causing any rays drawn with that camera to start from the wrong point whenever the camera is rotated.
 
 You can see the issue visualized here:
 
 ![BasicRayTracingAlgorithm_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/fdc13825-5ad7-444d-9353-8eaf651d1310)
+
+Fortunately, this was a quick fix. I made the ray's start point reliant on the projection point mobject's location rather than the projection point coordinates that initially get passed in to create the RTCamera. This way, the ray's start point can change whenever the camera gets transformed in some way.
+
+Below is my progress so far. I would like to animate parts of this so that I can create some brief test footage and get a feel for what the process would be like for creating an animation with ManimRT.
+
+![BasicRayTracingAlgorithm_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/38b0e4ef-dc66-40fd-9a22-9ad64e2aefb2)
 
 # Questions
 
