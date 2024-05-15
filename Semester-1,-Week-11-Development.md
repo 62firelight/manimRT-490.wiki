@@ -128,8 +128,8 @@ Below is my progress so far. I would like to animate parts of this so that I can
 
 # Questions
 
-1. A broad question -- how to recognize what questions I should be asking myself and what questions I should be asking someone more knowledgable?
-2. When it comes to writing the bulk of the interim/final report, should I introduce the ray-tracing concepts as I go along? For example, should I explain the equation of a ray and its components (point + direction) then cite the appropriate reference (like Glassner's book)?
+1. When it comes to writing the bulk of the interim/final report, should I introduce the ray-tracing concepts as I go along? For example, should I explain the equation of a ray and its components (point + direction) then cite the appropriate reference (like Glassner's book)?
+2. A broad question -- how to recognize what questions I should be asking myself and what questions I should be asking someone more knowledgable?
 
 # What's Next
 
