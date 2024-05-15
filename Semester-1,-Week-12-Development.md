@@ -4,7 +4,7 @@ Storing stuff here for future reference
 
 ## Features
 
-* Changed refraction implementation to use the relatively compressed approach from Ray Tracing in One Weekend ([Source](https://raytracing.github.io/books/RayTracingInOneWeekend.html#dielectrics/snell'slaw)
+* Changed refraction implementation to use the relatively compressed approach from Ray Tracing in One Weekend ([Source](https://raytracing.github.io/books/RayTracingInOneWeekend.html#dielectrics/snell'slaw))
 
 # Feature Showcase
 
