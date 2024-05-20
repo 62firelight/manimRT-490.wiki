@@ -9,7 +9,7 @@ Storing stuff here for future reference
     * get a refracted ray as it passes through another surface with a different refractive index so I can illustrate refraction and how it uses Snell's Law
     * illustrate total internal refraction so I can demonstrate what commonly happens in mediums like water
 
-# Test Footage
+## Test Footage
 
 I recorded some test footage which can be found at this [link](https://www.youtube.com/watch?v=lva459Tmtuo).
 
