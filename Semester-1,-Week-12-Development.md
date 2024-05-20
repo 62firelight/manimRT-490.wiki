@@ -189,7 +189,27 @@ Another thing that would be nice would be a way to recalculate the visible dista
 # Questions
 
 1. Any more feedback for the test footage?
-2. Ray tracing and ray-tracing? What way to write it for consistency?
+2. When it comes to the abstract and introduction of the interim report, how do I not repeat myself?
+3. Ray tracing, Ray-tracing or Ray-Tracing? What way to write it for consistency?
+4. Any feedback that can be given on this really rough outline I made for the report:
+
+<details>
+<summary> Outline (click to reveal) </summary>
+
+===Start of Outline===
+# Abstract
+# Introduction
+# Background
+## Ray-tracing
+## Manim
+# Implementation
+## Ray-Object Intersections
+## Lighting, Shadows, and Reflections
+## Refraction
+# Future Work
+===End of Outline===
+
+</details>
 
 # What's Next
 
