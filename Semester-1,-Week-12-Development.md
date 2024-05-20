@@ -196,3 +196,15 @@ Another thing that would be nice would be a way to recalculate the visible dista
 ## Direction Update
 
 For the rest of this semester, I think it would be a good idea to focus on polishing the existing ManimRT code (seeing how I've put it off for so long) before proceeding too far with video editing or the interim report.
+
+## To-Do List
+
+From highest priority to lowest priority:
+
+* Check TODO comments in code and potentially make changes based on those
+* Start on interim report/presentation
+* Develop full animation video for illustrating ray-object intersections
+* Add a way to colour in pixels on the camera
+* Add docstrings to created classes and their methods
+* Add option to initialize camera grid with x value and aspect ratio
+* Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)
