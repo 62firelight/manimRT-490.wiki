@@ -225,7 +225,7 @@ Introducing concepts for ray-object intersections
 ### Theory
 Talk about concepts for ray-object intersections (primary ray, intersecting a unit sphere and how to handle transformed spheres)
 
-## Prototype
+### Prototype
 Talk about the initial version of ManimRT which functioned as a wrapper for Manim rather than integrating into the source code
 
 ### Implementation 
