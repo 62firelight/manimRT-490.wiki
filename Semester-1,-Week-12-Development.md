@@ -191,22 +191,64 @@ Another thing that would be nice would be a way to recalculate the visible dista
 1. Any more feedback for the test footage?
 2. When it comes to the abstract and introduction of the interim report, how do I not repeat myself?
 3. Ray tracing, Ray-tracing or Ray-Tracing? What way to write it for consistency?
-4. Any feedback that can be given on this really rough outline I made for the report:
+4. I'm a bit worried about the evaluation. Any more thoughts about it?
+5. Any feedback that can be given on this really rough outline I made for the report:
 
 <details>
 <summary> Outline (click to reveal) </summary>
 
 ===Start of Outline===
 # Abstract
+Summary of the major aspects of the report
+
 # Introduction
+Introduce the project
+
 # Background
-## Ray-tracing
+Not sure if I should write anything in this in-between section
+
+## Ray-Tracing
+Stuff about ray-tracing (how it originated and basic rundown of the algorithm)
+
 ## Manim
-# Implementation
+Stuff about Manim (origin from 3blue1brown and increasing community support over the years)
+
+### Manim Plug-ins
+Brief section about other Manim plug-ins like ManimML and Manim Slides?
+
+# ManimRT Progress
+Not sure if I should write anything in this in-between section
+
 ## Ray-Object Intersections
+Stuff introducing ray-object intersections
+
+### Theory
+Stuff about concepts for ray-object intersections (primary ray, intersecting a unit sphere and how to handle transformed spheres)
+
+### ManimRT Implementation 
+Stuff about how I implemented the theory into ManimRT (method I used, issues I ran into, how I overcame the issues, etc)
+
 ## Lighting, Shadows, and Reflections
+Stuff introducing how lighting is done in a ray tracer
+
+### Theory
+Stuff about concepts for ray-tracing lighting (Phong Illumination Model, shadow rays and how to handle reflections)
+
+### ManimRT Implementation 
+Stuff about how I implemented the theory into ManimRT (method I used, issues I ran into, how I overcame the issues, etc)
+
 ## Refraction
+Stuff introducing refraction ~~and how painful it is to implement~~
+
+### Theory
+Stuff about refraction concepts (what happens when a light crosses into another medium and Total Internal Refraction)
+
+### ManimRT Implementation 
+Stuff about how I implemented the theory into ManimRT (method I used, issues I ran into, how I overcame the issues, etc)
+
 # Future Work
+Go over what will be done in semester 2 (more testing for ManimRT, demonstration videos and the most important part, the evaluation)
+
 ===End of Outline===
 
 </details>
