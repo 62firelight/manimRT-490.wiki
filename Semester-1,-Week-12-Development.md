@@ -96,7 +96,7 @@ class RefractedRayTest(ThreeDScene):
 ```
 </details>
 
-## Total Internal Reflection
+## Total Internal Reflection (TIR)
 
 Making this image required me to make a change to my code for calculating the refracted ray. Without going into too much detail, a square root of a negative number was the main culprit.
 
@@ -171,6 +171,16 @@ class TotalInternalRefractionTest(ThreeDScene):
         self.add_fixed_orientation_mobjects(n1_text, n2_top_text, n2_bottom_text)
 ```
 </details>
+
+# Issues
+
+## Refracted Ray Length
+
+The image above that shows TIR has a small issue when it comes to finding the right length of the refracted ray. You can see some of the refracted rays intersecting or missing the plane by a little bit. The main reason why this happens is because I'm currently using handpicked values for the visible distance of the refracted ray, increasing or decreasing it a little bit to make it look like it is hitting the plane.
+
+It would be nice to have a way to automatically calculate the right visible distance for the ray so that the ray stops at the right point every time.
+
+Another thing that would be nice would be a way to recalculate the visible distance for the ray without having to create a completely new ray. For example, it'd be great if I could get a longer version of a ray that is too short when rendered. 
 
 # Questions
 
