@@ -8,6 +8,17 @@ Storing stuff here for future reference
 
 # Feature Showcase
 
+# Test Footage
+
+I recorded some test footage which can be found at this [link](https://www.youtube.com/watch?v=lva459Tmtuo).
+
+Some potential areas of improvement for future videos:
+* **Speaking style** - I recorded this video in a pretty informal way. I read the script in one go and went with the take that had the least mistakes. Maybe a more confident manner of speaking would be better? Something else to consider is that I forgot that my mic settings were set too low when recording. As a result, I had to apply the "Amplify" effect to make myself louder in Audacity, which may have introduced some weird subtle sounds. Also, I should find a way to manage scrolling down the script that I'm reading from without making too much background noise when recording.
+* **Speed of animations** - The animation for the ray is a little fast. I tried to slow this down during video editing but the results didn't look very smooth (most likely due to how the video is 15 fps). Either recording the video at a higher frame-rate or extending the animation in the Manim code could help with slowing down the ray animation. I think every other animation is fine for the most part though.
+* **Frequency of animations** - There are moments of "dead air" where it's just me talking over a still picture, like when I talk about the camera's 2D grid being an image plane. Perhaps some more animations would be good to add here to increase the "punchiness" of the video? I don't want to overdo the animations, but it seems like balancing animation and commentary will be an important thing to manage when making these videos.
+* **Rendering speed for rays** - There's a point near the end of the video where multiple rays are being shot out of the camera. Admittedly, this was a last-minute addition that I made to show off that you could shoot rays out of all of the pixels in the camera, but I didn't really think through how well it would integrate into the video. More importantly, the time to render these rays was a bit on the longer side, taking 5 and a half minutes to render at 480p 15fps. It's something to keep an eye on for the future, as I don't think the animations that I'm making will involve a ton of rays.
+* **Ability to colour in pixels** - Some early feedback indicated that it would be great to have the ability to colour in pixels on the camera. For example, the pixel for the corresponding ray that hits the red sphere could turn red when I say so. I agree wholeheartedly with this, and have actually got an idea for how to implement it (hint: it involves a recent addition to ManimRT -- planes).
+
 ## Testing Refraction with Two Planes
 
 More refraction testing because you can never be too sure... 
@@ -85,21 +96,10 @@ class RefractedRayTest(ThreeDScene):
 ```
 </details>
 
-# Test Footage
-
-I recorded some test footage which can be found at this [link](https://www.youtube.com/watch?v=lva459Tmtuo).
-
-Some potential areas of improvement:
-* **Speaking style** - I recorded this video in a pretty informal way. I read the script in one go and went with the take that had the least mistakes. Maybe a more confident manner of speaking would be better? Also, I should find a way to manage scrolling down the script that I'm reading from without making too much background noise when recording.
-* **Speed of animations** - The animation for the ray is a little fast. I tried to slow this down during video editing but the results didn't look very smooth (most likely due to how the video is 15 fps). Either recording the video at a higher frame-rate or extending the animation in the Manim code could help with slowing down the ray animation. I think every other animation is fine for the most part though.
-* **Frequency of animations** - There are moments of "dead air" where it's just me talking over a still picture, like when I talk about the camera's 2D grid being an image plane. Perhaps some more animations would be good to add here to increase the "punchiness" of the video? I don't want to overdo the animations, but it seems like balancing animation and commentary will be an important thing to manage when making these videos.
-* **Rendering speed for rays** - There's a point near the end of the video where multiple rays are being shot out of the camera. Admittedly, this was a last-minute addition that I made to show off that you could shoot rays out of all of the pixels in the camera, but I didn't really think through how well it would integrate into the video. More importantly, the time to render these rays was a bit on the longer side, taking 5 and a half minutes to render at 480p 15fps. It's something to keep an eye on for the future, as I don't think the animations that I'm making will involve a ton of rays.
-
 # Questions
 
 1. Any more feedback for the test footage?
 2. Ray tracing and ray-tracing? What way to write it for consistency?
-
 
 # What's Next
 
