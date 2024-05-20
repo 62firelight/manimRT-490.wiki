@@ -178,7 +178,7 @@ class TotalInternalRefractionTest(ThreeDScene):
 
 ## Refracted Ray Length
 
-The image above that shows TIR has a small issue when it comes to finding the right length of the refracted ray. You can see some of the refracted rays intersecting or missing the plane by a little bit. The main reason why this happens is because I'm currently using handpicked values for the visible distance of the refracted ray, increasing or decreasing it a little bit to make it look like it is hitting the plane.
+The image above shows that TIR has a small issue when it comes to finding the right length of the refracted ray. You can see some of the refracted rays intersecting or missing the plane by a little bit. The main reason why this happens is because I'm currently using handpicked values for the visible distance of the refracted ray, increasing or decreasing it a little bit to make it look like it is hitting the plane.
 
 It would be nice to have a way to automatically calculate the right visible distance for the ray so that the ray stops at the right point every time.
 
