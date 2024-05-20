@@ -6,8 +6,6 @@ Storing stuff here for future reference
 
 * Changed refraction implementation to use the relatively compressed approach from Ray Tracing in One Weekend ([Source](https://raytracing.github.io/books/RayTracingInOneWeekend.html#dielectrics/snell'slaw))
 
-# Feature Showcase
-
 # Test Footage
 
 I recorded some test footage which can be found at this [link](https://www.youtube.com/watch?v=lva459Tmtuo).
@@ -18,6 +16,8 @@ Some potential areas of improvement for future videos:
 * **Frequency of animations** - There are moments of "dead air" where it's just me talking over a still picture, like when I talk about the camera's 2D grid being an image plane. Perhaps some more animations would be good to add here to increase the "punchiness" of the video? I don't want to overdo the animations, but it seems like balancing animation and commentary will be an important thing to manage when making these videos.
 * **Rendering speed for rays** - There's a point near the end of the video where multiple rays are being shot out of the camera. Admittedly, this was a last-minute addition that I made to show off that you could shoot rays out of all of the pixels in the camera, but I didn't really think through how well it would integrate into the video. More importantly, the time to render these rays was a bit on the longer side, taking 5 and a half minutes to render at 480p 15fps. It's something to keep an eye on for the future, as I don't think the animations that I'm making will involve a ton of rays.
 * **Ability to colour in pixels** - Some early feedback indicated that it would be great to have the ability to colour in pixels on the camera. For example, the pixel for the corresponding ray that hits the red sphere could turn red when I say so. I agree wholeheartedly with this, and have actually got an idea for how to implement it (hint: it involves a recent addition to ManimRT -- planes).
+
+# Feature Showcase
 
 ## Testing Refraction with Two Planes
 
