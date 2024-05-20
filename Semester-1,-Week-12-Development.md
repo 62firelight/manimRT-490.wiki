@@ -216,35 +216,41 @@ Stuff about Manim (origin from 3blue1brown and increasing community support over
 ### Manim Plug-ins
 Brief section about other Manim plug-ins like ManimML and Manim Slides?
 
-# ManimRT Progress
+# Progress
 Not sure if I should write anything in this in-between section
 
 ## Ray-Object Intersections
-Stuff introducing ray-object intersections
+Introducing concepts for ray-object intersections
 
 ### Theory
-Stuff about concepts for ray-object intersections (primary ray, intersecting a unit sphere and how to handle transformed spheres)
+Talk about concepts for ray-object intersections (primary ray, intersecting a unit sphere and how to handle transformed spheres)
 
-### ManimRT Implementation 
-Stuff about how I implemented the theory into ManimRT (method I used, issues I ran into, how I overcame the issues, etc)
+## Prototype
+Talk about the initial version of ManimRT which functioned as a wrapper for Manim rather than integrating into the source code
+
+### Implementation 
+How I implemented the theory into ManimRT (method I used, issues I ran into, how I overcame the issues, etc)
 
 ## Lighting, Shadows, and Reflections
-Stuff introducing how lighting is done in a ray tracer
+Introduce how lighting is done in a ray tracer
 
 ### Theory
-Stuff about concepts for ray-tracing lighting (Phong Illumination Model, shadow rays and how to handle reflections)
+Talk about concepts for ray-tracing lighting (Phong Illumination Model, shadow rays and how to handle reflections)
 
-### ManimRT Implementation 
-Stuff about how I implemented the theory into ManimRT (method I used, issues I ran into, how I overcame the issues, etc)
+### Implementation 
+How I implemented the theory into ManimRT (method I used, issues I ran into, how I overcame the issues, etc)
 
 ## Refraction
-Stuff introducing refraction ~~and how painful it is to implement~~
+Introducing refraction ~~and how painful it can be to implement~~
 
 ### Theory
-Stuff about refraction concepts (what happens when a light crosses into another medium and Total Internal Refraction)
+Refraction concepts (what happens when a light crosses into another medium and Total Internal Refraction)
 
-### ManimRT Implementation 
-Stuff about how I implemented the theory into ManimRT (method I used, issues I ran into, how I overcame the issues, etc)
+### Implementation 
+How I implemented the theory into ManimRT (method I used, issues I ran into, how I overcame the issues, etc)
+
+# Videos
+Maybe talk about how I've included supplementary material in the form of videos (for example, test footage and the lessons I learned from it)
 
 # Future Work
 Go over what will be done in semester 2 (more testing for ManimRT, demonstration videos and the most important part, the evaluation)
