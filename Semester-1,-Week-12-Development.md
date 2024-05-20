@@ -105,4 +105,4 @@ class RefractedRayTest(ThreeDScene):
 
 ## Direction Update
 
-For the rest of this semester, I think it would be a good idea to focus on polishing the ManimRT code before proceeding too far with video editing or the interim report. 
+For the rest of this semester, I think it would be a good idea to focus on polishing the existing ManimRT code (seeing how I've put it off for so long) before proceeding too far with video editing or the interim report.
