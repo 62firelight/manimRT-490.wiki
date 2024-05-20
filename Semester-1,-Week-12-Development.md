@@ -1,5 +1,3 @@
-Storing stuff here for future reference
-
 # What's New
 
 ## Features
