@@ -5,6 +5,9 @@ Storing stuff here for future reference
 ## Features
 
 * Changed refraction implementation to use the relatively compressed approach from Ray Tracing in One Weekend ([Source](https://raytracing.github.io/books/RayTracingInOneWeekend.html#dielectrics/snell'slaw))
+* As a user I want to...
+    * get a refracted ray as it passes through another surface with a different refractive index so I can illustrate refraction and how it uses Snell's Law
+    * illustrate total internal refraction so I can demonstrate what commonly happens in mediums like water
 
 # Test Footage
 
