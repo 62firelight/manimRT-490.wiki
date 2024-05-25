@@ -1,5 +1,8 @@
 # What's New
 
+* Added a method to colour in pixels
+* Reduced the size of the "projection point" in the default camera mobject
+
 # Feature Showcase
 
 ## Colouring in Pixels
