@@ -16,6 +16,7 @@ The main challenge here was getting the scale of the Square just right.
 <details>
 <summary>Code (click to reveal)</summary>
 
+```py
 from manim import * 
 from manim_rt import *
 from manim_rt.RTCamera import RTCamera
@@ -35,7 +36,7 @@ class CameraTest(ThreeDScene):
         green_pixel = camera.colour_pixel(8, 5, color=GREEN)
         
         self.add(axes, labels, camera, red_ray, green_pixel)
-
+```
 </details>
 
 # What's Next
