@@ -5,6 +5,7 @@
 * Added a method to colour in pixels
 * Reduced the size of the "projection point" in the default camera mobject
 * Reduced the thickness of the lines in the default camera mobject
+* Re-added the ability to generate spheres that are guaranteed to be positioned along a ray
 * From the TODO list in code comments:
     * Ensured that exceptions are thrown whenever appropriate during the methods for the lighting-related vectors
     * Moved clamp method from Ray3D.py to Utility.py
@@ -194,13 +195,14 @@ A more ideal solution may be to allow the camera to keep track of its own transf
 2. How are meetings going to work between semesters?
 3. How do people organize their 4th year project work between semesters?
 4. What content would an outline of the potential SoME video look like? (maybe Introduction to Ray Tracing, Ray-Object Intersections, Lighting, Shadows + Reflections + Refractions)
+5. What's the importance of initializing a camera with just a width value and aspect ratio? Python doesn't support constructor overloading so implementing this may be a bit more awkward than anticipated.
 
 # What's Next
 
 ## To-Do List
 
+* Ensure code is consistent in terms of formatting, parameters, etc
 * Start on interim report/presentation
 * Develop full animation video for illustrating ray-object intersections
 * Add docstrings to created classes and their methods
 * Add option to initialize camera grid with x value and aspect ratio
-* Generate spheres that intersect the ray at different points (2 intersection points + 1 intersection + no intersection)
