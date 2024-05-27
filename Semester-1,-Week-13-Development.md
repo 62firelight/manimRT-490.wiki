@@ -15,6 +15,8 @@ This was mainly accomplished by using the Square mobject (which the RTPlane clas
 
 The main challenge here was getting the scale of the Square just right.
 
+An interesting observation from this image is that the bottom of the cone in the ray does not seem to have a solid surface.
+
 ![CameraTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/54c64911-397d-4250-a61e-dc39286afa42)
 
 <details>
@@ -55,11 +57,9 @@ For ray equations, floating point numbers are now rounded and integers no longer
 
 ![image](https://github.com/62firelight/manimRT-490/assets/54054879/77075d5d-8024-476f-8b5e-aeb3bff95e07)
 
-# What's Next
+# Issues
 
-## Issues
-
-### Pixel square doesn't transform with camera
+## Pixel square doesn't transform with camera
 
 ![BasicRayTracingAlgorithm_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/92a1ca49-bc0f-4df5-bca1-b8a696fceb75)
 
@@ -71,6 +71,16 @@ A quick fix to this is to just apply the same transformations to the coloured pi
 
 A more ideal solution may be to allow the camera to keep track of its own transformations (similar to RTSphere and RTPlane), so that any method calls using the same camera object will account for those transformations.
 
-## Questions
+# Questions
+
+1. Which trade-offs are acceptable and which of them aren't? (from the section below)
+
+## Trade-offs
+
+* **The get_intersection method must be called after the ray has been constructed.** Maybe it would be better to tell ManimRT to calculate the intersections when we initialize a Ray3D object?
+* **Rays can only intersect one object at a time.** For example, if I write `object2.get_intersection(ray)` after `object1.get_intersection(ray)`, then the ray will only store the intersections with object2 instead of combining the intersections from object1 and object2 together. This isn't an actual ray tracer so I don't know how big of a problem this may be. You can simply just do whatever you want with the intersections of object1 before moving onto doing whatever with the intersections of object2 and I think it should function just fine as long as you remember to add whatever objects or animations you want to the scene before doing more intersection calculations. If I wanted to illustrate Constructive Solid Geometry (CSG), then this may be a major problem as we will need to know all of the combined intersections with a given ray. 
+* **Transformations to an already constructed RT object are not tracked.** If I make a plane that is 2 units big on the Y axis, I can't do anything else with it (at least not in an ManimRT-friendly way). I can still call the stretch, rotate, or shift methods to transform the object, but those further transformations won't be tracked. I think it would a be simple fix to address this, but I would need to know how much of a priority this would be.
+
+# What's Next
 
 ## To-Do List
