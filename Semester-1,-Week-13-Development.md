@@ -72,7 +72,6 @@ It might be better to make these boundary lines white in future versions, but I 
 
 ![CameraTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/1f62351f-09df-404b-a8d5-59dd597d4b1a)
 
-
 # Issues
 
 ## Pixel square doesn't transform with camera
@@ -87,15 +86,18 @@ A quick fix to this is to just apply the same transformations to the coloured pi
 
 A more ideal solution may be to allow the camera to keep track of its own transformations (similar to RTSphere and RTPlane), so that any method calls using the same camera object will account for those transformations.
 
-# Questions
-
-1. Which trade-offs are acceptable and which of them aren't? (from the section below)
-
-## Trade-offs
+## Known Limitations (so far)
 
 * **The get_intersection method must be called after the ray has been constructed.** Maybe it would be better to tell ManimRT to calculate the intersections when we initialize a Ray3D object?
 * **Rays can only intersect one object at a time.** For example, if I write `object2.get_intersection(ray)` after `object1.get_intersection(ray)`, then the ray will only store the intersections with object2 instead of combining the intersections from object1 and object2 together. This isn't an actual ray tracer so I don't know how big of a problem this may be. You can simply just do whatever you want with the intersections of object1 before moving onto doing whatever with the intersections of object2 and I think it should function just fine as long as you remember to add whatever objects or animations you want to the scene before doing more intersection calculations. If I wanted to illustrate Constructive Solid Geometry (CSG), then this may be a major problem as we will need to know all of the combined intersections with a given ray. 
 * **Transformations to an already constructed RT object are not tracked.** If I make a plane that is 2 units big on the Y axis, I can't do anything else with it (at least not in an ManimRT-friendly way). I can still call the stretch, rotate, or shift methods to transform the object, but those further transformations won't be tracked. I think it would a be simple fix to address this, but I would need to know how much of a priority this would be.
+
+# Questions
+
+1. Which limitations are acceptable and which of them aren't? (see the text highlighted in bold from the section above)
+2. How are meetings going to work between semesters?
+3. How do people organize their 4th year project work between semesters?
+4. What would an outline of the potential SoME video look like? (maybe Introduction to Ray Tracing, Ray-Object Intersections, Lighting, Shadows + Reflections + Refractions)
 
 # What's Next
 
