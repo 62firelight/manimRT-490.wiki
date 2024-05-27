@@ -48,9 +48,9 @@ class CameraTest(ThreeDScene):
 
 ## Feature - Generate Spheres Along Rays
 
-The use case I had in mind for this feature was just to create quick animations and not have to think too much about where to put a sphere.
+The use case I had in mind for this feature was for creating quick animations so you wouldn't have to think too much about where to place a sphere.
 
-A future addition to this could be an offset so that it looks more natural.
+A future addition for this feature could be a way to offset the position of the sphere so that it looks more natural.
 
 ![BasicRayTracingAlgorithm_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/c9a71b8e-4100-4119-b369-2c53a91a5839)
 
