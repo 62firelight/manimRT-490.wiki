@@ -33,7 +33,7 @@ For the plane mobject, Square is the closest mobject equivalent. However, a defa
 
 To make this Square resemble an X-Y unit plane, I looked into the Square class in the Manim source code.
 
-The Square has one unique parameter in its constructor -- `side_length` which is set to 2 by default. While this is odd for a default value, having a default value of 2 actually makes the plane 1 unit long in both the X and Y direction when rendered.
+The Square has one unique parameter in its constructor -- `side_length` which is set to 2 by default. We set this parameter to 1 to ensure that the plane is scaled to a unit length when created.
 
 Looking at the [Manim Reference manual](https://docs.manim.community/en/stable/reference.html), Square is descended from the VMobject class and therefore inherits the parameters in VMobject's constructor. We are able to change those parameters when creating a Square object, but we'll need to know which ones are actually useful first.
 
