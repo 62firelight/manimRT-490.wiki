@@ -1,11 +1,14 @@
 # What's New
 
+## Overview
+
 * Added a method to colour in pixels
 * Reduced the size of the "projection point" in the default camera mobject
+* Added errors for the lighting-related vectors
+* Moved clamp method from Ray3D.py to Utility.py
+* Cleaned up formatting when printing ray equations
 
-# Feature Showcase
-
-## Colouring in Pixels
+## Feature - Colouring in Pixels
 
 This was mainly accomplished by using the Square mobject (which the RTPlane class is based on).
 
@@ -38,6 +41,18 @@ class CameraTest(ThreeDScene):
         self.add(axes, labels, camera, red_ray, green_pixel)
 ```
 </details>
+
+## Cosmetic - Ray Equation Formatting
+
+For ray equations, floating point numbers are now rounded and integers no longer have a trailing dot.
+
+Before:
+
+![image](https://github.com/62firelight/manimRT-490/assets/54054879/3bc53c2b-bc62-405c-91ad-6b5cf445aa12)
+
+After:
+
+![image](https://github.com/62firelight/manimRT-490/assets/54054879/77075d5d-8024-476f-8b5e-aeb3bff95e07)
 
 # What's Next
 
