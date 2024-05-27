@@ -47,7 +47,7 @@ class CameraTest(ThreeDScene):
 
 ## Cosmetic - Ray Equation Formatting
 
-For ray equations, floating point numbers are now rounded and integers no longer have a trailing dot.
+For ray equations, floating point numbers are now rounded (to 1 decimal place by default) and integers no longer have a trailing dot.
 
 **Before**
 
