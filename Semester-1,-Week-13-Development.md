@@ -4,9 +4,10 @@
 
 * Added a method to colour in pixels
 * Reduced the size of the "projection point" in the default camera mobject
-* Added errors for the lighting-related vectors
-* Moved clamp method from Ray3D.py to Utility.py
-* Cleaned up formatting when printing ray equations
+* From the TODO list in code comments:
+    * Added errors for the lighting-related vectors
+    * Moved clamp method from Ray3D.py to Utility.py
+    * Cleaned up formatting when printing ray equations
 
 ## Feature - Colouring in Pixels
 
@@ -46,17 +47,15 @@ class CameraTest(ThreeDScene):
 
 For ray equations, floating point numbers are now rounded and integers no longer have a trailing dot.
 
-Before:
+**Before**
 
 ![image](https://github.com/62firelight/manimRT-490/assets/54054879/3bc53c2b-bc62-405c-91ad-6b5cf445aa12)
 
-After:
+**After**
 
 ![image](https://github.com/62firelight/manimRT-490/assets/54054879/77075d5d-8024-476f-8b5e-aeb3bff95e07)
 
 # What's Next
-
-## Questions
 
 ## Issues
 
@@ -71,5 +70,7 @@ A quick fix to this is to just apply the same transformations to the coloured pi
 ![BasicRayTracingAlgorithm_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/53837e9d-f992-47ac-9cff-8a6ed3cbde68)
 
 A more ideal solution may be to allow the camera to keep track of its own transformations (similar to RTSphere and RTPlane), so that any method calls using the same camera object will account for those transformations.
+
+## Questions
 
 ## To-Do List
