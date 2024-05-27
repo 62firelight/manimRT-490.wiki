@@ -17,7 +17,7 @@ The main challenge here was getting the scale of the Square just right.
 
 An interesting observation from this image is that the bottom of the cone in the ray does not seem to have a solid surface.
 
-![CameraTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/54c64911-397d-4250-a61e-dc39286afa42)
+![CameraTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/5bf01b04-0b0f-4282-94cd-65943880e371)
 
 <details>
 <summary>Code (click to reveal)</summary>
@@ -56,6 +56,21 @@ For ray equations, floating point numbers are now rounded and integers no longer
 **After**
 
 ![image](https://github.com/62firelight/manimRT-490/assets/54054879/77075d5d-8024-476f-8b5e-aeb3bff95e07)
+
+## Cosmetic - Camera Grid
+
+The camera now looks like it is contained within a blue box, so it doesn't lack boundary lines on two of its sides.
+
+It might be better to make these boundary lines white in future versions, but I think blue is fine for now.
+
+**Before**
+
+![CameraTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/5bf01b04-0b0f-4282-94cd-65943880e371)
+
+**After**
+
+![CameraTest_ManimCE_v0 18 0](https://github.com/62firelight/manimRT-490/assets/54054879/1f62351f-09df-404b-a8d5-59dd597d4b1a)
+
 
 # Issues
 
