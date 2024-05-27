@@ -4,6 +4,7 @@
 
 * Added a method to colour in pixels
 * Reduced the size of the "projection point" in the default camera mobject
+* Reduced the thickness of the lines in the default camera mobject
 * From the TODO list in code comments:
     * Ensured that exceptions are thrown whenever appropriate during the methods for the lighting-related vectors
     * Moved clamp method from Ray3D.py to Utility.py
