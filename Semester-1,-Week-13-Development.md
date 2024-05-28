@@ -194,7 +194,7 @@ A more ideal solution may be to allow the camera to keep track of its own transf
 1. Which limitations are acceptable and which of them aren't? (see the text highlighted in bold from the section above)
 2. How are meetings going to work between semesters?
 3. How do people organize their 4th year project work between semesters?
-4. What content would an outline of the potential SoME video look like? (maybe Introduction to Ray Tracing, Ray-Object Intersections, Lighting, Shadows + Reflections + Refractions)
+4. What would an outline of a potential SoME video look like? (maybe Introduction to Ray Tracing, Ray-Object Intersections, Lighting, Shadows + Reflections + Refractions)
 5. What's the importance of initializing a camera with just a width value and aspect ratio? Python doesn't support constructor overloading so implementing this may be a bit more awkward than anticipated.
 
 # What's Next
