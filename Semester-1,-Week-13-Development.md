@@ -49,7 +49,7 @@ class CameraTest(ThreeDScene):
 
 ## Feature - Generate Spheres Along Rays
 
-The use case I had in mind for this feature was for creating quick animations so you wouldn't have to think too much about where to place a sphere.
+The use case I had in mind for this feature was creating quick animations so you wouldn't have to think too much about where to place a sphere.
 
 A future addition for this feature could be a way to offset the position of the sphere so that it looks more natural.
 
