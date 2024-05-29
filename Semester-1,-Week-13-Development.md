@@ -204,6 +204,8 @@ A more ideal solution may be to allow the camera to keep track of its own transf
 
 ## To-Do List
 
+From highest to lowest priority:
+
 * Ensure code is consistent in terms of formatting, parameters, etc
 * Start on interim report/presentation
 * Develop full animation video for illustrating ray-object intersections
