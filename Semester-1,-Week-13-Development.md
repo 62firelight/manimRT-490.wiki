@@ -192,12 +192,13 @@ A more ideal solution may be to allow the camera to keep track of its own transf
 # Questions
 
 1. Which limitations are acceptable and which of them aren't? (see the text highlighted in bold from the section above)
-2. How are meetings going to work between semesters?
-3. Any thoughts about what theme to use for my presentation?
-4. How do people organize their 4th year project work between semesters?
-5. What would an outline of a potential SoME video look like? (maybe Introduction to Ray Tracing, Ray-Object Intersections, Lighting, Shadows + Reflections + Refractions)
-6. What's the importance of initializing a camera with just a width value and aspect ratio? Python doesn't support constructor overloading so implementing this may be a bit more awkward than anticipated.
-7. Where does documentation (e.g., inheritance graph, class descriptions, example gallery with code) fit into everything?
+2. Should I use "we" or "I" in the report? (e.g. "We present ManiMRT...")
+3. How are meetings going to work between semesters?
+4. Any thoughts about what theme to use for my presentation?
+5. How do people organize their 4th year project work between semesters?
+6. What would an outline of a potential SoME video look like? (maybe Introduction to Ray Tracing, Ray-Object Intersections, Lighting, Shadows + Reflections + Refractions)
+7. What's the importance of initializing a camera with just a width value and aspect ratio? Python doesn't support constructor overloading so implementing this may be a bit more awkward than anticipated.
+8. Where does documentation (e.g., inheritance graph, class descriptions, example gallery with code) fit into everything?
 
 # What's Next
 
