@@ -11,6 +11,6 @@ There is still a lot of work left to do, so I'm using this post to keep track of
 * Literature review - **No due date, but ideally they should be finished by start of semester 2**
 * Code documentation - **No due date, but ideally they should be finished by start of semester 2**
 * Demonstration Videos - **No due date, but ideally they should be finished by start of semester 2**
+* Evaluation - **No concrete due date, but ideally a plan should be decided on by the start of semester 2**
 * Interim Report - **Due 26 July 2024 at 5pm**
 * Presentation - **Due 16 or 18 July 2024 at 2pm**
-* Evaluation - **No concrete due date, but ideally a plan should be decided on by the start of semester 2**
