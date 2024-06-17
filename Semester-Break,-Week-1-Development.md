@@ -2,12 +2,13 @@
 
 Not much is new so far, but this post is where I will make plans on where to go from here. 
 
-There is still a lot of work to do, so I'm using this post to keep track of what I should be doing next.
+There is still a lot of work left to do, so I'm using this post to keep track of what I should be doing next.
 
 # What's Next
 
-## To-Do List
+## Priorities
 
+* Literature review - **No due date, but ideally they should be finished by start of semester 2**
 * Code documentation - **No due date, but ideally they should be finished by start of semester 2**
 * Demonstration Videos - **No due date, but ideally they should be finished by start of semester 2**
 * Interim Report - **Due 26 July 2024 at 5pm**
