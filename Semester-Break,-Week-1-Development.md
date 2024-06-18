@@ -4,6 +4,11 @@ Not much is new so far, but this post is where I will make plans on where to go 
 
 There is still a lot of work left to do, so I'm using this post to keep track of what I should be doing next.
 
+# Questions
+
+1. What is acceptable when using diagrams from literature -- copy and paste or creating my own diagram?
+2. When was the key point where ray tracing became popular again?
+
 # What's Next
 
 ## Priorities
