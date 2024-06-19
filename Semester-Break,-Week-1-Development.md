@@ -12,7 +12,7 @@ There is still a lot of work left to do, so I'm using this post to keep track of
 4. On the evaluation -- who to ask for help? What questions should I be asking?
 5. Where would the practice presentations and real presentations take place?
 6. Any cool ideas that could be used in an educational ray tracing video to make it more interesting? (e.g., what fun facts to tell, what kind of camera shots to do)
-7. Is it acceptable to narrate the video informally (3blue1brown style or Computerphile style)? I think I'd have more fun doing it informally 
+7. Is it acceptable to narrate the video informally (3blue1brown style or Computerphile style)? I think I'd have more fun doing it informally.
 
 # What's Next
 
