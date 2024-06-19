@@ -8,7 +8,7 @@ There is still a lot of work left to do, so I'm using this post to keep track of
 
 1. What is acceptable when using diagrams from literature -- copy and paste or creating my own diagram?
 2. When was the key point where ray tracing became popular again?
-3. Would a "cold open" (brief introductory segment before a title card) be a good thing to include in the videos?
+3. Would a "cold open" (brief introductory segment before a title card that provides motivation for learning about a thing) be a good thing to include in the videos?
 4. On the evaluation -- who to ask for help? What questions should I be asking?
 5. Where would the practice presentations take place?
 6. Any cool ideas that could be used in an educational ray tracing video to make it more interesting? (e.g., what fun facts to tell, what kind of camera shots to do)
