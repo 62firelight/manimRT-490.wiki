@@ -15,7 +15,7 @@ I have included comments in the PDF that go into more detail about what I'm conc
 
 # What's Next
 
-To-do list: 
+## To-Do List
 
 * Second draft of interim report
 * Presentation
