@@ -91,6 +91,8 @@ class RTObject(Mobject):
         y_rotation: float = 0,
         z_rotation: float = 0,
         refractive_index: float = 1,
+        color=WHITE,
+        opacity=1,
         **kwargs
     ):
         # get 3x3 scale matrix
@@ -135,6 +137,9 @@ class RTObject(Mobject):
         super().__init__(
             **kwargs
         )
+        
+        self.set_color(color)
+        self.set_opacity(opacity)
 
         # Scale by X, Y and Z axis (in that order)
         self.stretch(x_scale, 0)
