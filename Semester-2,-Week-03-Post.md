@@ -34,5 +34,14 @@ From what I can tell, the 3D objects don't seem to work as seamlessly as they do
 
 ![image](https://github.com/user-attachments/assets/40a086d3-c3dd-4dfd-a90a-f8ef54e339d8)
 
+## 3D Scene Examples with OpenGL
+
+I found some more example scenes from this [file](https://github.com/ManimCommunity/manim/blob/04bfa221075166a00eaa11fc9e9f0757f56625d2/example_scenes/opengl.py#L133) in the Manim Community repo. 
+
+Below is what ThreeDMobjectTest looks like:
+
+![image](https://github.com/user-attachments/assets/24e2ff84-19f4-4cea-90a3-545844b3b9cf)
+
+
 
 # What's Next
