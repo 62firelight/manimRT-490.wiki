@@ -2,6 +2,8 @@
 
 ## OpenGL Resources
 
+Doing some investigating into OpenGL as it could improve rendering speeds...
+
 The main resources for OpenGL are located at this links. Unfortunately, aquabeam.me does not seem to be active anymore, but there are still archived links from the Wayback Machine.
 
 https://slama.dev/manim/opengl-and-interactivity/
