@@ -42,6 +42,8 @@ Below is what ThreeDMobjectTest looks like:
 
 ![image](https://github.com/user-attachments/assets/24e2ff84-19f4-4cea-90a3-545844b3b9cf)
 
+# Questions
 
+1. How acceptable is it to repeat stuff from the interim report in the final report?
 
 # What's Next
