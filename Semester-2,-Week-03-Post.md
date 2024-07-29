@@ -8,6 +8,10 @@ https://slama.dev/manim/opengl-and-interactivity/
 
 https://web.archive.org/web/20221208125336/https://www.aquabeam.me/manim/
 
+https://www.youtube.com/watch?v=KeXBLPC1tns
+
+Below is the intro scene from the slama.dev link. It is indeed awesome.
+
 ![image](https://github.com/user-attachments/assets/f1e759cb-2d16-4707-968f-8a60ebfc56b5)
 
 ## OpenGL Testing
