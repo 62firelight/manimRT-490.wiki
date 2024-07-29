@@ -1,6 +1,6 @@
 # What's New
 
-## OpenGL Stuff
+## OpenGL Resources
 
 The main resources for OpenGL are located at this links. Unfortunately, aquabeam.me does not seem to be active anymore, but there are still archived links from the Wayback Machine.
 
@@ -9,6 +9,24 @@ https://slama.dev/manim/opengl-and-interactivity/
 https://web.archive.org/web/20221208125336/https://www.aquabeam.me/manim/
 
 ![image](https://github.com/user-attachments/assets/f1e759cb-2d16-4707-968f-8a60ebfc56b5)
+
+## OpenGL Testing
+
+The example scenes from slama.dev work without any issues. I wanted to try rendering a 3D scene with OpenGL.
+
+I did some quick testing by creating a 3D scene with one Mobject that gets added to the scene as a static object (add method) or animated object (play method). 
+
+Adding a sphere to the scene as a static object did not result in an error so the scene was successfully rendered in approximately 30 seconds on my laptop (see below image). The sphere looks a bit different than it does in Cairo though. Changing the color parameter doesn't seem to affect the sphere's appearance.
+
+![image](https://github.com/user-attachments/assets/fa6a1632-cf98-4d3f-b910-95efcf0aec8c)
+
+Animating the sphere caused an error for each of the animations I tried (GrowFromCenter, FadeIn). These animations work fine in Cairo.
+
+I also tried using other objects besides a sphere (Arrow3D, NumberPlane) but I encountered errors when trying to render them as both static and animated objects.
+
+From what I can tell, the 3D objects don't seem to work as seamlessly as they do with the Cairo renderer. I might have to tinker with the source code to actually make it work. The below image has some useful info relating to this.
+
+![image](https://github.com/user-attachments/assets/40a086d3-c3dd-4dfd-a90a-f8ef54e339d8)
 
 
 # What's Next
