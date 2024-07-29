@@ -28,7 +28,7 @@ Animating the sphere caused an error for each of the animations I tried (GrowFro
 
 I also tried using other objects besides a sphere (Arrow3D, NumberPlane) but I encountered errors when trying to render them as both static and animated objects.
 
-From what I can tell, the 3D objects don't seem to work as seamlessly as they do with the Cairo renderer. I might have to tinker with the source code to actually make it work. The below image has some useful info relating to this.
+From what I can tell, the 3D objects don't seem to work as seamlessly as they do with the Cairo renderer. I might have to tinker with the source code to actually make it work. The below image (from aquabeam.me) has some useful info relating to this. I should also consider searching around the Manim community (GitHub repo, Discord) to see if anyone has encountered the same issue.
 
 ![image](https://github.com/user-attachments/assets/40a086d3-c3dd-4dfd-a90a-f8ef54e339d8)
 
