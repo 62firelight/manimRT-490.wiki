@@ -52,3 +52,7 @@ Below is what ThreeDMobjectTest looks like:
 1. How acceptable is it to repeat stuff from the interim report in the final report?
 
 # What's Next
+
+* Ensure code is consistent in terms of formatting, parameters, etc
+* Develop full animation video for illustrating ray-object intersections
+* Add docstrings to created classes and their methods
