@@ -1,5 +1,10 @@
 # What's New
 
+* Investigated the possibility of switching to OpenGL
+* Added comments to existing code
+
+# OpenGL Investigation
+
 ## OpenGL Resources
 
 Doing some investigating into OpenGL as it could improve rendering speeds...
