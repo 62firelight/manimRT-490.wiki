@@ -1,7 +1,7 @@
 # What's New
 
 * Informally investigated the possibility of switching to OpenGL
-* Added comments for existing methods
+* Added comments to all methods
 
 # Informal OpenGL Investigation
 
