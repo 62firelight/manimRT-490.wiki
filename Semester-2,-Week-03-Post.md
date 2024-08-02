@@ -51,9 +51,9 @@ Below is what ThreeDMobjectTest looks like:
 
 1. How acceptable is it to repeat stuff from the interim report in the final report?
 2. When to capitalize mobject? I'm thinking of capitalizing only when referring to it as a Python class and not capitalizing anywhere else.
+3. Probably an obvious question, but should the `distance` parameter in the Ray3D mobject class be renamed to `length` instead? It determines how long the ray will be when created.
 
 # What's Next
 
-* Ensure code is consistent in terms of formatting, parameters, etc
-* Develop full animation video for illustrating ray-object intersections
-* Add docstrings to created classes and their methods
+* Ensure code is consistent and cohesive in terms of parameters and formatting
+* Develop full animation video for introducing the idea of ray tracing
