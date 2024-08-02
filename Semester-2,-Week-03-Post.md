@@ -2,6 +2,7 @@
 
 * Informally investigated the possibility of switching to OpenGL
 * Added comments to all methods
+* Put some more thought into the methods and parameters that I'm using
 
 # Informal OpenGL Investigation
 
@@ -52,6 +53,19 @@ Below is what ThreeDMobjectTest looks like:
 1. How acceptable is it to repeat stuff from the interim report in the final report?
 2. When to capitalize mobject? I'm thinking of capitalizing only when referring to it as a Python class and not capitalizing anywhere else.
 3. Probably an obvious question, but should the `distance` parameter in the Ray3D mobject class be renamed to `length` instead? It determines how long the ray will be when created.
+4. What syntax is preferred when using the methods for calculating the vectors in the Phong illumination model?
+
+For example, should the method be used as the direction for a Ray3D mobject?
+```py
+reflected_vector = Ray3D(first_hit_point, ray.get_reflected_vector(0, camera))
+```
+Or should the method be called to instantly get a Ray3D mobject?
+```py
+reflected_ray = ray.get_reflected_ray(0, camera, color=GRAY)
+```
+Or what about having both methods for both cases?
+
+5. For the second type of syntax (instantly getting a Ray3D mobject), what should the naming scheme be? E.g., `get_reflected_vector_mobject`, `get_reflected_mobject`?
 
 # What's Next
 
