@@ -2,7 +2,7 @@
 
 * Informally investigated the possibility of switching to OpenGL
 * Added comments to all methods
-* Put some more thought into the methods and parameters that I'm using
+* Put some more thought into the methods and parameters that I was using
 
 # Informal OpenGL Investigation
 
