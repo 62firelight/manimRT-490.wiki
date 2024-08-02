@@ -27,7 +27,7 @@ The example scenes from slama.dev work without any issues. I wanted to try rende
 
 I did some quick testing by creating a 3D scene with one Mobject that gets added to the scene as a static object (add method) or animated object (play method). 
 
-Adding a sphere to the scene as a static object did not result in an error so the scene was successfully rendered in approximately 30 seconds on my laptop (see below image). The sphere looks a bit different than it does in Cairo though. Changing the color parameter doesn't seem to affect the sphere's appearance.
+Adding a sphere to the scene as a static object did not result in an error so the scene was successfully rendered in approximately 30 seconds on my laptop (see below image). I was able to move the camera around, albeit at a slower frame rate than with the 2D objects in the previous examples. The sphere looks a bit different than it does in Cairo though. Changing the color parameter doesn't seem to affect the sphere's appearance.
 
 ![image](https://github.com/user-attachments/assets/fa6a1632-cf98-4d3f-b910-95efcf0aec8c)
 
