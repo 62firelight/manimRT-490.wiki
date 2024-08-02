@@ -1,9 +1,9 @@
 # What's New
 
-* Investigated the possibility of switching to OpenGL
+* Informally investigated the possibility of switching to OpenGL
 * Added comments to existing code
 
-# OpenGL Investigation
+# Informal OpenGL Investigation
 
 ## OpenGL Resources
 
@@ -50,6 +50,7 @@ Below is what ThreeDMobjectTest looks like:
 # Questions
 
 1. How acceptable is it to repeat stuff from the interim report in the final report?
+2. When to capitalize mobject? I'm thinking of capitalizing only when referring to it as a Python class and not capitalizing anywhere else.
 
 # What's Next
 
