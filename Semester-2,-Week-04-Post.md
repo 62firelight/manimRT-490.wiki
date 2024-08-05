@@ -5,6 +5,7 @@
 
 # Questions
 
-1. Any simple ways to generate HTML web pages of Python classes (like in the second COSC450 assignment)?
+1. Any experience using Sphinx and/or Furo (the same tools used to generate the documentation for Manim)? 
+2. What would be the preferred format for ManimRT's documentation? Is the GitHub Wiki enough? Or should it look like the existing Manim documentation?
 
 # What's Next
