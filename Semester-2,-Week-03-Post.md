@@ -71,3 +71,4 @@ Or what about having both methods for both cases?
 
 * Ensure code is consistent and cohesive in terms of parameters and formatting
 * Develop full animation video for introducing the idea of ray tracing
+* Think about evaluation
