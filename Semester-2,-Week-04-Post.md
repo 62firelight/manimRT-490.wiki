@@ -4,4 +4,6 @@
 
 # Questions
 
+1. Any simple ways to generate HTML web pages of Python classes (like in the second COSC450 assignment)?
+
 # What's Next
