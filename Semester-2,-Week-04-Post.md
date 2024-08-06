@@ -26,8 +26,41 @@ However, I thought there were some gaps in the documentation for how to do speci
 
 # Questions
 
+## Big Question
+
+Could you try installing the ManimRT package from TestPyPI and testing to see if it works (using the code below)? Remember to uninstall ManimRT after testing it. 
+
+Create a file called `ManimRTExample.py` and paste the following code:
+```py
+from manim import *
+
+from manim_rt import *
+
+
+class ManimRTExample(ThreeDScene):
+    def construct(self):
+        self.set_camera_orientation(phi=65*DEGREES, theta=-135*DEGREES, zoom=1.5)
+        
+        sphere = RTSphere(color=BLUE)
+        
+        ray = Ray3D([-5, 0, 0], length=10, color=RED)
+        
+        self.begin_ambient_camera_rotation(0)
+        
+        self.add(sphere)
+        
+        self.play(Create(ray, run_time=2))
+        
+        self.wait(2)
+```
+
+Open a command line interface and go to the directory with `ManimRTExample.py`. Use the following command to test the scene:
+
+`manim -pql ManimRTExample.py`
+
+## Other Questions
+
 1. Any experience using Sphinx and/or Furo (the same tools used to generate the documentation for Manim)? 
 2. What would be the preferred format for ManimRT's documentation? Is the GitHub Wiki enough? Or should it look like the existing Manim documentation?
-3. Could you try installing the ManimRT package from TestPyPI?
 
 # What's Next
