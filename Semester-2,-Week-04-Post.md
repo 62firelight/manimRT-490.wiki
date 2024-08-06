@@ -28,7 +28,13 @@ However, I thought there were some gaps in the documentation for how to do speci
 
 ## Big Question
 
-Could you try installing the ManimRT package from TestPyPI and testing to see if it works (using the code below)? Remember to uninstall ManimRT after testing it. 
+Could you try installing the ManimRT package from TestPyPI and testing to see if it works (using the code below)? 
+
+Remember to uninstall ManimRT after testing it. 
+
+Use the following command to install ManimRT.
+
+`pip install -i https://test.pypi.org/simple/ manim-rt`
 
 Create a file called `ManimRTExample.py` and paste the following code:
 ```py
@@ -57,6 +63,8 @@ class ManimRTExample(ThreeDScene):
 Open a command line interface and go to the directory with `ManimRTExample.py`. Use the following command to test the scene:
 
 `manim -pql ManimRTExample.py`
+
+After confirming if it works or not, uninstall ManimRT. `pip uninstall manimrt` should do the trick.
 
 ## Other Questions
 
