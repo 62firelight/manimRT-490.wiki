@@ -22,7 +22,7 @@ https://pypi.org/project/manim-plugintemplate/
 
 The plugin template at this link was helpful in getting an idea of what to do for the file structure and what to do with the different files.
 
-However, I thought there were some gaps in the documentation for how to do specific things (for example, it doesn't tell you how to authenticate yourself when you upload a package) as it seems to expect you to know how to do those things by default. I think it's a good guide if you're familiar with uploading packages to PyPI, but not so much if you're a beginner (like me).
+However, I thought there were some gaps in the documentation for how to do specific things (for example, it doesn't tell you how to authenticate yourself when you upload a package) as it seems to expect you to know how to do those things by default. I think it's a good guide if you're already familiar with uploading packages to PyPI, but not so much if you're a beginner (like me).
 
 # Questions
 
