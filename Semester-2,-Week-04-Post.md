@@ -28,5 +28,6 @@ However, I thought there were some gaps in the documentation for how to do speci
 
 1. Any experience using Sphinx and/or Furo (the same tools used to generate the documentation for Manim)? 
 2. What would be the preferred format for ManimRT's documentation? Is the GitHub Wiki enough? Or should it look like the existing Manim documentation?
+3. Could you try installing the ManimRT package from TestPyPI?
 
 # What's Next
