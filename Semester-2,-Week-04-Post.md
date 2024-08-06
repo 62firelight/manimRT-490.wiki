@@ -2,6 +2,15 @@
 
 * Renamed the `distance` parameter to `length` in the Ray3D Mobject (and all scenes that refer to `distance`)
 * Fixed typos in Ray3D's `get_equation` method
+* Tested the distribution of ManimRT by "releasing" it on TestPyPI 
+
+# Testing ManimRT on TestPyPI
+
+I have tested the release of ManimRT as a package (albeit it was painful).  
+
+You can find (and install) the ManimRT package on TestPyPI here -- https://test.pypi.org/project/manim-rt/ 
+
+As part of "releasing" this package, I added some lines to the `__init__.py` file so that it imported everything from the classes (e.g., `RTSphere`, `Ray3D`, `RTCamera`) in the same directory. This addition ensured that I wouldn't have to add unnecessary notation when using ManimRT (e.g. `RTSphere.RTSphere` to refer to an RTSphere).
 
 # Questions
 
