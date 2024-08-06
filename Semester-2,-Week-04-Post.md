@@ -58,11 +58,13 @@ class ManimRTExample(ThreeDScene):
         self.wait(2)
 ```
 
-Open a command line interface and go to the directory with `ManimRTExample.py`. Use the following command to test the scene:
+Open a command line interface and go to the directory with `ManimRTExample.py`. 
+
+Use the following command to test the scene:
 
 `manim -pql ManimRTExample.py`
 
-After confirming if it works or not, uninstall ManimRT. `pip uninstall manimrt` should do the trick.
+After confirming if it works or not, uninstall ManimRT. `pip uninstall manim-rt` should do the trick.
 
 ## Other Questions
 
