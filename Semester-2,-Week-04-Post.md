@@ -30,8 +30,6 @@ However, I thought there were some gaps in the documentation for how to do speci
 
 Could you try installing the ManimRT package from TestPyPI and testing to see if it works (using the code below)? 
 
-Remember to uninstall ManimRT after testing it. 
-
 Use the following command to install ManimRT.
 
 `pip install -i https://test.pypi.org/simple/ manim-rt`
