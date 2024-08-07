@@ -26,6 +26,8 @@ However, I thought there were some gaps in the documentation for how to do speci
 
 # Educational Videos for 490
 
+Thinking about how to handle these videos which will be included in the final report...
+
 ## Goals
 
 I have two goals in mind when it comes to making the educational videos. 
@@ -34,8 +36,6 @@ The goal of these educational videos are to:
 
 * Explain key ray tracing concepts
 * Demonstrate capabilities of ManimRT
-
-I will include these videos in my report to use as examples of how one would use ManimRT.
 
 ## Plan
 
