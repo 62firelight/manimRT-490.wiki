@@ -103,3 +103,6 @@ After confirming if it works or not, uninstall ManimRT. `pip uninstall manim-rt`
 3. Is it possible to reuse the animation from the evaluation for the animation that'll be used in the videos (or the other way around) to save time? Or is it too early right now?
 
 # What's Next
+
+* Develop full video for introduction to ray tracing
+* Think about evaluation
