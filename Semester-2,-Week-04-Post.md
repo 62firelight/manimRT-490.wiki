@@ -50,7 +50,7 @@ The goal of these educational videos are to:
     * Unit vectors
     * Handling illumination from light sources
 
-For now, I have decided to not to do a video on refraction. While I can demonstrate refraction using the stuff I've implemented, I don't think I would be able to explain it well. Also, the rule of three is relevant here.
+For now, I have decided to not to do a video on refraction. While I can demonstrate refraction using the stuff I've implemented, I don't think I would be able to explain it well. Also, the rule of three is nice to apply here.
 
 # Questions
 
