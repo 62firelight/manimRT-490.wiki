@@ -24,7 +24,7 @@ The plugin template at this link was helpful in getting an idea of what to do fo
 
 However, I thought there were some gaps in the documentation for how to do specific things (for example, it doesn't tell you how to authenticate yourself when you upload a package) as it seems to expect you to know how to do those things by default. I think it's a good guide if you're already familiar with uploading packages to PyPI, but not so much if you're a beginner (like me).
 
-# 490 Educational Videos
+# Educational Videos for 490
 
 ## Goals
 
@@ -35,20 +35,22 @@ The goal of these educational videos are to:
 * Explain key ray tracing concepts
 * Demonstrate capabilities of ManimRT
 
+I will include these videos in my report to use as examples of how one would use ManimRT.
+
 ## Plan
 
 1. Introduction to Ray Tracing
     * What is ray tracing?
-    * Shadows, reflections and refractions
-    * Other applications (path tracing, real time ray tracing, etc)    
+    * Quick overview of shadows, reflections and refractions 
+    * Quick overview of other applications (path tracing, real time ray tracing, etc)    
 2. Ray-Object Intersections
-    * Intersections between a ray and a sphere
+    * Finding intersections between a ray and a sphere (at the origin)
     * Handling transformed objects
     * Handling other objects
 3. Lighting in a Ray Tracer
-    * Phong illumination model
-    * Unit vectors
-    * Handling illumination from light sources (light intensity formula where $I = E/d^2$)
+    * Introduce Phong illumination model
+    * Calculating unit vectors and light energy from light sources (formula where $E = E_0/d^2$)
+    * Shadows and reflections
 
 For now, I have decided to not to do a video on refraction. While I can demonstrate refraction using the stuff I've implemented, I don't think I would be able to explain it well. Also, the rule of three is nice to apply here.
 
