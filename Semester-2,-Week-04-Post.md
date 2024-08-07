@@ -48,7 +48,7 @@ The goal of these educational videos are to:
 3. Lighting in a Ray Tracer
     * Phong illumination model
     * Unit vectors
-    * Handling illumination from light sources
+    * Handling illumination from light sources (light intensity formula where $I = E/d^2$)
 
 For now, I have decided to not to do a video on refraction. While I can demonstrate refraction using the stuff I've implemented, I don't think I would be able to explain it well. Also, the rule of three is nice to apply here.
 
