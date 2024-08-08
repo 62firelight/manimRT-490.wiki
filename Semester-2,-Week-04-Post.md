@@ -96,7 +96,7 @@ Use the following command to test the scene:
 
 After confirming if it works or not, uninstall ManimRT. `pip uninstall manim-rt` should do the trick.
 
-## Other Questions
+## Small Questions
 
 1. Any experience using Sphinx and/or Furo (the same tools used to generate the documentation for Manim)? 
 2. What would be the preferred format for ManimRT's documentation? Is the GitHub Wiki enough? Or should it look like the existing Manim documentation?
