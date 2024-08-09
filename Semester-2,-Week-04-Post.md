@@ -101,7 +101,7 @@ After confirming if it works or not, uninstall ManimRT. `pip uninstall manim-rt`
 
 1. Any experience using Sphinx and/or Furo (the same tools used to generate the documentation for Manim)? 
 2. What would be the preferred format for ManimRT's documentation? Is the GitHub Wiki enough? Or should it look like the existing Manim documentation?
-3. Is it possible to reuse the animation from the evaluation for the animation that'll be used in the videos (or the other way around) to save time? Or is it too early right now?
+3. Is it possible to reuse the animation from the evaluation for the videos (or the other way around) to save time? Or is it too early to decide that right now?
 
 # What's Next
 
