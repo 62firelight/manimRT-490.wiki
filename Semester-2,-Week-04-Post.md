@@ -53,7 +53,7 @@ The goal of these educational videos are to:
     * Calculating unit vectors and light energy from light sources (formula where $E = E_0/d^2$)
     * Shadows and reflections
 
-For now, I have decided to not to do a video on refraction. While I can demonstrate refraction using the stuff I've implemented, I don't think I would be able to explain it well. Also, the rule of three is nice to apply here.
+For now, I have decided to not to do a video on refraction. While I can demonstrate refraction using the stuff I've implemented, I don't think I would be able to explain it well. Also, the rule of three is just nice in general.
 
 # Questions
 
