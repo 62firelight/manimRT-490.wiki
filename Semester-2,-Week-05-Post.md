@@ -1,0 +1,14 @@
+# What's New
+
+# Potential Quality of Life Features
+
+After spending a bit of time on creating animations, I've created a list of things that would be nice to have in future versions of ManimRT. 
+
+* Ensure camera can face towards a specific axis in a direction (e.g. face negative X axis instead of always facing positive Z axis)
+    * So I don't have to rotate the camera and re-render the image to test the rotation...
+* Creating my own Mobject for the picture of the human eye 
+* Adding a method to the RTPointLightSource to draw light rays (similar to shadow rays)
+
+# Questions
+
+# What's Next
