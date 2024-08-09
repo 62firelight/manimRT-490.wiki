@@ -3,6 +3,7 @@
 * Renamed the `distance` parameter to `length` in the Ray3D Mobject (and all scenes that refer to `distance`)
 * Fixed typos in Ray3D's `get_equation` method
 * Tested the distribution of ManimRT by "releasing" it on TestPyPI 
+* Made a plan for the educational videos
 
 # Packaging ManimRT
 
