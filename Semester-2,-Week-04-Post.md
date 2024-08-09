@@ -102,6 +102,11 @@ After confirming if it works or not, uninstall ManimRT. `pip uninstall manim-rt`
 1. Any experience using Sphinx and/or Furo (the same tools used to generate the documentation for Manim)? 
 2. What would be the preferred format for ManimRT's documentation? Is the GitHub Wiki enough? Or should it look like the existing Manim documentation?
 3. Is it possible to reuse the animation from the evaluation for the videos (or the other way around) to save time? Or is it too early to decide that right now?
+4. What's a better name for this white dot that's part of the virtual camera? I forgot why I called this `projection_point` in the first place.
+
+![image](https://github.com/user-attachments/assets/05bac5e9-14d8-40b9-a33c-0dcf275b1896)
+
+5. Would it be possible to review my script for Introduction to Ray Tracing at this [link](https://docs.google.com/document/d/1j2JA1Lx1HTZdF_F1Iu-l4CO_TiWdxt9ipMog1pYYnRw/edit?usp=sharing)? Ignore the sections that are commented.
 
 # What's Next
 
