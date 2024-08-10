@@ -111,4 +111,5 @@ After confirming if it works or not, uninstall ManimRT. `pip uninstall manim-rt`
 # What's Next
 
 * Develop full video for introduction to ray tracing
+* Write tutorial documentation for ManimRT
 * Think about evaluation
