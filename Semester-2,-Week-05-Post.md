@@ -10,6 +10,7 @@ After spending a bit of time on creating animations, I've created a list of thin
 * Get a ray with a different length but with the same starting point and direction
 * Adding a method to the RTPointLightSource to draw light rays (similar to shadow rays)
 * Creating my own Mobject for the picture of the human eye 
+* Blend two (or more) colours together to simulate a pixel that is created by tracing reflected ray(s)
 
 # Questions
 
