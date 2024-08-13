@@ -4,6 +4,8 @@
 
 After spending a bit of time on creating animations, I've created a list of things that would be nice to have in future versions of ManimRT. 
 
+These aren't intended to be added straight away, but they're more of a personal wishlist.
+
 * Ensure camera can face towards a specific axis in a direction (e.g. face negative X axis instead of always facing positive Z axis)
     * So I don't have to rotate the camera and re-render the image to test the rotation...
     * Rotating the camera Mobject after it has been created still doesn't result in a "clean" rotation -- it gets shifted by a bit when rotated
