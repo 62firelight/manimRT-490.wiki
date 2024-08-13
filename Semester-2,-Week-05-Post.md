@@ -17,3 +17,6 @@ These aren't intended to be added straight away, but they're more of a personal 
 # Questions
 
 # What's Next
+
+* Write tutorial documentation
+* Think about evaluation (could possibly happen end of August?)
