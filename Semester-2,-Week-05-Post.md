@@ -1,5 +1,9 @@
 # What's New
 
+* Created test renders for the first two sections in the video
+* Created a personal wishlist (which I could draw from for future additions to ManimRT)
+* Identified issue with animating text in a 3D scene
+
 # Potential Quality of Life Features
 
 After spending a bit of time on creating animations, I've created a list of things that would be nice to have in future versions of ManimRT. 
@@ -78,7 +82,7 @@ https://github.com/user-attachments/assets/fa5286d3-3626-478f-99bd-6e0ff3ec0ce3
 
 ## Shadows, Reflections and Refraction
 
-TBA
+TBA (estimated to be added at end of week 5)
 
 # Questions
 
@@ -89,5 +93,7 @@ TBA
 
 # What's Next
 
+* Polish test renders
+* Edit test renders together into one video
 * Write tutorial documentation
 * Think about evaluation (could possibly happen end of August?)
