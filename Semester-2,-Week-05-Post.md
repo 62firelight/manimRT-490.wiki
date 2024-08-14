@@ -64,7 +64,9 @@ There are some minor issues that I'll try to correct before rendering them at a 
 
 ## What is ray tracing?
 
+I could probably add labels for each object in the scene (e.g. Camera next to the camera when it appears) to make it easier to identify each object, though it could already be sufficient to just sync the addition of objects with my commentary?
 
+https://github.com/user-attachments/assets/0e793fea-3b78-465f-88b7-90db174a01c7
 
 ## Phong Illumination Model
 
@@ -80,7 +82,10 @@ TBA
 
 # Questions
 
-1. What quality would you recommend for rendering the educational video(s)? I'm thinking of 1080p 60fps for now.
+1. Would it be necessary to render the video in a higher quality? The test renders look readable enough, but I don't know if it'd be worth doing it in a higher quality.
+2. When should I do the high quality renders? I'm thinking of doing test renders and editing those together until I settle on something that looks good, then I can do a high quality render and simply just replace the low quality video files with the high quality ones.
+3. What quality would you recommend for rendering the educational video(s)? I'm thinking of 1080p 60fps for now.
+4. Should I add labels to the animation for "What is ray tracing?" 
 
 # What's Next
 
