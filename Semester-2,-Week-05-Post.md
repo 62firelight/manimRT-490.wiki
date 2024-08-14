@@ -95,5 +95,5 @@ TBA (estimated to be added at end of week 5)
 
 * Polish test renders
 * Edit test renders together into one video
-* Write tutorial documentation
+* Write tutorial documentation (week 6 goal)
 * Think about evaluation (could possibly happen end of August?)
