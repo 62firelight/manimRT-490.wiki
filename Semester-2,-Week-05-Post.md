@@ -14,6 +14,46 @@ These aren't intended to be added straight away, but they're more of a personal 
 * Creating my own Mobject for the picture of the human eye 
 * Blend two (or more) colours together to simulate a pixel that is created by tracing reflected ray(s)
 
+# Issue - Displaying Text in a 3D Scene
+
+Using the Write animation for text in a 3D scene produces weird results, like in this example below:
+
+```py
+self.play(FadeIn(unit_normal_text))
+self.play(FadeIn(light_vector_text))
+self.play(FadeIn(reflected_light_vector_text))
+self.play(FadeIn(viewer_vector_text))
+```
+
+https://github.com/user-attachments/assets/6962c862-19fe-423a-8706-55b1ee89156e
+
+However, this issue can be fixed by adding the text as a fixed orientation Mobject and then removing it, like in the example below:
+
+```py
+self.add_fixed_orientation_mobjects(unit_normal_text)
+self.add_fixed_orientation_mobjects(light_vector_text)
+self.add_fixed_orientation_mobjects(reflected_light_vector_text)
+self.add_fixed_orientation_mobjects(viewer_vector_text)
+
+self.remove(unit_normal_text)
+self.remove(light_vector_text)
+self.remove(reflected_light_vector_text)
+self.remove(viewer_vector_text)
+
+self.play(FadeIn(unit_normal_text))
+self.play(FadeIn(light_vector_text))
+self.play(FadeIn(reflected_light_vector_text))
+self.play(FadeIn(viewer_vector_text))
+```
+
+https://github.com/user-attachments/assets/882d864f-9a18-4402-8f44-3d67ca6ca5c9
+
+This solution was adapted from https://www.reddit.com/r/manim/comments/lof0kq/how_to_combine_fixed_in_frame_objects_with/
+
+This would mean that more code would have to be added to the animation to ensure that the text displayed correctly.
+
+Maybe including a macro in an IDE could be a way to work around this?
+
 # Questions
 
 # What's Next
