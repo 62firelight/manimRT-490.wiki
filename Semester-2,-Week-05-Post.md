@@ -54,7 +54,31 @@ This would mean that more code would have to be added to the animation to ensure
 
 Maybe including a macro in an IDE could be a way to work around this?
 
+# Test Renders
+
+I created low quality test renders for the sections in the first educational video. I will eventually render them later at a higher quality (e.g. 1080p 60fps).
+
+Parts of these will be edited together, but here are the animations squished together. 
+
+## What is ray tracing?
+
+
+
+## Phong Illumination Model
+
+The letters representing the unit vectors in the Phong model pop in quite suddenly, but I intend to edit them together during the video so that the letters fade in.
+
+I'm also not sure why the Phong model shifts a bit to the right when it gets written. I'll look at resolving them before doing the high quality render.
+
+https://github.com/user-attachments/assets/fa5286d3-3626-478f-99bd-6e0ff3ec0ce3
+
+## Shadows, Reflections and Refraction
+
+TBA
+
 # Questions
+
+1. What quality would you recommend for rendering the educational video(s)? I'm thinking of 1080p 60fps for now.
 
 # What's Next
 
