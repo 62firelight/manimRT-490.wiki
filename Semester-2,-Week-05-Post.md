@@ -16,7 +16,7 @@ These aren't intended to be added straight away, but they're more of a personal 
 
 # Issue - Displaying Text in a 3D Scene
 
-Using the Write animation for text in a 3D scene produces weird results, like in this example below:
+Animating text in a 3D scene can produce weird results, like in this example below:
 
 ```py
 self.play(FadeIn(unit_normal_text))
