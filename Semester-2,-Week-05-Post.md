@@ -56,9 +56,11 @@ Maybe including a macro in an IDE could be a way to work around this?
 
 # Test Renders
 
-I created low quality test renders for the sections in the first educational video. I will eventually render them later at a higher quality (e.g. 1080p 60fps).
+I created low quality test renders for each section in the first educational video. I will eventually render them later at a higher quality (e.g. 1080p 60fps).
 
-Parts of these will be edited together, but here are the animations squished together. 
+Parts of these will be edited together, but for now, here are the animations squished together. Assume that there is a black screen before each section of the video starts, and the objects on-screen will fade out at the end of each section.
+
+There are some minor issues that I'll try to correct before rendering them at a higher quality.
 
 ## What is ray tracing?
 
