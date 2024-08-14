@@ -9,9 +9,9 @@ These aren't intended to be added straight away, but they're more of a personal 
 * Ensure camera can face towards a specific axis in a direction (e.g. face negative X axis instead of always facing positive Z axis)
     * So I don't have to rotate the camera and re-render the image to test the rotation...
     * Rotating the camera Mobject after it has been created still doesn't result in a "clean" rotation -- it gets shifted by a bit when rotated
-* Get a ray with a different length but with the same starting point and direction
-* Adding a method to the RTPointLightSource to draw light rays (similar to shadow rays)
-* Creating my own Mobject for the picture of the human eye 
+* Add a method to quickly get a ray with a different length but with the same starting point and direction
+* Adding a method to the RTPointLightSource to draw light rays (which could function similarly to shadow rays)
+* Creating my own Mobject for the picture of the human eye rather than using the existing Mobject for images
 * Blend two (or more) colours together to simulate a pixel that is created by tracing reflected ray(s)
 
 # Issue - Displaying Text in a 3D Scene
