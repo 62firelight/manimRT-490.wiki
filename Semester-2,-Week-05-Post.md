@@ -82,7 +82,7 @@ https://github.com/user-attachments/assets/fa5286d3-3626-478f-99bd-6e0ff3ec0ce3
 
 ## Shadows, Reflections and Refraction
 
-TBA (estimated to be added at end of week 5)
+https://github.com/user-attachments/assets/9c273666-11a5-48a9-ae37-3ee044907cc5
 
 # Questions
 
