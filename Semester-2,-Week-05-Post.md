@@ -78,7 +78,13 @@ The letters representing the unit vectors in the Phong model pop in quite sudden
 
 I'm also not sure why the Phong model shifts a bit to the right when it gets written. I'll look at resolving them before doing the high quality render.
 
+### Original
+
 https://github.com/user-attachments/assets/fa5286d3-3626-478f-99bd-6e0ff3ec0ce3
+
+### Revised
+
+https://github.com/user-attachments/assets/beff9b8b-cdbf-4af4-81ae-1d4e0f8f8d3c
 
 ## Shadows, Reflections and Refraction
 
