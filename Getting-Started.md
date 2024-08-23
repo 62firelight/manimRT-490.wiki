@@ -105,6 +105,10 @@ self.play(Create(ray, run_time=2))
 self.wait(2)
 ```
 
+# Example Gallery
+
+For more examples of scenes that can be rendered with ManimRT, see the [Example Gallery](https://github.com/62firelight/manimRT-490/wiki/Example-Gallery).
+
 # Uninstallation
 
 Assuming that ManimRT was initially installed with pip, ManimRT can be uninstalled with the following pip command:
