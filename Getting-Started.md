@@ -6,6 +6,8 @@
 
 # Installation
 
+This guide assumes that you are not familiar with Manim, so some parts can be skipped if you are already experienced with Manim.
+
 ManimRT can be installed with the following pip command:
 
 `pip install -i https://test.pypi.org/simple/ manim-rt`
@@ -28,17 +30,11 @@ from manim_rt import *
 class ManimRTExample(ThreeDScene):
     def construct(self):
         self.set_camera_orientation(phi=65*DEGREES, theta=-135*DEGREES, zoom=1.5)
-        
         sphere = RTSphere(color=BLUE)
-        
         ray = Ray3D([-5, 0, 0], length=10, color=RED)
-        
         self.begin_ambient_camera_rotation(0)
-        
         self.add(sphere)
-        
         self.play(Create(ray, run_time=2))
-        
         self.wait(2)
 ```
 
@@ -70,7 +66,44 @@ from manim_rt import *
 
 According to Manim's own [Quickstart section](https://docs.manim.community/en/stable/tutorials/quickstart.html#explanation), this is the recommended way of using Manim, as it is very likely that you will end up using multiple names from the Manim and ManimRT namespace. The code uses `ThreeDScene`, `DEGREES`, `RED`, `BLUE`, and `Create` from Manim. `RTSphere` and `Ray3D` are both imported from ManimRT.
 
- 
+Let's consider the next two lines of code:
+
+```py
+class ManimRTExample(ThreeDScene):
+    def construct(self):
+        [...]
+```
+
+Generally, any code that is used for scripting an animation is contained within the `construct()` method of a `Scene` class. In this case, we are creating a `ManimRTExample` class which inherits from the existing `ThreeDScene` class (which in turn inherits from the existing `Scene` class). The `ThreeDScene` class provides additional methods for 3D scenes.
+
+Because the name of the class that inherits from a `Scene` class is called `ManimRTExample`, the corresponding video file that gets rendered will be named `ManimRTExample.mp4`.
+
+The next line sets the camera to a specific orientation using Euler angles. It is also zoomed in slightly. 
+
+```py 
+self.set_camera_orientation(phi=65*DEGREES, theta=-135*DEGREES, zoom=1.5)
+```
+
+The next two lines create a sphere (colored blue) and a ray (colored red). The ray is essentially a 3D arrow that starts at [-5, 0, 0], has a default direction of [1, 0, 0] and a length of 10 units.
+
+```py
+sphere = RTSphere(color=BLUE)
+ray = Ray3D([-5, 0, 0], length=10, color=RED)
+```
+
+The next line of code sets the camera to constantly rotate at a rate of 0 units. This may seem unnecessary, but it is crucial to include this line for any animations that depict an intersection between 3D objects (such as this example scene). Without this line, intersections will not display correctly. The source for this fix comes from this [Reddit post](https://www.reddit.com/r/manim/comments/tsx6ks/objects_jumping_in_front_of_each_other_in_3d_scene/).
+
+```py
+self.begin_ambient_camera_rotation(0)
+```
+
+The next three lines add the sphere to the scene (with no animation), use the `Create` animation to display the ray, and uses the `wait()` method to play a "no operation" animation (i.e. idling) for 2 seconds. The `run_time` parameter is used to ensure that the `Create` animation lasts exactly 2 seconds, as the default duration (1 second) can seem a bit fast.
+
+```py
+self.add(sphere)
+self.play(Create(ray, run_time=2))
+self.wait(2)
+```
 
 # Uninstallation
 
