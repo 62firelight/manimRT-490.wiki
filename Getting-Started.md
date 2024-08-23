@@ -64,7 +64,7 @@ from manim import *
 from manim_rt import *
 ```
 
-According to Manim's own [Quickstart section](https://docs.manim.community/en/stable/tutorials/quickstart.html#explanation), this is the recommended way of using Manim, as it is very likely that you will end up using multiple names from the Manim and ManimRT namespace. The code uses `ThreeDScene`, `DEGREES`, `RED`, `BLUE`, and `Create` from Manim. `RTSphere` and `Ray3D` are both imported from ManimRT.
+According to Manim's own [Quickstart section](https://docs.manim.community/en/stable/tutorials/quickstart.html#explanation), this is the recommended method of using Manim, as it is very likely that you will end up using multiple names from the Manim and ManimRT namespace. The code uses `ThreeDScene`, `DEGREES`, `RED`, `BLUE`, and `Create` from Manim. `RTSphere` and `Ray3D` are both imported from ManimRT.
 
 Let's consider the next two lines of code:
 
@@ -74,7 +74,7 @@ class ManimRTExample(ThreeDScene):
         [...]
 ```
 
-Generally, any code that is used for scripting an animation is contained within the `construct()` method of a `Scene` class. In this case, we are creating a `ManimRTExample` class which inherits from the existing `ThreeDScene` class (which in turn inherits from the existing `Scene` class). The `ThreeDScene` class provides additional methods for 3D scenes.
+Generally, any code that is used for scripting an animation in Manim is contained within the `construct()` method of a `Scene` class. In this case, we are creating a `ManimRTExample` class which inherits from the existing `ThreeDScene` class (which in turn inherits from the existing `Scene` class). The `ThreeDScene` class provides additional methods for 3D scenes.
 
 Because the name of the class that inherits from a `Scene` class is called `ManimRTExample`, the corresponding video file that gets rendered will be named `ManimRTExample.mp4`.
 
@@ -84,7 +84,7 @@ The next line sets the camera to a specific orientation using Euler angles. It i
 self.set_camera_orientation(phi=65*DEGREES, theta=-135*DEGREES, zoom=1.5)
 ```
 
-The next two lines create a sphere (colored blue) and a ray (colored red). The ray is essentially a 3D arrow that starts at [-5, 0, 0], has a default direction of [1, 0, 0] and a length of 10 units.
+The next two lines create a sphere (colored blue) and a ray (colored red). The ray is essentially a 3D arrow that starts at [-5, 0, 0], has a default direction of [1, 0, 0], and a length of 10 units.
 
 ```py
 sphere = RTSphere(color=BLUE)
