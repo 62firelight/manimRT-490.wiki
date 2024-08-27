@@ -414,7 +414,9 @@ class TotalInternalRefraction(ThreeDScene):
             ray = refracted_ray
 ```
 
-# Basic Intersection 
+# Animations
+
+## Basic Intersection 
 
 https://github.com/user-attachments/assets/8b971f01-36d9-4e0c-a136-2d750d31f42e
 
