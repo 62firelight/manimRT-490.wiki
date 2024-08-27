@@ -1,12 +1,13 @@
 <!-- markdownlint-disable -->
 
-<a href="..\manim_rt\RTCamera.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\RTCamera.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `RTCamera`
 
+
 ---
 
-<a href="..\manim_rt\RTCamera.py#L11"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\RTCamera.py#L11"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `RTCamera`
 A virtual camera that represents the observer of a scene. 
@@ -22,9 +23,9 @@ A virtual camera that represents the observer of a scene.
  - <b>`total_height`</b>:  The height of the camera's 2D image plane. 
  - <b>`focal_length`</b>:  The distance from the projection point to the image plane. 
 
-<a href="..\manim_rt\RTCamera.py#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\RTCamera.py#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `RTCamera.__init__`
+### <kbd>method</kbd> `__init__`
 
 ```python
 __init__(
@@ -34,22 +35,30 @@ __init__(
     total_width: int = 1,
     total_height: int = 1,
     focal_length: int = 1,
-    **kwargs: dict[str, typing.Any]
+    **kwargs: dict[str, Any]
 )
 ```
 
 
+
+
+
+
+
+
+
+
 ---
 
-<a href="..\manim_rt\RTCamera.py#L276"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\RTCamera.py#L276"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `RTCamera.colour_pixel`
+### <kbd>method</kbd> `colour_pixel`
 
 ```python
 colour_pixel(
     x: float,
     y: float,
-    color: Union[manim.utils.color.core.ManimColor, int, str, Tuple[int, int, int], Tuple[float, float, float], Tuple[int, int, int, int], Tuple[float, float, float, float], numpy.ndarray[Any, numpy.dtype[numpy.int64]], numpy.ndarray[Any, numpy.dtype[numpy.float64]]] = ManimColor('#58C4DD')
+    color: Union[ManimColor, int, str, Tuple[int, int, int], Tuple[float, float, float], Tuple[int, int, int, int], Tuple[float, float, float, float], ndarray[Any, dtype[int64]], ndarray[Any, dtype[float64]]] = ManimColor('#58C4DD')
 )
 ```
 
@@ -70,9 +79,9 @@ Creates a colored Square Mobject at the pixel specified by (x, y).
 
 ---
 
-<a href="..\manim_rt\RTCamera.py#L237"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\RTCamera.py#L237"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `RTCamera.draw_ray`
+### <kbd>method</kbd> `draw_ray`
 
 ```python
 draw_ray(
@@ -80,7 +89,7 @@ draw_ray(
     y: float,
     length: float = 1,
     thickness: float = 0.02,
-    color: Union[manim.utils.color.core.ManimColor, int, str, Tuple[int, int, int], Tuple[float, float, float], Tuple[int, int, int, int], Tuple[float, float, float, float], numpy.ndarray[Any, numpy.dtype[numpy.int64]], numpy.ndarray[Any, numpy.dtype[numpy.float64]]] = ManimColor('#58C4DD')
+    color: Union[ManimColor, int, str, Tuple[int, int, int], Tuple[float, float, float], Tuple[int, int, int, int], Tuple[float, float, float, float], ndarray[Any, dtype[int64]], ndarray[Any, dtype[float64]]] = ManimColor('#58C4DD')
 )
 ```
 
