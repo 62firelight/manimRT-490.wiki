@@ -1,8 +1,6 @@
-# Example Gallery
-
 This gallery is a collection of the scenes that I created to demonstrate ManimRT's capabilities during development. These are not meant to be the neatest images or animations, but will hopefully be useful as a starting point for different scenes. Feel free to use them as a template.
 
-## Camera and Ray
+# Camera and Ray
 
 ![CameraTest_ManimCE_v0 18 0](https://github.com/user-attachments/assets/383a6337-672b-4672-8b4e-07409924456b)
 
@@ -18,7 +16,7 @@ class CameraAndRay(ThreeDScene):
         self.add(camera, red_ray)
 ```
 
-## Ray-Sphere Intersection
+# Ray-Sphere Intersection
 
 ![RayIntersectionTest_ManimCE_v0 18 0](https://github.com/user-attachments/assets/fae08dd0-48b9-469b-ae05-3ed11b054db1)
 
@@ -39,7 +37,7 @@ class RaySphereIntersection(ThreeDScene):
         self.add(axes, red_ray, sphere)
 ```
 
-## Ray-Sphere Intersections (Transformed Sphere)
+# Ray-Sphere Intersections (Transformed Sphere)
 
 ![TransformedRayIntersectionTest_ManimCE_v0 18 0](https://github.com/user-attachments/assets/8af474a6-25e4-4445-b27b-5def6c14e9c5)
 
@@ -85,7 +83,7 @@ class RaySphereIntersectionTransformed(ThreeDScene):
         self.add_fixed_in_frame_mobjects(z_label)
 ```
 
-## Phong Illumination Model
+# Phong Illumination Model
 
 ![RTPointLightSourceTest_ManimCE_v0 18 0](https://github.com/user-attachments/assets/ea555d06-fed3-4727-8cdc-4cb4214056b2)
 
@@ -188,7 +186,7 @@ class PhongIlluminationModel(ThreeDScene):
         self.add_fixed_orientation_mobjects(viewer_vector_text)
 ```
 
-## Shadow Rays
+# Shadow Rays
 
 ![ShadowRays_ManimCE_v0 18 0](https://github.com/user-attachments/assets/014f2d4c-2d30-4218-8041-c415f565ca41)
 
@@ -246,7 +244,7 @@ class ShadowRays(ThreeDScene):
         self.add_fixed_orientation_mobjects(first_hit_point_text, light1_text, light2_text)
 ```
 
-## Mirror Ray
+# Mirror Ray
 
 ![ReflectionRay_ManimCE_v0 18 0](https://github.com/user-attachments/assets/a41a1475-32a8-4148-86a9-a2f258f17c66)
 
@@ -297,7 +295,7 @@ class MirrorRay(ThreeDScene):
         self.add_fixed_orientation_mobjects(first_hit_point_text, normal_text)
 ```
 
-## Basic Intersection 
+# Basic Intersection 
 
 https://github.com/user-attachments/assets/8b971f01-36d9-4e0c-a136-2d750d31f42e
 
