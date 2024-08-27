@@ -2,6 +2,7 @@
 
 * Polished test renders
 * Wrote a [Getting Started](https://github.com/62firelight/manimRT-490/wiki/Getting-Started) section 
+* Generated a [Reference Manual](./Reference-Manual) section
 
 # Questions
 
