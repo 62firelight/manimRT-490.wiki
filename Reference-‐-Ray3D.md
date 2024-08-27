@@ -44,50 +44,6 @@ __init__(
 
 
 
-
-
-
-
-
----
-
-#### <kbd>property</kbd> n_points_per_curve
-
-
-
-
-
----
-
-#### <kbd>property</kbd> stroke_color
-
-
-
-
-
----
-
-#### <kbd>property</kbd> width
-
-The width of the mobject. 
-
-Returns 
-------- :class:`float` 
-
-Examples 
--------- .. manim:: WidthExample 
-
- class WidthExample(Scene):  def construct(self):  decimal = DecimalNumber().to_edge(UP)  rect = Rectangle(color=BLUE)  rect_copy = rect.copy().set_stroke(GRAY, opacity=0.5) 
-
- decimal.add_updater(lambda d: d.set_value(rect.width)) 
-
- self.add(rect_copy, rect, decimal)  self.play(rect.animate.set(width=7))  self.wait() 
-
-See also 
--------- :meth:`length_over_dim` 
-
-
-
 ---
 
 <a href="..\blob\main\manim_rt\Ray3D.py#L46"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
