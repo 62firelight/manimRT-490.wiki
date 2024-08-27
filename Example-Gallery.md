@@ -424,7 +424,7 @@ https://github.com/user-attachments/assets/8b971f01-36d9-4e0c-a136-2d750d31f42e
 from manim import *
 from manim_rt import *
 
-class ManimRTExample(ThreeDScene):
+class BasicIntersection(ThreeDScene):
     def construct(self):
         self.set_camera_orientation(phi=65*DEGREES, theta=-135*DEGREES, zoom=1.5) 
         sphere = RTSphere(color=BLUE)
