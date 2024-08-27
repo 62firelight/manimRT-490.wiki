@@ -4,6 +4,8 @@
 
 # <kbd>module</kbd> `Arc3D`
 
+---
+
 <a href="..\manim_rt\Arc3D.py#L5"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Arc3D`
