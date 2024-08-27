@@ -434,3 +434,50 @@ class BasicIntersection(ThreeDScene):
         self.play(Create(ray, run_time=2))
         self.wait(2)
 ```
+
+## Ray Tracing Algorithm
+
+https://github.com/user-attachments/assets/d75863b4-b22d-4663-96b7-5bf504f541c0
+
+```py
+from manim import *
+from manim_rt import *
+
+class BasicRayTracingAlgorithm(ThreeDScene):
+    def construct(self):
+        self.set_camera_orientation(phi=65*DEGREES, theta=0*DEGREES, zoom=1.5, frame_center=[0, 0, 1.5])
+
+        axes = ThreeDAxes()
+        labels = axes.get_axis_labels()
+        
+        red_sphere_location = [-1, 2, 2]
+        
+        # Camera
+        ray_start = [2, -2.5, 3]
+        camera = RTCamera(ray_start, image_width=3, image_height=3).rotate(90 * DEGREES, RIGHT).rotate(35 * DEGREES, OUT)
+        partial_ray = camera.draw_ray(2, 2, 2)
+        ray = camera.draw_ray(2, 2, 7.5)
+        
+        pixel = camera.colour_pixel(2, 2, RED).rotate(90 * DEGREES, RIGHT).rotate(35 * DEGREES, OUT)
+        
+        # Scene
+        plane = RTPlane(x_scale=3, y_scale=8, color=BLUE)
+        transparent_sphere = RTSphere(translation=[0, 0, 1], opacity=0.5)
+        red_sphere = RTSphere(translation=red_sphere_location, color=RED)
+        light_source = RTPointLightSource([0, -0.5, 3]).scale(0.25)
+        
+        sphere = RTSphere.generate_sphere(ray, 2.5, color=RED)
+        
+        # Animations
+        self.begin_ambient_camera_rotation(0)
+        
+        self.play(GrowFromCenter(camera))
+        self.play(GrowFromCenter(plane))
+        self.play(GrowFromCenter(red_sphere))
+        self.play(GrowFromCenter(transparent_sphere))
+        self.play(GrowFromCenter(light_source))
+        self.play(Create(partial_ray))
+        self.play(FadeOut(partial_ray))
+        self.play(Create(ray))
+        self.play(FadeIn(pixel))
+```
