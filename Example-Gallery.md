@@ -246,7 +246,7 @@ class ShadowRays(ThreeDScene):
         self.add_fixed_orientation_mobjects(first_hit_point_text, light1_text, light2_text)
 ```
 
-## Reflection Ray
+## Mirror Ray
 
 ![ReflectionRay_ManimCE_v0 18 0](https://github.com/user-attachments/assets/a41a1475-32a8-4148-86a9-a2f258f17c66)
 
@@ -254,7 +254,7 @@ class ShadowRays(ThreeDScene):
 from manim import *
 from manim_rt import *
 
-class ReflectionRay(ThreeDScene):
+class MirrorRay(ThreeDScene):
     def construct(self):
         self.set_camera_orientation(phi=90 * DEGREES, theta=-90 * DEGREES, frame_center=[0.25, 0, 0.5], zoom=1)
         
@@ -288,7 +288,7 @@ class ReflectionRay(ThreeDScene):
         # Mirror ray
         mirror_ray = ray.get_reflected_ray(0, camera, length=6, color=LIGHT_GREY)
         
-        # This sphere will intersect with the reflected ray
+        # This sphere will intersect with the mirror ray
         blocking_sphere = RTSphere([4, 0, 2], x_scale=0.5, y_scale=0.5, z_scale=0.5)
         blocking_sphere.set_color(GREEN)
         
