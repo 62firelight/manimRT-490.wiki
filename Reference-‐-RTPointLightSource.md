@@ -1,12 +1,17 @@
 <!-- markdownlint-disable -->
 
-<a href="..\..\blob\main\manim_rt\RTPointLightSource.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\blob\main\manim_rt\RTPointLightSource.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `RTPointLightSource`
 
+
+
+
+
+
 ---
 
-<a href="..\..\blob\main\manim_rt\RTPointLightSource.py#L7"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\blob\main\manim_rt\RTPointLightSource.py#L7"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `RTPointLightSource`
 A sphere that represents a light source within a scene. 
@@ -20,7 +25,7 @@ A sphere that represents a light source within a scene.
  - <b>`color`</b>:  The color of the light source. By default, this is set to yellow. 
  - <b>`radius`</b>:  The radius of the light source. 
 
-<a href="..\..\blob\main\manim_rt\RTPointLightSource.py#L16"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\blob\main\manim_rt\RTPointLightSource.py#L16"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `__init__`
 
@@ -39,11 +44,9 @@ __init__(
 
 
 
-
-
 ---
 
-<a href="..\..\blob\main\manim_rt\RTPointLightSource.py#L40"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\blob\main\manim_rt\RTPointLightSource.py#L40"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `get_illumination_at`
 
