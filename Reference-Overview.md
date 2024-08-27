@@ -4,8 +4,8 @@
 
 ## Classes
 
-- [`Arc3D`](./Arc3D.md#class-arc3d): An arc representing the angle between two points.
-- [`RTCamera`](./RTCamera.md#class-rtcamera): A virtual camera that represents the observer of a scene.
+- [`Arc3D`](./Reference-‐-Arc3D#class-arc3d): An arc representing the angle between two points.
+- [`RTCamera`](./Reference-‐-RTCamera.md#class-rtcamera): A virtual camera that represents the observer of a scene.
 - [`RTPlane`](./RTPlane.md#class-rtplane): A plane with transformations that are applied and tracked.
 - [`RTPointLightSource`](./RTPointLightSource.md#class-rtpointlightsource): A sphere that represents a light source within a scene.
 - [`RTSphere`](./RTSphere.md#class-rtsphere): A sphere with transformations that are applied and tracked.
