@@ -1,4 +1,4 @@
-This gallery is a collection of the scenes that I created to demonstrate ManimRT's capabilities during development. These are not meant to be the neatest images or animations (in terms of code and visual appeal), but will hopefully be useful as a starting point for different scenes. Feel free to use them as a template.
+This gallery is a collection of the scenes that I created to demonstrate ManimRT's capabilities during development. These are not meant to be the neatest images or animations (in terms of visual appeal and coding style), but will hopefully be useful as a starting point for different scenes. Feel free to use them as a template.
 
 # Camera and Ray
 
