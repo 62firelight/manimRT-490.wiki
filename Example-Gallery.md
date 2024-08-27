@@ -360,6 +360,60 @@ class RefractedRays(ThreeDScene):
         self.add_fixed_orientation_mobjects(angle_n1_text, angle_n2_text, n1_text, n2_text, n3_text)
 ```
 
+# Total Internal Reflection
+
+![TotalInternalRefractionTest_ManimCE_v0 18 0](https://github.com/user-attachments/assets/7599bbe9-e174-4ced-aa4d-4bd408945cde)
+
+```py
+from manim import *
+from manim_rt import *
+
+class TotalInternalRefraction(ThreeDScene):
+    def construct(self):
+        self.set_camera_orientation(phi=85 * DEGREES, theta=-90 * DEGREES, zoom=1.75)
+        
+        # Axes for easier placement of objects
+        axes = ThreeDAxes()
+        labels = axes.get_axis_labels()
+        
+        # Planes
+        bottom_air_plane = RTPlane(x_scale=8, refractive_index=1, color=BLUE)
+        top_air_plane = RTPlane(translation=[0, 0, 0.5], x_scale=8, refractive_index=1, color=BLUE)
+        
+        # Incident ray
+        ray_start = [-2, 0, 0.5]
+        ray = Ray3D(ray_start, np.subtract([-1, 0, 0], ray_start), 1, color=RED)
+        
+        # Objects
+        self.add(bottom_air_plane, top_air_plane, ray)
+        
+        # Text
+        n1_text = MathTex("n_1 = 1.33").next_to(ray.get_center(), LEFT)
+        
+        n2_top_text = MathTex("n_2 = 1").next_to(ORIGIN, OUT, 1)
+        n2_bottom_text = MathTex("n_2 = 1").next_to(ORIGIN, IN, 0.5)
+        
+        self.add_fixed_orientation_mobjects(n1_text, n2_top_text, n2_bottom_text)
+        
+        for i in range(6):
+            if i % 2 == 0:
+                intersecting_plane = bottom_air_plane
+                ray_color = GREEN
+            else:
+                intersecting_plane = top_air_plane
+                ray_color = RED
+            
+            # Calculate intersection so we can actually get the refracted ray
+            intersecting_plane.get_intersection(ray)
+            
+            # First (of many) refracted rays that get reflected instead due to Total Internal Reflection
+            refracted_ray = ray.get_refracted_ray(bottom_air_plane, color=ray_color, length=1.125, refractive_index=1.33)
+            
+            self.add(refracted_ray)
+            
+            ray = refracted_ray
+```
+
 # Basic Intersection 
 
 https://github.com/user-attachments/assets/8b971f01-36d9-4e0c-a136-2d750d31f42e
