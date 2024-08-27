@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-# API Overview
+# Reference Manual
 
 ## Classes
 
