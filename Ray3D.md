@@ -4,6 +4,8 @@
 
 # <kbd>module</kbd> `Ray3D`
 
+---
+
 <a href="..\manim_rt\Ray3D.py#L10"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Ray3D`
