@@ -1,15 +1,17 @@
 <!-- markdownlint-disable -->
 
-<a href="..\manim_rt\Ray3D.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Ray3D`
 
 ---
 
-<a href="..\manim_rt\Ray3D.py#L10"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L10"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Ray3D`
 A 3D arrow representing a ray. 
+
+
 
 **Args:**
  
@@ -19,14 +21,14 @@ A 3D arrow representing a ray.
  - <b>`thickness`</b>:  The thickness of the ray. 
  - <b>`color`</b>:  The color of the ray. 
 
-<a href="..\manim_rt\Ray3D.py#L20"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L20"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Ray3D.__init__`
+### <kbd>method</kbd> `__init__`
 
 ```python
 __init__(
-    start: 'np.ndarray' = array([-1.,  0.,  0.]),
-    direction: 'np.ndarray' = array([1., 0., 0.]),
+    start: 'ndarray' = array([-1.,  0.,  0.]),
+    direction: 'ndarray' = array([1., 0., 0.]),
     length: 'float' = 1,
     thickness: 'float' = 0.02,
     color: 'ParsableManimColor' = ManimColor('#FFFFFF'),
@@ -35,11 +37,18 @@ __init__(
 ```
 
 
+
+
+
+
+
+
+
 ---
 
-<a href="..\manim_rt\Ray3D.py#L46"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L46"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Ray3D.get_equation`
+### <kbd>method</kbd> `get_equation`
 
 ```python
 get_equation(homogeneous_coordinates=False, decimal_places=1) → str
@@ -61,9 +70,9 @@ Write a LaTeX equation for this ray.
 
 ---
 
-<a href="..\manim_rt\Ray3D.py#L126"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L126"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Ray3D.get_light_vector`
+### <kbd>method</kbd> `get_light_vector`
 
 ```python
 get_light_vector(
@@ -88,9 +97,9 @@ Calculates the "light vector," a unit vector that starts from a  given hit point
 
 ---
 
-<a href="..\manim_rt\Ray3D.py#L154"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L154"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Ray3D.get_reflected_light_vector`
+### <kbd>method</kbd> `get_reflected_light_vector`
 
 ```python
 get_reflected_light_vector(
@@ -115,9 +124,9 @@ Calculates the "reflected light vector," which is a light vector that reflects t
 
 ---
 
-<a href="..\manim_rt\Ray3D.py#L299"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L299"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Ray3D.get_reflected_ray`
+### <kbd>method</kbd> `get_reflected_ray`
 
 ```python
 get_reflected_ray(
@@ -148,9 +157,9 @@ Calculates a mobject version of the "reflected ray," which is the viewer vector 
 
 ---
 
-<a href="..\manim_rt\Ray3D.py#L259"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L259"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Ray3D.get_reflected_vector`
+### <kbd>method</kbd> `get_reflected_vector`
 
 ```python
 get_reflected_vector(hit_point_index: 'int', camera: 'Mobject') → list
@@ -176,9 +185,9 @@ The reflected vector is used for simulating reflected surfaces in a  ray tracer,
 
 ---
 
-<a href="..\manim_rt\Ray3D.py#L335"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L335"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Ray3D.get_refracted_ray`
+### <kbd>method</kbd> `get_refracted_ray`
 
 ```python
 get_refracted_ray(
@@ -209,9 +218,9 @@ Calculates a "refracted ray," a ray that bends when it  passes over to another m
 
 ---
 
-<a href="..\manim_rt\Ray3D.py#L218"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L218"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Ray3D.get_shadow_ray`
+### <kbd>method</kbd> `get_shadow_ray`
 
 ```python
 get_shadow_ray(
@@ -240,9 +249,9 @@ Create a "shadow ray," a ray that starts from a given hit point and points towar
 
 ---
 
-<a href="..\manim_rt\Ray3D.py#L84"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L84"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Ray3D.get_unit_normal`
+### <kbd>method</kbd> `get_unit_normal`
 
 ```python
 get_unit_normal(hit_point_index: 'int') → Ray3D
@@ -263,9 +272,9 @@ Gets the unit normal at a specific hit point along the ray.
 
 ---
 
-<a href="..\manim_rt\Ray3D.py#L189"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\Ray3D.py#L189"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Ray3D.get_viewer_vector`
+### <kbd>method</kbd> `get_viewer_vector`
 
 ```python
 get_viewer_vector(hit_point_index: 'int', camera: 'Mobject') → list
