@@ -109,6 +109,10 @@ self.wait(2)
 
 For more examples of scenes that can be rendered with ManimRT, see the [Example Gallery](https://github.com/62firelight/manimRT-490/wiki/Example-Gallery).
 
+# Reference Manual
+
+To see more detailed documentation for each class and function in ManimRT, see the [Reference Manual](./Reference-Manual).
+
 # Uninstallation
 
 Assuming that ManimRT was initially installed with pip, ManimRT can be uninstalled with the following pip command:
