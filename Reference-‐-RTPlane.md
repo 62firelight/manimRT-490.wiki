@@ -1,12 +1,14 @@
 <!-- markdownlint-disable -->
 
-<a href="..\..\blob\main\manim_rt\RTPlane.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\blob\main\manim_rt\RTPlane.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `RTPlane`
 
+
+
 ---
 
-<a href="..\..\blob\main\manim_rt\RTPlane.py#L7"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\blob\main\manim_rt\RTPlane.py#L7"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `RTPlane`
 A plane with transformations that are applied and tracked. 
@@ -26,7 +28,7 @@ A plane with transformations that are applied and tracked.
  - <b>`color`</b>:  The color of the plane. 
  - <b>`opacity`</b>:  The opacity of the plane. 
 
-<a href="..\..\blob\main\manim_rt\RTPlane.py#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\blob\main\manim_rt\RTPlane.py#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `__init__`
 
@@ -51,13 +53,9 @@ __init__(
 
 
 
-
-
-
-
 ---
 
-<a href="..\..\blob\main\manim_rt\RTPlane.py#L99"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\blob\main\manim_rt\RTPlane.py#L99"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `get_intersection`
 
