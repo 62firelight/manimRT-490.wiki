@@ -1,17 +1,12 @@
 <!-- markdownlint-disable -->
 
-<a href="..\manim_rt\RTPlane.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\RTPlane.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `RTPlane`
 
-
-
-
-
-
 ---
 
-<a href="..\manim_rt\RTPlane.py#L7"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\RTPlane.py#L7"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `RTPlane`
 A plane with transformations that are applied and tracked. 
@@ -31,9 +26,9 @@ A plane with transformations that are applied and tracked.
  - <b>`color`</b>:  The color of the plane. 
  - <b>`opacity`</b>:  The opacity of the plane. 
 
-<a href="..\manim_rt\RTPlane.py#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\RTPlane.py#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `RTPlane.__init__`
+### <kbd>method</kbd> `__init__`
 
 ```python
 __init__(
@@ -52,14 +47,22 @@ __init__(
 ```
 
 
+
+
+
+
+
+
+
+
 ---
 
-<a href="..\manim_rt\RTPlane.py#L99"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="..\..\blob\main\manim_rt\RTPlane.py#L99"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `RTPlane.get_intersection`
+### <kbd>method</kbd> `get_intersection`
 
 ```python
-get_intersection(ray: manim_rt.Ray3D.Ray3D)
+get_intersection(ray: Ray3D)
 ```
 
 Calculates the intersection point(s) between this plane and a given ray. 
