@@ -301,13 +301,9 @@ class MirrorRay(ThreeDScene):
 
 ```py
 from manim import *
+from manim_rt import *
 
-from manim_rt.Arc3D import Arc3D
-from manim_rt.RTPlane import RTPlane
-from manim_rt.RTSphere import RTSphere
-from manim_rt.Ray3D import Ray3D
-
-class RefractedRayTest(ThreeDScene):
+class RefractedRays(ThreeDScene):
     def construct(self):
         self.set_camera_orientation(phi=89 * DEGREES, theta=-180 * DEGREES, zoom=2, frame_center=[1, 0, -0.5])
         
