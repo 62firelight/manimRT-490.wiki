@@ -11,12 +11,15 @@
 - [`RTSphere`](./Reference-‐-RTSphere#class-rtsphere): A sphere with transformations that are applied and tracked.
 - [`Ray3D`](./Reference-‐-Ray3D#class-ray3d): A 3D arrow representing a ray.
 
-## Functions
+## Utility Functions
 
 - [`Utility.clamp`](./Reference-‐-Utility#function-clamp): Quick helper function for limiting numbers.
 - [`Utility.is_whole_number`](./Reference-‐-Utility#function-is_whole_number): Check if a given number is considered to be an integer.
 - [`Utility.solve_quadratic`](./Reference-‐-Utility#function-solve_quadratic): Solves a quadratic equation that is set equal to 0.
 
+## Class Diagram
+
+![image](https://github.com/user-attachments/assets/1b519502-105a-459d-af46-a062b616563c)
 
 ---
 
