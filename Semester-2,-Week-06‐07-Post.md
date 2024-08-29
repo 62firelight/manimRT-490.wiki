@@ -8,4 +8,11 @@
 
 # Questions
 
+1. Is the current level of documentation sufficient for the evaluation?
+
 # What's Next
+
+* Record script for video (ideally when I don't sound sick)
+* Synchronize recording of script with animations
+* Investigate ManimGL (Grant Sandersons' version of Manim)
+* Work on final report (reframe report, figure out how to fit in new sections, etc)
