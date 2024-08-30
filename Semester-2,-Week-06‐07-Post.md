@@ -5,7 +5,7 @@
 * Generated a [Reference Manual](./Reference-Manual) section
 * Put together the [Example Gallery](./Example-Gallery) section
 * Created a simple class diagram for use in the Reference Manual section
-* Briefly looked into ManiMGL -- with some promising results
+* Briefly looked into ManimGL -- with some promising results
 
 # Brief Look into ManimGL
 
