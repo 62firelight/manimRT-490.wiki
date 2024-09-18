@@ -1,7 +1,7 @@
 # What's New
 
 * Polished educational video
-* Added a couple of subsections to the final report (motivation for using Manim and building a plugin for Manim)
+* Added a couple of subsections to the final report (motivation for specifically choosing Manim and building a plugin for Manim)
 
 # Questions
 
